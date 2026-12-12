@@ -381,6 +381,13 @@ ZONE_VISA = re.compile(
     r"United Kingdom|UK|England|London|Macclesfield|Stevenage|Japan|China|Singapore|Australia|Dubai|UAE)\b")
 
 
+# Postes réservés aux citoyens ou résidents permanents d'un pays (contrôles à l'export, habilitations…)
+CITOYENNETE = re.compile(
+    r"(?:u\.?s\.?|united states|american|canadian|canada|uk|british|australian)\s+(?:citizen|citizenship|national|person)s?\b"
+    r"|(?:legal|lawful)\s+permanent\s+resident|permanent residen(?:t|cy)\s+(?:status\s+)?(?:is\s+)?required"
+    r"|green card|security clearance|\bITAR\b|\bEAR\s+(?:regulations|restrictions)", re.I)
+
+
 def verdict_sponsor(o, texte):
     """Renvoie 'refus', 'ok' ou None."""
     t = sans_accents(texte or "")
@@ -409,6 +416,7 @@ def evaluer_offre(o):
     res = res or evaluer_regles(o["titre"], texte)
     out = {**o, **{k: res.get(k) for k in ("niveau", "annees_min", "vie", "raison")}}
     out["sponsor"] = verdict_sponsor(o, texte)
+    out["citoyennete"] = bool(CITOYENNETE.search(sans_accents(texte or "")))
     out["texte"] = nettoyer(texte)[:9000]
     return out
 
@@ -776,6 +784,9 @@ def executer(verifier=False, sans_notif=False, config_path=FICHIER_CONFIG):
             hors_zone = bool(ZONE_VISA.search(lieu_txt)) and not ZONE_LIBRE.search(lieu_txt)
             if MOTIFS_GRADUATE.search(sans_accents(o["titre"])) and hors_zone and o.get("sponsor") != "ok":
                 print(f"  écartée (graduate programme hors Europe sans sponsoring annoncé) : {o['entreprise']} : {o['titre']}")
+                continue
+            if o.get("citoyennete"):
+                print(f"  écartée (citoyenneté ou résidence permanente exigée) : {o['entreprise']} : {o['titre']}")
                 continue
             if o.get("sponsor") == "refus" and not o.get("vie"):
                 print(f"  écartée (pas de sponsoring de visa) : {o['entreprise']} : {o['titre']}")
