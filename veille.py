@@ -108,7 +108,7 @@ def source_workday(src, recherches):
     tenant = u.netloc.split(".")[0]
     api = f"{u.scheme}://{u.netloc}/wday/cxs/{tenant}/{site}/jobs"
     base = f"{u.scheme}://{u.netloc}/{'/'.join(morceaux)}"
-    pages = int(src.get("pages", 3))
+    pages = int(src.get("pages", 1))
     resultats = {}
     for terme in recherches or [""]:
         for p in range(pages):
@@ -128,7 +128,8 @@ def source_workday(src, recherches):
                 resultats[chemin] = o
             if len(postes) < 20 or (p + 1) * 20 >= int(data.get("total", 0) or 0):
                 break
-            time.sleep(0.5)
+            time.sleep(2)
+        time.sleep(2)
     return list(resultats.values())
 
 
@@ -200,11 +201,18 @@ def source_page(src, recherches):
             if not motif.search(lien):
                 continue
             titre = nettoyer(a.get_text(" ")) or a.get("title", "") or a.get("aria-label", "")
+            lieu = ""
+            m = re.search(r"\s(Location|Lieu|Category|Catégorie|Posted on|Publiée? le)\s*:?\s", titre)
+            if m:
+                reste = titre[m.start():]
+                titre = titre[:m.start()]
+                lm = re.search(r"(?:Location|Lieu)\s*:\s*(.*?)(?:\s(?:Category|Catégorie)\s*:|$)", reste)
+                lieu = lm.group(1) if lm else ""
             if not titre or len(titre) < 4:
                 continue
             cle = url_canonique(lien) if src.get("ignorer_parametres", True) else lien
             if cle not in resultats or len(titre) > len(resultats[cle]["titre"]):
-                resultats[cle] = offre(cle, titre[:200], lien)
+                resultats[cle] = offre(cle, titre[:200], lien, lieu)
         time.sleep(0.5)
     return list(resultats.values())
 
@@ -265,6 +273,9 @@ MOTIFS_JUNIOR = re.compile(
     r"jeunes? diplome|debutant|premiere experience|entry[\s\-]?level|new grad|recent graduate|"
     r"graduate programme|graduate program|no (?:prior )?experience (?:is )?required|0\s*(?:-|to|a)\s*[12]\s*(?:years?|ans)|"
     r"less than (?:2|two) years|moins de (?:2|deux) ans|junior", re.I)
+MOTIFS_GRADUATE = re.compile(
+    r"graduate|trainee|traineeship|rotational|early (?:talent|career)|future leaders|leadership development|"
+    r"jeunes? diplome|programme? graduate", re.I)
 MOTIFS_VIE = re.compile(r"\bV\.?I\.?E\b|volontariat international|volontaire international", 0)
 
 
@@ -433,7 +444,84 @@ def source_phenom(src, recherches):
     return list(resultats.values())
 
 
+# ----------------------------------------------------------------------------
+# Recherches générales (agrégateurs officiels) : petites structures, biotechs
+# ----------------------------------------------------------------------------
+SECTEUR_SANTE = re.compile(
+    r"biotech|pharma|therapeut|th[eé]rap|drug|m[eé]dicament|life science|sciences de la vie|biolog|clinical|clinique|"
+    r"oncolog|vaccin|diagnostic|medtech|medical device|dispositif m[eé]dical|antibod|anticorps|gene therap|cell therap|"
+    r"healthcare|health care|sant[eé]|biopharm|molecul|genomi|immun|neuro|rare disease", re.I)
+
+
+def source_adzuna(src, recherches):
+    """API officielle Adzuna (agrégateur de nombreux sites d'emploi européens).
+    Secrets ADZUNA_APP_ID et ADZUNA_APP_KEY. Offre gratuite limitée (environ 2 500 appels par mois) :
+    garder un intervalle de plusieurs heures."""
+    app_id, app_key = os.environ.get("ADZUNA_APP_ID"), os.environ.get("ADZUNA_APP_KEY")
+    if not (app_id and app_key):
+        raise RuntimeError("secrets ADZUNA_APP_ID et ADZUNA_APP_KEY manquants")
+    resultats = {}
+    for pays in src.get("pays", ["fr"]):
+        for req in src.get("requetes", []):
+            params = {"app_id": app_id, "app_key": app_key, "results_per_page": 50, "sort_by": "date",
+                      "max_days_old": src.get("jours", 3), "content-type": "application/json", **req}
+            r = session.get(f"https://api.adzuna.com/v1/api/jobs/{pays}/search/1", params=params, timeout=TIMEOUT)
+            r.raise_for_status()
+            for j in r.json().get("results", []):
+                titre = BeautifulSoup(j.get("title", ""), "html.parser").get_text(" ")
+                societe = (j.get("company") or {}).get("display_name", "")
+                desc = BeautifulSoup(j.get("description", ""), "html.parser").get_text(" ")
+                if src.get("exige_secteur", True) and not SECTEUR_SANTE.search(f"{titre} {societe} {desc}"):
+                    continue
+                o = offre(j["id"], titre, j.get("redirect_url", ""), (j.get("location") or {}).get("display_name", ""),
+                          (j.get("created") or "")[:10])
+                o["societe"] = societe
+                resultats[o["id"]] = o
+            time.sleep(2.5)
+    return list(resultats.values())
+
+
+def source_francetravail(src, recherches):
+    """API officielle France Travail (offres France entière, dont APEC et partenaires).
+    Secrets FT_CLIENT_ID et FT_CLIENT_SECRET (inscription gratuite sur francetravail.io)."""
+    cid, secret = os.environ.get("FT_CLIENT_ID"), os.environ.get("FT_CLIENT_SECRET")
+    if not (cid and secret):
+        raise RuntimeError("secrets FT_CLIENT_ID et FT_CLIENT_SECRET manquants")
+    jeton = None
+    for portee in ("api_offresdemploiv2 o2dsoffre", "api_offresdemploiv2"):
+        r = session.post("https://entreprise.francetravail.fr/connexion/oauth2/access_token",
+                         params={"realm": "/partenaire"}, timeout=TIMEOUT,
+                         data={"grant_type": "client_credentials", "client_id": cid,
+                               "client_secret": secret, "scope": portee})
+        if r.ok:
+            jeton = r.json().get("access_token")
+            break
+    if not jeton:
+        r.raise_for_status()
+    resultats = {}
+    for terme in src.get("recherches", recherches) or [""]:
+        params = {"motsCles": terme, "publieeDepuis": src.get("jours", 3), "range": "0-149", "sort": 1}
+        if src.get("secteurs"):
+            params["secteurActivite"] = ",".join(str(x) for x in src["secteurs"])
+        r = session.get("https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search",
+                        params=params, timeout=TIMEOUT, headers={"Authorization": f"Bearer {jeton}"})
+        if r.status_code == 204:  # aucune offre
+            continue
+        r.raise_for_status()
+        for j in r.json().get("resultats", []):
+            url = ((j.get("origineOffre") or {}).get("urlOrigine")
+                   or f"https://candidat.francetravail.fr/offres/recherche/detail/{j['id']}")
+            o = offre(j["id"], j.get("intitule", ""), url, (j.get("lieuTravail") or {}).get("libelle", ""),
+                      (j.get("dateCreation") or "")[:10])
+            o["societe"] = (j.get("entreprise") or {}).get("nom", "")
+            resultats[o["id"]] = o
+        time.sleep(0.3)
+    return list(resultats.values())
+
+
 CONNECTEURS = {
+    "adzuna": source_adzuna,
+    "francetravail": source_francetravail,
     "phenom": source_phenom,
     "rss": source_rss,
     "talentsoft": source_talentsoft,
@@ -576,6 +664,8 @@ def charger_etat():
 def sauver_etat(etat):
     limite = (dt.date.today() - dt.timedelta(days=JOURS_CONSERVATION)).isoformat()
     for nom in list(etat):
+        if nom == "_meta":
+            continue
         etat[nom] = {k: v for k, v in etat[nom].items() if v >= limite}
     FICHIER_ETAT.write_text(json.dumps(etat, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
 
@@ -588,10 +678,33 @@ def executer(verifier=False, sans_notif=False, config_path=FICHIER_CONFIG):
     aujourdhui = dt.date.today().isoformat()
     nouvelles, erreurs = [], []
 
-    sources = [s for s in config.get("sources", []) if s.get("actif", True) is not False]
+    maintenant = dt.datetime.now(dt.timezone.utc)
+    meta = etat.setdefault("_meta", {})
+
+    def a_l_heure(src):
+        """Respecte l'intervalle propre à certaines sources (quotas d'API)."""
+        minutes = src.get("intervalle_minutes")
+        if verifier or not minutes:
+            return True
+        dernier = meta.get(src.get("nom", ""))
+        if dernier and (maintenant - dt.datetime.fromisoformat(dernier)).total_seconds() < minutes * 60 - 90:
+            return False
+        meta[src.get("nom", "")] = maintenant.isoformat()
+        return True
+
+    sources = [s for s in config.get("sources", []) if s.get("actif", True) is not False and a_l_heure(s)]
     motifs_prio = [compiler_motif(t) for t in config.get("priorite", [])]
 
+    import threading
+    verrou_workday = threading.Semaphore(1)
+
     def collecter(src):
+        if src.get("type") == "workday":
+            with verrou_workday:
+                return _collecter(src)
+        return _collecter(src)
+
+    def _collecter(src):
         try:
             return CONNECTEURS[src.get("type", "page")](src, src.get("recherches", recherches_globales)), None
         except Exception as e:
@@ -630,7 +743,7 @@ def executer(verifier=False, sans_notif=False, config_path=FICHIER_CONFIG):
         deja_vu = deja_vu or {}
         for o in retenues:
             if o["id"] not in deja_vu and not premiere_fois:
-                nouvelles.append({**o, "entreprise": nom})
+                nouvelles.append({**o, "entreprise": o.get("societe") or nom})
             deja_vu[o["id"]] = aujourdhui  # date de dernière observation
         etat[nom] = deja_vu
         statut = "initialisation, rien n'est notifié" if premiere_fois else "suivi"
@@ -651,6 +764,11 @@ def executer(verifier=False, sans_notif=False, config_path=FICHIER_CONFIG):
         for o in nouvelles:
             o["prioritaire"] = bool(o.get("vie")) or o.get("niveau") == "junior" or (
                 o.get("niveau") == "inconnu" and o.get("prioritaire"))
+            lieu_txt = sans_accents(f"{o.get('lieu', '')} {o.get('titre', '')}")
+            hors_zone = bool(ZONE_VISA.search(lieu_txt)) and not ZONE_LIBRE.search(lieu_txt)
+            if MOTIFS_GRADUATE.search(sans_accents(o["titre"])) and hors_zone and o.get("sponsor") != "ok":
+                print(f"  écartée (graduate programme hors Europe sans sponsoring annoncé) : {o['entreprise']} : {o['titre']}")
+                continue
             if o.get("sponsor") == "refus" and not o.get("vie"):
                 print(f"  écartée (pas de sponsoring de visa) : {o['entreprise']} : {o['titre']}")
                 continue

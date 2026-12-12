@@ -42,6 +42,19 @@ filtres:
     - ventures
     - VIE
     - V.I.E
+    # Graduate programmes (gardés en Europe et en Suisse, ailleurs seulement si le sponsoring est annoncé)
+    - graduate
+    - graduate programme
+    - graduate program
+    - trainee
+    - traineeship
+    - rotational program
+    - early talent
+    - early career program
+    - future leaders
+    - leadership development program
+    - jeune diplome
+    - programme graduate
   # Une offre est écartée si son titre contient un de ces termes
   exclure:
     - director
@@ -50,8 +63,14 @@ filtres:
     - head of
     - vice president
     - VP
-    - sales representative
+    - sales
     - key account
+    - business partner
+    - business partnering
+    - counsel
+    - vendor
+    - consumer
+    - e commerce
   # Laisser vide pour tous les pays. Exemple : [France, Switzerland, Suisse, Belgium, Belgique, Canada, Boston, Massachusetts]
   lieux: []
 
@@ -189,7 +208,14 @@ sources:
     url: https://institutcurie-cand.talent-soft.com
     mots_cles: *mots_instituts
     exclure: *exclure_instituts
+  - nom: Institut Curie (site)
+    type: page
+    url: https://institut-curie.org/offres-emploi   # adresse à confirmer
+    motif_lien: /offre-emploi/
+    mots_cles: *mots_instituts
+    exclure: *exclure_instituts
   - nom: Gustave Roussy
+    actif: false   # certificat de sécurité du site mal configuré : lecture impossible
     type: talentsoft
     url: https://www.emploi.gustaveroussy.fr
     mots_cles: *mots_instituts
@@ -202,6 +228,7 @@ sources:
     mots_cles: *mots_instituts
     exclure: *exclure_instituts
   - nom: Institut du Cerveau (ICM)
+    actif: false   # page affichée en JavaScript, illisible pour l'outil
     type: page
     url: https://offres.institutducerveau-icm.org/fr/jobs
     motif_lien: /fr/jobs/\d+-\d+
@@ -222,6 +249,24 @@ sources:
     motif_lien: reference-APHP
     mots_cles: *mots_instituts
     exclure: *exclure_instituts
+
+  # Recherches générales : petites structures et biotechs (API officielles, clés gratuites)
+  - nom: Recherche générale (Adzuna)
+    type: adzuna
+    intervalle_minutes: 360      # toutes les 6 heures pour rester dans le quota gratuit
+    pays: [fr, be, ch, de, nl, gb, us]
+    jours: 3
+    requetes:
+      - what_or: partnering scouting licensing alliance partenariat valorisation
+      - what_phrase: business development
+    exige_secteur: true          # garde seulement les offres pharma, biotech, santé
+  - nom: France Travail (pharma et R&D)
+    type: francetravail
+    intervalle_minutes: 30
+    jours: 3
+    secteurs: [21, 72]           # 21 industrie pharmaceutique, 72 recherche et développement scientifique
+    recherches: [business developer, business development, partenariat, partenariats, valorisation,
+                 innovation, licensing, alliance, graduate, VIE, chargé d'affaires]
 
   # Modèles pour ajouter d'autres entreprises (retirer le # pour activer)
   # - nom: Exemple Greenhouse
