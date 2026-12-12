@@ -63,6 +63,34 @@ filtres:
     - market access
     - innovation manager
     - chef de projet innovation
+    # Même métier, autres intitulés
+    - BD&L
+    - BD & L
+    - external science
+    - external research
+    - research collaborations
+    - academic partnerships
+    - innovation scout
+    - due diligence
+    - asset evaluation
+    - M&A
+    - chargé d'affaires
+    - chargée d'affaires
+    - propriété intellectuelle
+    # Stratégie et analyse d'actifs
+    - corporate strategy
+    - R&D strategy
+    - pipeline strategy
+    - business analyst
+    - business insights
+    - forecasting
+    - commercial assessment
+    - strategy consultant
+    - consultant stratégie
+    # Investissement santé
+    - investment analyst
+    - investment associate
+    - venture capital
     - jeune diplome
     - programme graduate
   # Une offre est écartée si son titre contient un de ces termes
@@ -241,7 +269,8 @@ sources:
     type: page
     url: https://careers.idorsia.com/search/?q={q}&sortColumn=referencedate&sortDirection=desc
     motif_lien: /job/.+/\d+
-  - nom: Almirall
+  - nom: Almirall   # passé sur Workday, bloqué depuis GitHub
+    actif: false
     type: page
     url: https://careers.almirall.com/search/?q={q}&sortColumn=referencedate&sortDirection=desc
     motif_lien: /job/.+/\d+
@@ -257,11 +286,13 @@ sources:
     type: page
     url: https://jobs.biontech.com/search/?q={q}&sortColumn=referencedate&sortDirection=desc
     motif_lien: /job/.+/\d+
-  - nom: STADA
+  - nom: STADA   # offres chargées en JavaScript
+    actif: false
     type: page
     url: https://jobs.stada.com/go/Professionals_/9742001/
     motif_lien: /job/.+/\d+
-  - nom: STADA (early careers)
+  - nom: STADA (early careers)   # offres chargées en JavaScript
+    actif: false
     type: page
     url: https://jobs.stada.com/go/Early-Careers/9741901/
     motif_lien: /job/.+/\d+
@@ -306,9 +337,17 @@ sources:
                 transfert de technologie, technology transfer, business, licensing, propriete intellectuelle,
                 start up, startup, entrepreneuriat, creation d'entreprise, chef de projet innovation,
                 chargee de mission, charge de mission, chargee d'affaires, charge d'affaires, projets scientifiques internationaux,
-                grants, VIE, external innovation, search and evaluation]
+                grants, VIE, external innovation, search and evaluation, business development, business developer,
+                tech transfer, academic partnerships, research collaborations, innovation scout, due diligence,
+                ingenieur d'affaires, chargé de valorisation, chargée de valorisation, detection, maturation]
     exclure: &exclure_instituts [these, doctorat, doctorant, doctorante, postdoc, post doc, post doctorant, post doctorat,
               technicien, technicienne, travaux, nucleaire, CVC, maintenance, directeur, directrice, director, head of]
+  - nom: VIB (Belgique, transfert de technologie)
+    type: page
+    url: https://jobs.vib.be/
+    motif_lien: /j/\d+/
+    mots_cles: *mots_instituts
+    exclure: [PhD, postdoc, postdoctoral, doctoral, technician, lab manager, director, head of, senior, aankoper]
   - nom: Institut Pasteur
     type: talentsoft
     url: https://emploi.pasteur.fr
@@ -366,7 +405,7 @@ sources:
   # Recherches générales : petites structures et biotechs (API officielles, clés gratuites)
   - nom: Recherche générale (Adzuna)
     type: adzuna
-    intervalle_minutes: 360      # toutes les 6 heures pour rester dans le quota gratuit
+    intervalle_minutes: 720      # 2 passages par jour : 14 appels x 2 x 30 = environ 850 par mois, sous le quota gratuit de 1000
     pays: [fr, be, ch, de, nl, gb, us]
     jours: 3
     requetes:
@@ -381,7 +420,8 @@ sources:
     recherches: [business developer, business development, partenariat, partenariats, valorisation,
                  innovation, licensing, alliance, graduate, VIE, chargé d'affaires]
 
-  - nom: Business France (VIE et VIA santé)
+  - nom: Business France (VIE et VIA santé)   # refuse les adresses de GitHub (403 Ip Forbidden)
+    actif: false
     type: businessfrance
     max_offres: 300        # les 300 offres les plus récentes, filtrées sur le secteur santé
     mots_cles: [business, development, développement, developer, innovation, stratégie, strategy, strategic,
