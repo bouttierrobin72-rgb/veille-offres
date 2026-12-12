@@ -1,5 +1,40 @@
 # Offres détectées
 
+## 12/12/2026 23:25
+
+* 🚨 **Novartis** : [Business Support Trainee](https://www.novartis.com/careers/career-search/job/details/req-10094265-business-support-trainee) : expérience non précisée
+* 🚨 **Sanofi** : [Medical Graduate (Sanofi Italy Graduate Skills Accelerator Programme)](https://jobs.sanofi.com/en/job/milan/medical-graduate-sanofi-italy-graduate-skills-accelerator-programme/2649/47624450368) (Milan, Italy) : profil débutant mentionné
+* 🚨 **Sanofi** : [Commercial Graduate (Sanofi Italy Skills Accelerator Graduate Programme)](https://jobs.sanofi.com/en/job/milan/commercial-graduate-sanofi-italy-skills-accelerator-graduate-programme/2649/47624450304) (Milan, Italy) : profil débutant mentionné
+* 🚨 **Sanofi** : [Manager Commercial Graduate Program Vaccines](https://jobs.sanofi.com/en/job/cambridge/manager-commercial-graduate-program-vaccines/2649/44064222464) (Multiple locations) : profil débutant mentionné
+* 🚨 **Sanofi** : [Market Access Intern – Health Economics & Policy Research](https://jobs.sanofi.com/en/job/amsterdam/market-access-intern-health-economics-and-policy-research/2649/47187209536) (Amsterdam, Netherlands) : profil débutant mentionné
+* 🚨 **Sanofi** : [Medical Affairs Intern – Immunology](https://jobs.sanofi.com/en/job/amsterdam/medical-affairs-intern-immunology/2649/46985308032) (Amsterdam, Netherlands) : profil débutant mentionné
+* 🚨 **Sanofi** : [Medical Affairs Intern – Rare Hematology](https://jobs.sanofi.com/en/job/amsterdam/medical-affairs-intern-rare-hematology/2649/46956570240) (Amsterdam, Netherlands) : profil débutant mentionné
+* 🚨 **Sanofi** : [Medical Affairs Intern – Neurology](https://jobs.sanofi.com/en/job/%c3%b8sterbro/medical-affairs-intern-neurology/2649/46961507136) (Østerbro, Denmark) : profil débutant mentionné
+* 🚨 **Servier** : [Assistant Affaires Médicales (H/F) - CDD 18 mois](https://jobs.servier.com/job/Suresnes-Assistant-Affaires-M%C3%A9dicales-%28HF%29-CDD-18-mois-Fran-92150/1363514555/) : profil débutant mentionné
+* 🚨 **Novo Nordisk** : [Advanced Business Analyst I](https://careers.novonordisk.com/job/Bangalore-Advanced-Business-Analyst-I-Karn/1464087333/) : expérience non précisée
+* 🚨 **Novo Nordisk** : [Associate Forecasting Manager - GLP-1 Diabetes](https://careers.novonordisk.com/job/Plainsboro-Associate-Forecasting-Manager-GLP-1-Diabetes-NJ/1462609233/) : 2 an(s) d'expérience demandé(s)
+* 🚨 **Novo Nordisk** : [Associate Forecasting Manager](https://careers.novonordisk.com/job/Plainsboro-Associate-Forecasting-Manager-NJ/1458864133/) : 2 an(s) d'expérience demandé(s)
+* 🚨 **Roche** : [People Relations Trainee](https://careers.roche.com/global/en/job/202607-118294) (Sant Cugat del Vallès, Barcelona, Spain) : expérience non précisée
+* 🚨 **UCB** : [GDP - Learning Partners and Transversal Capability Building Graduate](https://careers.ucb.com/global/en/job/94740) (Anderlecht, Brussels, Belgium) : 2 an(s) d'expérience demandé(s)
+* 🚨 **UCB** : [Communication Trainee](https://careers.ucb.com/global/en/job/94505) (Bulle, Gruyere, Switzerland) : expérience non précisée
+* 🚨 **Merck KGaA** : [GOglobal Trainee R&D CMS, Healthcare](https://careers.merckgroup.com/global/en/job/302954) (Bangalore, Karnataka, India) : expérience non précisée
+* 🚨 **Abbott** : [PROTÉGÉ Trainee](https://www.jobs.abbott/us/en/job/31137246) (Malaysia > Selangor : Imazium, No. 8, Jalan SS 21/37) : expérience non précisée
+* 🚨 **Abbott** : [Trainee TBM](https://www.jobs.abbott/us/en/job/31119200) (India - Remote) : expérience non précisée
+* 🚨 **Abbott** : [Marketing Trainee (1 Year Contract)](https://www.jobs.abbott/us/en/job/31169309) (Türkiye - İstanbul) : expérience non précisée
+* 🚨 **Abbott** : [Técnico(a) de Montagem Trainee - Divisão de Doenças Estruturais do Coração/Manufatura (SH-M) - Belo Horizonte/MG](https://www.jobs.abbott/us/en/job/31136487) (Brazil - Minas Gerais - Belo Horizonte) : expérience non précisée
+* 🚨 **Recordati** : [Trainee Quality Assurance](https://careers.recordati.com/job/Puteaux-Trainee-Quality%C2%A0Assurance/1378500855/) : expérience non précisée
+* 🚨 **Recordati** : [Industrial Business development & Integration Specialist](https://careers.recordati.com/job/Milano-Industrial-Business-development-&-Integration-Specialist/1374150655/) : 2 an(s) d'expérience demandé(s)
+* **Sanofi** : [Pharmaziepraktikant*in im Bereich Medical Affairs der Franchise Rare Diseases Mai 2028](https://jobs.sanofi.com/en/job/frankfurt-am-main/pharmaziepraktikant-in-im-bereich-medical-affairs-der-franchise-rare-diseases-mai-2028/2649/35514141760) (Frankfurt am Main, Germany) : expérience non précisée
+* **AbbVie** : [Manager, Immunology Copay Forecasting](https://jobs.smartrecruiters.com/AbbVie/3743990016979146) (Mettawa, us) : expérience non précisée
+* **Novo Nordisk** : [Business Development Manager - Pharmacy Chains and E health](https://careers.novonordisk.com/job/Ho-Chi-Minh-City-Business-Development-Manager-Pharmacy-Chains-and-E-health-Viet/1457978333/) : 3 an(s) d'expérience demandé(s)
+* **Novo Nordisk** : [Competitive Intelligence Advisor](https://careers.novonordisk.com/job/Beijing-Competitive-Intelligence-Advisor-Beij/1457438933/) : expérience non précisée
+* **Roche** : [Medical Affairs Expert](https://careers.roche.com/global/en/job/202611-129434) (Shanghai, Shanghai, China's Mainland) : 4 an(s) d'expérience demandé(s)
+* **Roche** : [Medical Affairs Expert (Neuroscience)](https://careers.roche.com/global/en/job/202609-123383) (Shanghai, Shanghai, China's Mainland) : 3 an(s) d'expérience demandé(s)
+* **Roche** : [Medical Affairs Partner — Cardiovascular, Renal & Metabolism (Obesity/Weight Management)](https://careers.roche.com/global/en/job/202607-118803) (London, United Kingdom) : expérience non précisée
+* **Abbott** : [Manager QA Global Audit and Due Diligence](https://www.jobs.abbott/us/en/job/31169138) (India - Mumbai) : expérience non précisée
+* **Abbott** : [Market Access Manager Southern Europe- APOC- Rungis H/F](https://www.jobs.abbott/us/en/job/31168520) (France > Rungis : Miami Building) : expérience non précisée
+
+
 ## 12/12/2026 23:08
 
 * 🚨 **Lilly** : [Stage - Chargé(e) d'Affaires Médicales CMH - H/F](https://careers.lilly.com/us/en/job/R-116578) (Neuilly Sur Seine, Hauts-de-Seine, France) : profil débutant mentionné

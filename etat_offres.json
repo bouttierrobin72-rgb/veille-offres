@@ -4,6 +4,10 @@
   "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-sourcing-de-technologies-sur-site-ghu-centre-ap-hp-fh-reference-APHP_2026-24601": "2026-12-12"
  },
  "AbbVie": {
+  "3743990015098476": "2026-12-12",
+  "3743990016454146": "2026-12-12",
+  "3743990016979146": "2026-12-12",
+  "3743990017368306": "2026-12-12",
   "3743990017386156": "2026-12-12",
   "3743990017386576": "2026-12-12",
   "3743990017397136": "2026-12-12",
@@ -11,9 +15,16 @@
   "3743990017401495": "2026-12-12"
  },
  "Abbott": {
+  "31119200": "2026-12-12",
+  "31136487": "2026-12-12",
+  "31137246": "2026-12-12",
   "31163059": "2026-12-12",
   "31164433": "2026-12-12",
-  "31165414": "2026-12-12"
+  "31165414": "2026-12-12",
+  "31166573": "2026-12-12",
+  "31168520": "2026-12-12",
+  "31169138": "2026-12-12",
+  "31169309": "2026-12-12"
  },
  "Alcimed": {
   "https://www.alcimed.com/fr/recrutement/assistante-de-business-unit-h-f": "2026-12-12",
@@ -25,6 +36,21 @@
   "https://www.alcimed.com/fr/recrutement/food-business-developer-marche-suisse": "2026-12-12"
  },
  "Almirall": {},
+ "Amgen": {
+  "https://careers.amgen.com/en/job/burnaby/graduate-intern-r-and-d-execution-operations-and-strategy-r-and-d-eos/87/102910913984": "2026-12-12",
+  "https://careers.amgen.com/en/job/hyderabad/associate-is-business-analyst/87/102025940896": "2026-12-12",
+  "https://careers.amgen.com/en/job/hyderabad/sr-associate-is-business-analyst-governance/87/96770188496": "2026-12-12",
+  "https://careers.amgen.com/en/job/lisbon/clinical-systems-business-analyst/87/82944578192": "2026-12-12",
+  "https://careers.amgen.com/en/job/singapore/sea-medical-affairs-intern/87/99694375392": "2026-12-12",
+  "https://careers.amgen.com/en/job/thousand-oaks/strategic-planning-and-operations-sr-mgr-global-customer-capabilities-and-innovation/87/99867779664": "2026-12-12",
+  "https://careers.amgen.com/en/job/washington-d-c/grad-intern-global-medical-affairs-thoracic-oncology-summer-2027/87/103795956592": "2026-12-12",
+  "https://careers.amgen.com/en/job/washington-d-c/graduate-intern-computational-biology-summer-2027/87/104321419584": "2026-12-12",
+  "https://careers.amgen.com/en/job/washington-d-c/graduate-intern-r-and-d-execution-operations-and-strategy-r-and-d-eos-summer-2027/87/102642889440": "2026-12-12",
+  "https://careers.amgen.com/en/job/washington-d-c/graduate-intern-r-and-d-execution-operations-and-strategy-r-and-d-eos-summer-2027/87/103564600000": "2026-12-12",
+  "https://careers.amgen.com/en/job/washington-d-c/graduate-intern-regulatory-affairs-obesity/87/104487970192": "2026-12-12",
+  "https://careers.amgen.com/en/job/washington-d-c/manager-web-partnerships-and-enablement-remote/87/103258827440": "2026-12-12",
+  "https://careers.amgen.com/en/job/washington-d-c/mba-intern-finance-and-strategy-leadership-development-program-summer-2027/87/99856557264": "2026-12-12"
+ },
  "Angelini Pharma": {
   "744000163448255": "2026-12-12",
   "744000163448742": "2026-12-12",
@@ -48,6 +74,7 @@
  },
  "Ascendis Pharma": {},
  "BioNTech": {},
+ "Biogen": {},
  "CEA": {},
  "CNRS": {},
  "Chiesi": {
@@ -55,7 +82,9 @@
   "https://careers.chiesi.com/job/Parma-INTERN-Corporate-Strategy/1374827757": "2026-12-12",
   "https://careers.chiesi.com/job/Parma-R&D-GRAPS-Affiliate-and-Partnership-Oversight-Unit-Head/1356607757": "2026-12-12",
   "https://careers.chiesi.com/job/Parma-or-Chiesi-Affiliates-in-Clinical-Partnership-Manager/1371179057": "2026-12-12",
-  "https://careers.chiesi.com/job/Parma-or-any-Chiesi-affiliate-Global-New-Product-Planning-Manager%2C-AIR/1368412057": "2026-12-12"
+  "https://careers.chiesi.com/job/Parma-or-any-Chiesi-affiliate-Global-New-Product-Planning-Manager%2C-AIR/1368412057": "2026-12-12",
+  "https://careers.chiesi.com/job/Remote-Clinical-Data-Innovation-Manager/1371094957": "2026-12-12",
+  "https://careers.chiesi.com/job/United-States-Medical-Affairs-Capability-Contractor-CA/1352111457": "2026-12-12"
  },
  "Debiopharm": {
   "8B3589E44F": "2026-12-12"
@@ -65,7 +94,9 @@
  },
  "Galapagos": {},
  "Grünenthal": {},
- "Guerbet": {},
+ "Guerbet": {
+  "https://careers.guerbet.com/job/Shanghai-National-Business-Development-Manager-IR/1379270033": "2026-12-12"
+ },
  "Idorsia": {},
  "Inserm": {
   "https://inserm.softy.pro/offers/230980": "2026-12-12"
@@ -85,20 +116,30 @@
  },
  "Lundbeck": {},
  "Merck KGaA": {
+  "302954": "2026-12-12",
   "304771": "2026-12-12",
+  "305593": "2026-12-12",
+  "305594": "2026-12-12",
   "305713": "2026-12-12",
   "306073": "2026-12-12",
   "306184": "2026-12-12",
   "306210": "2026-12-12",
-  "306639": "2026-12-12"
+  "306639": "2026-12-12",
+  "306724": "2026-12-12"
  },
  "Novartis": {
   "https://www.novartis.com/careers/career-search/job/details/req-10094160-head-due-diligence-and-coordinator-global-health": "2026-12-12",
   "https://www.novartis.com/careers/career-search/job/details/req-10094169-head-due-diligence-and-coordinator-global-health": "2026-12-12",
+  "https://www.novartis.com/careers/career-search/job/details/req-10094265-business-support-trainee": "2026-12-12",
   "https://www.novartis.com/careers/career-search/job/details/req-10094448-commercial-partnership-alliance-senior-manager": "2026-12-12"
  },
  "Novo Nordisk": {
+  "https://careers.novonordisk.com/job/Bangalore-Advanced-Business-Analyst-I-Karn/1464087333": "2026-12-12",
   "https://careers.novonordisk.com/job/Bangkok-Alliance-Manager-Bang/1465330133": "2026-12-12",
+  "https://careers.novonordisk.com/job/Beijing-Competitive-Intelligence-Advisor-Beij/1457438933": "2026-12-12",
+  "https://careers.novonordisk.com/job/Ho-Chi-Minh-City-Business-Development-Manager-Pharmacy-Chains-and-E-health-Viet/1457978333": "2026-12-12",
+  "https://careers.novonordisk.com/job/Plainsboro-Associate-Forecasting-Manager-GLP-1-Diabetes-NJ/1462609233": "2026-12-12",
+  "https://careers.novonordisk.com/job/Plainsboro-Associate-Forecasting-Manager-NJ/1458864133": "2026-12-12",
   "https://careers.novonordisk.com/job/Plainsboro-Senior-Benefits-Manager-Portfolio-Strategy-NJ/1455672633": "2026-12-12",
   "https://careers.novonordisk.com/job/Puteaux-Market-Access-Leader-%C3%8Ele/1463104133": "2026-12-12"
  },
@@ -110,31 +151,63 @@
   "https://careers.recordati.com/job/Hemel-Hempstead-Market-Access-Lead-Central/1380094655": "2026-12-12",
   "https://careers.recordati.com/job/Hemel-Hempstead-Market-Access-Lead-North/1380092855": "2026-12-12",
   "https://careers.recordati.com/job/Hemel-Hempstead-Market-Access-Lead-South/1380095655": "2026-12-12",
-  "https://careers.recordati.com/job/Milano-Search-and-Evaluation-Manager/1369385855": "2026-12-12"
+  "https://careers.recordati.com/job/Milano-Industrial-Business-development-&-Integration-Specialist/1374150655": "2026-12-12",
+  "https://careers.recordati.com/job/Milano-Search-and-Evaluation-Manager/1369385855": "2026-12-12",
+  "https://careers.recordati.com/job/Puteaux-Trainee-Quality%C2%A0Assurance/1378500855": "2026-12-12"
  },
+ "Regeneron": {},
  "Roche": {
+  "202508-121477": "2026-12-12",
+  "202508-121747": "2026-12-12",
+  "202603-108097": "2026-12-12",
+  "202603-108110": "2026-12-12",
+  "202604-108787": "2026-12-12",
+  "202604-109209": "2026-12-12",
+  "202604-109804": "2026-12-12",
+  "202604-110596": "2026-12-12",
+  "202606-116848": "2026-12-12",
+  "202607-118294": "2026-12-12",
   "202607-118746": "2026-12-12",
+  "202607-118803": "2026-12-12",
   "202607-119400": "2026-12-12",
   "202608-120050": "2026-12-12",
+  "202609-123383": "2026-12-12",
   "202609-123583": "2026-12-12",
   "202609-124155": "2026-12-12",
   "202610-127705": "2026-12-12",
   "202611-128725": "2026-12-12",
   "202611-129003": "2026-12-12",
   "202611-129256": "2026-12-12",
+  "202611-129434": "2026-12-12",
+  "202611-129734": "2026-12-12",
   "202611-130232": "2026-12-12",
   "202611-130318": "2026-12-12"
  },
  "STADA": {},
  "STADA (early careers)": {},
  "Sanofi": {
+  "https://jobs.sanofi.com/en/job/%c3%b8sterbro/medical-affairs-intern-neurology/2649/46961507136": "2026-12-12",
+  "https://jobs.sanofi.com/en/job/amsterdam/market-access-intern-health-economics-and-policy-research/2649/47187209536": "2026-12-12",
+  "https://jobs.sanofi.com/en/job/amsterdam/medical-affairs-intern-immunology/2649/46985308032": "2026-12-12",
+  "https://jobs.sanofi.com/en/job/amsterdam/medical-affairs-intern-rare-hematology/2649/46956570240": "2026-12-12",
   "https://jobs.sanofi.com/en/job/berlin/junior-brand-associate-vie-contract/2649/45697179392": "2026-12-12",
   "https://jobs.sanofi.com/en/job/berlin/junior-circular-economy-lead-vie-contract/2649/47245436224": "2026-12-12",
   "https://jobs.sanofi.com/en/job/cambridge/commercial-innovation-and-ai-enablement-lead-alliance-immunology/2649/47386343104": "2026-12-12",
   "https://jobs.sanofi.com/en/job/cambridge/global-publications-lead-respiratory-alliance-immunology/2649/47634727808": "2026-12-12",
+  "https://jobs.sanofi.com/en/job/cambridge/manager-commercial-graduate-program-vaccines/2649/44064222464": "2026-12-12",
+  "https://jobs.sanofi.com/en/job/china/m-and-s-graduate-program-ifb-quality-assurance-manager-beijing/2649/40887900160": "2026-12-12",
   "https://jobs.sanofi.com/en/job/frankfurt-am-main/bench-scientist-mass-spectrometry-vie-contract/2649/47196435264": "2026-12-12",
+  "https://jobs.sanofi.com/en/job/frankfurt-am-main/pharmaziepraktikant-in-im-bereich-medical-affairs-der-franchise-rare-diseases-mai-2028/2649/35514141760": "2026-12-12",
+  "https://jobs.sanofi.com/en/job/hyderabad/associate-project-manager-medical-affairs/2649/46649648640": "2026-12-12",
+  "https://jobs.sanofi.com/en/job/hyderabad/project-manager-medical-affairs/2649/46852479104": "2026-12-12",
+  "https://jobs.sanofi.com/en/job/milan/commercial-graduate-sanofi-italy-skills-accelerator-graduate-programme/2649/47624450304": "2026-12-12",
+  "https://jobs.sanofi.com/en/job/milan/medical-graduate-sanofi-italy-graduate-skills-accelerator-programme/2649/47624450368": "2026-12-12",
   "https://jobs.sanofi.com/en/job/mumbai/strategic-partnership-manager-vaccines-india/2649/47480518272": "2026-12-12",
   "https://jobs.sanofi.com/en/job/prague/partnerships-and-business-excellence-project-manager-fixed-term/2649/47250158144": "2026-12-12",
+  "https://jobs.sanofi.com/en/job/singapore/biotechnologist-trainee-career-conversion-program/2649/45844246784": "2026-12-12",
+  "https://jobs.sanofi.com/en/job/singapore/chemical-technician-trainee-career-conversion-program/2649/47615574464": "2026-12-12",
+  "https://jobs.sanofi.com/en/job/singapore/qc-system-administrator-trainee-career-conversion-program/2649/43633364736": "2026-12-12",
+  "https://jobs.sanofi.com/en/job/singapore/utility-facility-management-engineer-trainee-career-conversion-program/2649/46607642880": "2026-12-12",
   "https://jobs.sanofi.com/en/job/tokyo/alliance-immunology-medical-rhinology-medical-science-liaison/2649/47276776576": "2026-12-12",
   "https://jobs.sanofi.com/en/job/tokyo/alliance-immunology-respiratory-and-rhinology-medical-head/2649/43098972928": "2026-12-12",
   "https://jobs.sanofi.com/en/job/toronto/biostatistician-vie-contract/2649/47628913088": "2026-12-12",
@@ -198,6 +271,8 @@
  "Servier": {
   "https://jobs.servier.com/job/Laval-Gestionnaire%2C-acc%C3%A8s-au-march%C3%A9-Manager%2C-Market-Access-QC/1374950655": "2026-12-12",
   "https://jobs.servier.com/job/SURESNES-Digital-Innovation-Scout-&-AI-product-owner-%28H-F%29-fran-92284/1354061655": "2026-12-12",
+  "https://jobs.servier.com/job/SURESNES-Portfolio-&-Innovation-manager-%28H-F%29-fran-92284/1367878455": "2026-12-12",
+  "https://jobs.servier.com/job/Suresnes-Assistant-Affaires-M%C3%A9dicales-%28HF%29-CDD-18-mois-Fran-92150/1363514555": "2026-12-12",
   "https://jobs.servier.com/job/Suresnes-Stage-Venture-Capital-Fellow-Biotech-Servier-Ventures-%28HF%29-Ile-92150/1375708655": "2026-12-12"
  },
  "Sobi": {
@@ -206,8 +281,10 @@
   "744000162089829": "2026-12-12"
  },
  "Takeda": {
-  "https://jobs.takeda.com/job/cambridge/lead-search-and-evaluation-ai-and-automation-drug-discovery/1113/97161652544": "2026-12-12"
+  "https://jobs.takeda.com/job/cambridge/lead-search-and-evaluation-ai-and-automation-drug-discovery/1113/97161652544": "2026-12-12",
+  "https://jobs.takeda.com/job/mumbai/medical-affairs-operations-specialist-vaccines-non-vaccines/1113/104385144512": "2026-12-12"
  },
+ "Teva": {},
  "UCB": {
   "93756": "2026-12-12",
   "93941": "2026-12-12",
@@ -221,13 +298,17 @@
   "94392": "2026-12-12",
   "94393": "2026-12-12",
   "94452": "2026-12-12",
+  "94505": "2026-12-12",
   "94521": "2026-12-12",
   "94531": "2026-12-12",
+  "94740": "2026-12-12",
   "94801": "2026-12-12",
   "94816": "2026-12-12"
  },
  "VIB (Belgique, transfert de technologie)": {},
+ "Valneva": {},
  "_meta": {
+  "France Travail (Bpifrance, fonds, conseil santé)": "2026-12-12T22:23:53.643706+00:00",
   "France Travail (pharma et R&D)": "2026-12-12T22:07:32.806485+00:00",
   "Recherche générale (Adzuna)": "2026-12-12T17:48:32.534666+00:00"
  }
