@@ -1,0 +1,241 @@
+# Configuration de la veille
+# Un terme écrit en MAJUSCULES (VIE, S&E, BD) est cherché en respectant la casse.
+# Les autres termes sont cherchés sans tenir compte des majuscules ni des accents.
+
+# Termes tapés dans le moteur de recherche des sites (Workday, SmartRecruiters, pages avec {q})
+recherches:
+  - external innovation
+  - search and evaluation
+  - business development
+  - partnering
+  - alliance
+  - scouting
+  - VIE
+
+filtres:
+  # Une offre est retenue si son TITRE contient au moins un de ces termes
+  mots_cles:
+    - external innovation
+    - innovation externe
+    - open innovation
+    - search and evaluation
+    - search & evaluation
+    - S&E
+    - business development
+    - business developer
+    - BD
+    - partnering
+    - partnership
+    - partnerships
+    - partenariat
+    - partenariats
+    - alliance
+    - alliances
+    - licensing
+    - scouting
+    - transactions
+    - corporate development
+    - valorisation
+    - transfert de technologie
+    - technology transfer
+    - venture
+    - ventures
+    - VIE
+    - V.I.E
+  # Une offre est écartée si son titre contient un de ces termes
+  exclure:
+    - director
+    - directeur
+    - directrice
+    - head of
+    - vice president
+    - VP
+    - sales representative
+    - key account
+  # Laisser vide pour tous les pays. Exemple : [France, Switzerland, Suisse, Belgium, Belgique, Canada, Boston, Massachusetts]
+  lieux: []
+
+# Niveau d'expérience : chaque nouvelle offre est ouverte et sa description lue.
+# 0 à 2 ans exigés ou profil débutant => alerte urgente. Un VIE => toujours alerte urgente.
+# Au delà de annees_max ans exigés => offre écartée sans notification.
+niveau:
+  annees_max: 4
+
+# Si la description ne précise pas l'expérience, ces mots dans le titre suffisent pour une alerte urgente
+priorite:
+  - VIE
+  - V.I.E
+  - junior
+  - graduate
+  - entry level
+  - jeune diplome
+  - debutant
+  - analyst
+  - analyste
+  - associate
+  - intern
+  - internship
+  - stage
+  - stagiaire
+  - alternance
+  - trainee
+  - fellow
+  - fellowship
+
+# CV ATS sur mesure (nécessite les secrets ANTHROPIC_API_KEY et CV_BASE)
+# Pour chaque nouvelle offre junior ou VIE, un CV Word adapté part en pièce jointe du mail.
+cv:
+  actif: true
+  max_par_passage: 5
+  toutes_les_offres: false   # true = aussi pour les offres non prioritaires
+
+notifications:
+  # true = ne recevoir QUE les alertes junior et VIE
+  seulement_prioritaires: false
+  # Le sujet ntfy se met de préférence dans les secrets GitHub (NTFY_TOPIC)
+  ntfy_topic: ""
+  lien_rapport: ""   # ex. https://github.com/<ton_compte>/veille-offres/blob/main/dernieres_offres.md
+
+# Types disponibles : workday, page, greenhouse, lever, smartrecruiters, ashby
+# Pour Workday : coller l'adresse du site carrières (https://xxx.wdN.myworkdayjobs.com/NomDuSite)
+# Pour une page HTML : l'URL de la liste d'offres + motif_lien = morceau d'adresse commun aux liens d'offres
+sources:
+  # Grandes pharmas sur Workday
+  - nom: AstraZeneca
+    type: workday
+    url: https://astrazeneca.wd3.myworkdayjobs.com/Careers
+  - nom: Pfizer
+    type: workday
+    url: https://pfizer.wd1.myworkdayjobs.com/PfizerCareers
+  - nom: Lilly
+    type: workday
+    url: https://lilly.wd5.myworkdayjobs.com/LLY
+  - nom: GSK
+    type: workday
+    url: https://gsk.wd5.myworkdayjobs.com/GSKCareers
+  - nom: Bristol Myers Squibb
+    type: workday
+    url: https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS
+  - nom: Johnson & Johnson
+    type: workday
+    url: https://jj.wd5.myworkdayjobs.com/JJ
+  - nom: Moderna
+    type: workday
+    url: https://modernatx.wd1.myworkdayjobs.com/M_tx
+
+  # Sites carrières maison (page HTML)
+  - nom: Novartis
+    type: page
+    url: https://www.novartis.com/careers/career-search?search_api_fulltext={q}
+    motif_lien: /careers/career-search/job/details/
+  - nom: Sanofi
+    type: page
+    url: https://jobs.sanofi.com/en/search-jobs/{q}
+    motif_lien: /job/
+  - nom: Takeda
+    type: page
+    url: https://jobs.takeda.com/search-jobs/{q}
+    motif_lien: /job/
+
+  - nom: Ipsen
+    type: workday
+    url: https://ipsen.wd103.myworkdayjobs.com/en-US/Ipsen_Careers
+  - nom: AbbVie
+    type: smartrecruiters
+    entreprise: AbbVie
+  - nom: Angelini Pharma
+    type: smartrecruiters
+    entreprise: AngeliniPharmaSpa
+  - nom: Servier
+    type: page
+    url: https://jobs.servier.com/search/?q={q}&sortColumn=referencedate&sortDirection=desc
+    motif_lien: /job/.+/\d+
+  - nom: Novo Nordisk
+    type: page
+    url: https://careers.novonordisk.com/search/?q={q}&sortColumn=referencedate&sortDirection=desc
+    motif_lien: /job/.+/\d+
+  - nom: Roche
+    type: phenom
+    url: https://careers.roche.com/global/en
+  - nom: UCB
+    type: phenom
+    url: https://careers.ucb.com/global/en
+  - nom: Merck KGaA
+    type: phenom
+    url: https://careers.merckgroup.com/global/en
+  - nom: Abbott
+    type: phenom
+    url: https://www.jobs.abbott/us/en   # adresse à confirmer avec le mode vérification
+
+  # Instituts de recherche (filtres adaptés aux intitulés français)
+  - nom: CEA
+    type: talentsoft
+    url: https://www.emploi.cea.fr
+    mots_cles: &mots_instituts [partenariat, partenariats, partnership, partnerships, valorisation, innovation,
+                transfert de technologie, technology transfer, business, licensing, propriete intellectuelle,
+                start up, startup, entrepreneuriat, creation d'entreprise, chef de projet innovation,
+                chargee de mission, charge de mission, chargee d'affaires, charge d'affaires, projets scientifiques internationaux,
+                grants, VIE, external innovation, search and evaluation]
+    exclure: &exclure_instituts [these, doctorat, doctorant, doctorante, postdoc, post doc, post doctorant, post doctorat,
+              technicien, technicienne, travaux, nucleaire, CVC, maintenance, directeur, directrice, director, head of]
+  - nom: Institut Pasteur
+    type: talentsoft
+    url: https://emploi.pasteur.fr
+    lcid: 2057
+    mots_cles: *mots_instituts
+    exclure: *exclure_instituts
+  - nom: Institut Curie
+    type: talentsoft
+    url: https://institutcurie-cand.talent-soft.com
+    mots_cles: *mots_instituts
+    exclure: *exclure_instituts
+  - nom: Gustave Roussy
+    type: talentsoft
+    url: https://www.emploi.gustaveroussy.fr
+    mots_cles: *mots_instituts
+    exclure: *exclure_instituts
+  - nom: Inserm
+    type: page
+    url: https://inserm.softy.pro/offers?page={page}
+    pages: 3
+    motif_lien: /offers/\d+$
+    mots_cles: *mots_instituts
+    exclure: *exclure_instituts
+  - nom: Institut du Cerveau (ICM)
+    type: page
+    url: https://offres.institutducerveau-icm.org/fr/jobs
+    motif_lien: /fr/jobs/\d+-\d+
+    mots_cles: *mots_instituts
+    exclure: *exclure_instituts
+
+  - nom: CNRS
+    type: page
+    url: https://emploi.cnrs.fr/Offres/Recherche.aspx
+    motif_lien: /Offres/(CDD|Fonctionnaire)/
+    mots_cles: *mots_instituts
+    exclure: *exclure_instituts
+  - nom: AP-HP
+    type: page
+    # offres AP-HP publiées sur Choisir le service public (adresse de recherche à confirmer)
+    url: https://choisirleservicepublic.gouv.fr/nos-offres/filtres/mot-cles/{q}/
+    recherches: [APHP partenariats, APHP valorisation, APHP innovation, APHP recherche]
+    motif_lien: reference-APHP
+    mots_cles: *mots_instituts
+    exclure: *exclure_instituts
+
+  # Modèles pour ajouter d'autres entreprises (retirer le # pour activer)
+  # - nom: Exemple Greenhouse
+  #   type: greenhouse
+  #   entreprise: nomdelentreprise      # boards.greenhouse.io/nomdelentreprise
+  # - nom: Exemple Lever
+  #   type: lever
+  #   entreprise: nomdelentreprise      # jobs.lever.co/nomdelentreprise
+  # - nom: Exemple SmartRecruiters
+  #   type: smartrecruiters
+  #   entreprise: NomEntreprise         # jobs.smartrecruiters.com/NomEntreprise
+  # - nom: Exemple institut
+  #   type: page
+  #   url: https://exemple.fr/offres-emploi
+  #   motif_lien: /offre
+  #   # Filtres propres à cette source (remplacent les filtres généraux) :
+  #   mots_cles: [partenariat, valorisation, innovation, business]

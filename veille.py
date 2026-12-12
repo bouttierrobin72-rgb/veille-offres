@@ -1,0 +1,699 @@
+#!/usr/bin/env python3
+"""
+Veille offres d'emploi : détecte les nouvelles offres publiées sur les sites carrières
+des entreprises (Workday, Greenhouse, Lever, SmartRecruiters, Ashby, ou simple page HTML),
+filtre sur des mots clés, et envoie une notification (téléphone via ntfy, et/ou mail).
+
+Usage :
+    python veille.py                 # exécution normale
+    python veille.py --verifier      # teste chaque source sans rien enregistrer ni notifier
+    python veille.py --sans-notif    # met à jour l'état sans envoyer de notification
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import html
+import json
+import os
+import re
+import smtplib
+import sys
+import time
+import unicodedata
+import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
+from email.mime.multipart import MIMEMultipart
+from email.mime.text import MIMEText
+from pathlib import Path
+from urllib.parse import urljoin, urlparse, urlunparse, quote
+
+import requests
+import yaml
+from bs4 import BeautifulSoup
+
+ICI = Path(__file__).resolve().parent
+FICHIER_CONFIG = ICI / "config.yaml"
+FICHIER_ETAT = ICI / "etat_offres.json"
+FICHIER_RAPPORT = ICI / "dernieres_offres.md"
+
+UA = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+)
+TIMEOUT = 30
+JOURS_CONSERVATION = 240  # on oublie les offres vues il y a plus de 8 mois
+
+
+# ----------------------------------------------------------------------------
+# Outils texte
+# ----------------------------------------------------------------------------
+def sans_accents(texte: str) -> str:
+    texte = unicodedata.normalize("NFKD", texte or "")
+    return "".join(c for c in texte if not unicodedata.combining(c))
+
+
+def nettoyer(texte: str) -> str:
+    return re.sub(r"\s+", " ", (texte or "")).strip()
+
+
+def compiler_motif(terme: str) -> re.Pattern:
+    """Un terme écrit en MAJUSCULES (ex. VIE, S&E) est cherché en respectant la casse,
+    les autres sans tenir compte de la casse ni des accents. Recherche sur mot entier."""
+    sensible = terme.isupper()
+    t = sans_accents(terme)
+    motif = r"(?<![\w])" + re.escape(t).replace(r"\ ", r"[\s\-_/]+") + r"(?![\w])"
+    return re.compile(motif, 0 if sensible else re.IGNORECASE)
+
+
+class Filtre:
+    def __init__(self, inclure, exclure, lieux):
+        self.inclure = [compiler_motif(t) for t in (inclure or [])]
+        self.exclure = [compiler_motif(t) for t in (exclure or [])]
+        self.lieux = [compiler_motif(t) for t in (lieux or [])]
+
+    def accepte(self, offre: dict) -> bool:
+        # écriture inclusive : "Chargé.e", "Chargé(e)", "Chargé·e" => "Chargé"
+        titre = re.sub(r"(?:\(e\)|\(ne\)|[.·]e|[.·]ne)(?![\w])", "", sans_accents(offre.get("titre", "")))
+        lieu = sans_accents(offre.get("lieu", ""))
+        if self.inclure and not any(m.search(titre) for m in self.inclure):
+            return False
+        if any(m.search(titre) for m in self.exclure):
+            return False
+        if self.lieux and lieu and not any(m.search(lieu) or m.search(titre) for m in self.lieux):
+            # lieu connu mais hors zone ; si le lieu est inconnu ou vague on garde l'offre
+            if not re.search(r"\d+\s+(locations|sites|lieux)", lieu, re.IGNORECASE):
+                return False
+        return True
+
+
+# ----------------------------------------------------------------------------
+# Connecteurs
+# ----------------------------------------------------------------------------
+session = requests.Session()
+session.headers.update({"User-Agent": UA, "Accept-Language": "en,fr;q=0.8"})
+
+
+def offre(id_, titre, url, lieu="", date=""):
+    return {"id": str(id_), "titre": nettoyer(titre), "url": url, "lieu": nettoyer(lieu), "date": nettoyer(date)}
+
+
+def source_workday(src, recherches):
+    """URL attendue : https://<tenant>.wdN.myworkdayjobs.com/[langue/]<site>"""
+    u = urlparse(src["url"].rstrip("/"))
+    morceaux = [m for m in u.path.split("/") if m]
+    if not morceaux:
+        raise ValueError("URL Workday incomplète (il manque le nom du site après le domaine)")
+    site = morceaux[-1]
+    tenant = u.netloc.split(".")[0]
+    api = f"{u.scheme}://{u.netloc}/wday/cxs/{tenant}/{site}/jobs"
+    base = f"{u.scheme}://{u.netloc}/{'/'.join(morceaux)}"
+    pages = int(src.get("pages", 3))
+    resultats = {}
+    for terme in recherches or [""]:
+        for p in range(pages):
+            corps = {"appliedFacets": {}, "limit": 20, "offset": p * 20, "searchText": terme}
+            r = session.post(api, json=corps, timeout=TIMEOUT,
+                             headers={"Accept": "application/json", "Content-Type": "application/json"})
+            r.raise_for_status()
+            data = r.json()
+            postes = data.get("jobPostings", []) or []
+            for j in postes:
+                chemin = j.get("externalPath", "")
+                if not chemin:
+                    continue
+                o = offre(chemin, j.get("title", ""), base + chemin,
+                          j.get("locationsText", ""), j.get("postedOn", ""))
+                o["api_detail"] = f"{u.scheme}://{u.netloc}/wday/cxs/{tenant}/{site}{chemin}"
+                resultats[chemin] = o
+            if len(postes) < 20 or (p + 1) * 20 >= int(data.get("total", 0) or 0):
+                break
+            time.sleep(0.5)
+    return list(resultats.values())
+
+
+def source_greenhouse(src, recherches):
+    jeton = src["entreprise"]
+    r = session.get(f"https://boards-api.greenhouse.io/v1/boards/{jeton}/jobs", timeout=TIMEOUT)
+    r.raise_for_status()
+    return [offre(j["id"], j.get("title", ""), j.get("absolute_url", ""),
+                  (j.get("location") or {}).get("name", ""), j.get("updated_at", "")[:10])
+            for j in r.json().get("jobs", [])]
+
+
+def source_lever(src, recherches):
+    nom = src["entreprise"]
+    domaine = "api.eu.lever.co" if src.get("europe") else "api.lever.co"
+    r = session.get(f"https://{domaine}/v0/postings/{nom}?mode=json", timeout=TIMEOUT)
+    r.raise_for_status()
+    return [offre(j["id"], j.get("text", ""), j.get("hostedUrl", ""),
+                  (j.get("categories") or {}).get("location", ""))
+            for j in r.json()]
+
+
+def source_smartrecruiters(src, recherches):
+    nom = src["entreprise"]
+    resultats = {}
+    for terme in recherches or [""]:
+        r = session.get(f"https://api.smartrecruiters.com/v1/companies/{nom}/postings",
+                        params={"q": terme, "limit": 100}, timeout=TIMEOUT)
+        r.raise_for_status()
+        for j in r.json().get("content", []):
+            loc = j.get("location") or {}
+            lieu = ", ".join(x for x in [loc.get("city"), loc.get("country")] if x)
+            resultats[j["id"]] = offre(j["id"], j.get("name", ""),
+                                       f"https://jobs.smartrecruiters.com/{nom}/{j['id']}",
+                                       lieu, (j.get("releasedDate") or "")[:10])
+    return list(resultats.values())
+
+
+def source_ashby(src, recherches):
+    nom = src["entreprise"]
+    r = session.get(f"https://api.ashbyhq.com/posting-api/job-board/{nom}", timeout=TIMEOUT)
+    r.raise_for_status()
+    return [offre(j["id"], j.get("title", ""), j.get("jobUrl", ""), j.get("location", ""),
+                  (j.get("publishedAt") or "")[:10])
+            for j in r.json().get("jobs", [])]
+
+
+def url_canonique(url: str) -> str:
+    u = urlparse(url)
+    return urlunparse((u.scheme, u.netloc, u.path.rstrip("/"), "", "", ""))
+
+
+def source_page(src, recherches):
+    """Page HTML classique : on récupère tous les liens dont l'adresse correspond à
+    `motif_lien`. Si l'URL contient {q}, la page est chargée une fois par terme de recherche."""
+    motif = re.compile(src.get("motif_lien", r"/jobs?/"))
+    urls = [src["url"]]
+    if "{q}" in src["url"]:
+        urls = [u.replace("{q}", quote(t)) for u in urls for t in (recherches or [""])]
+    if "{page}" in src["url"]:
+        urls = [u.replace("{page}", str(n)) for u in urls for n in range(1, int(src.get("pages", 3)) + 1)]
+    resultats = {}
+    for page_url in urls:
+        r = session.get(page_url, timeout=TIMEOUT)
+        r.raise_for_status()
+        soupe = BeautifulSoup(r.text, "html.parser")
+        for a in soupe.find_all("a", href=True):
+            lien = urljoin(page_url, a["href"])
+            if not motif.search(lien):
+                continue
+            titre = nettoyer(a.get_text(" ")) or a.get("title", "") or a.get("aria-label", "")
+            if not titre or len(titre) < 4:
+                continue
+            cle = url_canonique(lien) if src.get("ignorer_parametres", True) else lien
+            if cle not in resultats or len(titre) > len(resultats[cle]["titre"]):
+                resultats[cle] = offre(cle, titre[:200], lien)
+        time.sleep(0.5)
+    return list(resultats.values())
+
+
+def lire_rss(url):
+    r = session.get(url, timeout=TIMEOUT)
+    r.raise_for_status()
+    racine = ET.fromstring(r.content)
+    items = racine.iter("item")
+    resultats = []
+    for it in items:
+        titre = (it.findtext("title") or "").strip()
+        lien = (it.findtext("link") or "").strip()
+        guid = (it.findtext("guid") or lien).strip()
+        desc = BeautifulSoup(it.findtext("description") or "", "html.parser").get_text(" ")
+        if titre and lien:
+            resultats.append(offre(guid, titre, lien, desc[:120], it.findtext("pubDate") or ""))
+    return resultats
+
+
+def source_rss(src, recherches):
+    return lire_rss(src["url"])
+
+
+def source_talentsoft(src, recherches):
+    """Sites carrières Talentsoft (CEA, Pasteur, Curie, Gustave Roussy…).
+    `url` = racine du site, ex. https://www.emploi.cea.fr . On lit le flux RSS de toutes les offres,
+    et à défaut les premières pages de la liste."""
+    base = src["url"].rstrip("/")
+    lcid = src.get("lcid", 1036)
+    try:
+        offres_rss = lire_rss(f"{base}/handlers/offerRss.ashx?LCID={lcid}")
+        if offres_rss:
+            return offres_rss
+    except Exception as e:
+        print(f"  [{src.get('nom')}] RSS indisponible ({e}), lecture de la liste")
+    liste = src.get("liste", "offre-de-emploi/liste-toutes-offres.aspx" if lcid == 1036 else "job/list-of-all-jobs.aspx")
+    return source_page({**src, "url": f"{base}/{liste}?page={{page}}&LCID={lcid}",
+                        "motif_lien": src.get("motif_lien", r"/(offre-de-emploi/emploi|job/job)-.*_\d+\.aspx")}, recherches)
+
+
+
+# ----------------------------------------------------------------------------
+# Évaluation du niveau d'expérience (lecture de la description de chaque nouvelle offre)
+# ----------------------------------------------------------------------------
+NB = r"(\d{1,2})"
+MOTIFS_ANNEES = [
+    # "3+ years of experience", "3 to 5 years of relevant experience", "minimum 2 years' experience"
+    re.compile(NB + r"\s*(?:\+|or more|plus)?\s*(?:(?:-|to|a|–|/)\s*\d{1,2}\s*\+?\s*)?(?:years?|yrs?)'?s?\s+(?:of\s+)?(?:\w+\s+){0,4}?experience", re.I),
+    # "experience of 3 years", "experience: 2+ years"
+    re.compile(r"experience\s*(?:of|:)?\s*(?:at least|minimum|min\.?)?\s*" + NB + r"\s*(?:(?:-|to|–)\s*\d{1,2}\s*)?\+?\s*(?:years?|yrs?)", re.I),
+    # "3 ans d'expérience", "2 à 4 ans d'expérience", "minimum 5 années d'expérience"
+    re.compile(NB + r"\s*(?:(?:a|-|–|/)\s*\d{1,2}\s*)?(?:ans|annees)\s+(?:minimum\s+)?(?:d['’ ]\s*)?(?:\w+\s+){0,3}?experience", re.I),
+    # "expérience de 3 ans", "expérience d'au moins 2 ans", "expérience minimum de 4 ans"
+    re.compile(r"experience\s+(?:\w+\s+){0,3}?(?:de|d['’]au moins|d['’]environ|minimum de|d['’]un minimum de|:)?\s*" + NB + r"\s*(?:(?:a|-|–)\s*\d{1,2}\s*)?(?:ans|annees)", re.I),
+]
+MOTIFS_JUNIOR = re.compile(
+    r"jeunes? diplome|debutant|premiere experience|entry[\s\-]?level|new grad|recent graduate|"
+    r"graduate programme|graduate program|no (?:prior )?experience (?:is )?required|0\s*(?:-|to|a)\s*[12]\s*(?:years?|ans)|"
+    r"less than (?:2|two) years|moins de (?:2|deux) ans|junior", re.I)
+MOTIFS_VIE = re.compile(r"\bV\.?I\.?E\b|volontariat international|volontaire international", 0)
+
+
+def texte_offre(o):
+    """Récupère le texte complet de l'offre (API Workday si disponible, sinon la page)."""
+    if o.get("api_detail"):
+        r = session.get(o["api_detail"], timeout=TIMEOUT, headers={"Accept": "application/json"})
+        r.raise_for_status()
+        info = r.json().get("jobPostingInfo", {})
+        return BeautifulSoup(info.get("jobDescription", ""), "html.parser").get_text(" ")
+    r = session.get(o["url"], timeout=TIMEOUT)
+    r.raise_for_status()
+    soupe = BeautifulSoup(r.text, "html.parser")
+    # 1) données structurées JobPosting (présentes sur beaucoup de sites carrières)
+    for bloc in soupe.find_all("script", type="application/ld+json"):
+        try:
+            data = json.loads(bloc.string or "")
+        except ValueError:
+            continue
+        for d in (data if isinstance(data, list) else [data]):
+            if isinstance(d, dict) and d.get("description"):
+                return BeautifulSoup(d["description"], "html.parser").get_text(" ")
+    for t in soupe(["script", "style", "nav", "header", "footer"]):
+        t.decompose()
+    texte = soupe.get_text(" ")
+    # 2) page rendue en JavaScript : description cachée dans le JSON de la page
+    if len(nettoyer(texte)) < 800:
+        for m in re.finditer(r'"description"\s*:\s*"((?:\\.|[^"\\])*)"', r.text):
+            try:
+                desc = json.loads('"' + m.group(1) + '"')
+            except ValueError:
+                continue
+            if len(desc) > 300:
+                return BeautifulSoup(desc, "html.parser").get_text(" ")
+    return texte
+
+
+def evaluer_regles(titre, texte):
+    t = sans_accents(texte)
+    bornes = []
+    for m in MOTIFS_ANNEES:
+        for x in m.finditer(t):
+            n = int(x.group(1))
+            if 0 <= n <= 15:
+                bornes.append(n)
+    vie = bool(MOTIFS_VIE.search(titre) or MOTIFS_VIE.search(texte[:3000]) or
+               re.search(r"volontariat international", t, re.I))
+    if bornes:
+        annees = max(bornes)  # l'exigence principale est en général la plus élevée
+        niveau = "junior" if annees <= 2 else ("confirme" if annees <= 4 else "senior")
+        return {"niveau": niveau, "annees_min": annees, "vie": vie,
+                "raison": f"{annees} an(s) d'expérience demandé(s)"}
+    if MOTIFS_JUNIOR.search(sans_accents(titre)) or MOTIFS_JUNIOR.search(t):
+        return {"niveau": "junior", "annees_min": None, "vie": vie, "raison": "profil débutant mentionné"}
+    return {"niveau": "inconnu", "annees_min": None, "vie": vie, "raison": "expérience non précisée"}
+
+
+def evaluer_claude(titre, texte):
+    """Évaluation par Claude si une clé API est fournie (secret ANTHROPIC_API_KEY)."""
+    cle = os.environ.get("ANTHROPIC_API_KEY")
+    if not cle:
+        return None
+    consigne = (
+        "Tu évalues une offre d'emploi pour un jeune diplômé (pharmacien et ingénieur, environ 1 an "
+        "d'expérience en stages). Réponds UNIQUEMENT en JSON : "
+        '{"niveau": "junior"|"confirme"|"senior"|"inconnu", "annees_min": nombre ou null, '
+        '"vie": true|false, "raison": "phrase courte en français"}. '
+        "junior = 0 à 2 ans d'expérience exigés ou profil débutant accepté ; confirme = 3 ou 4 ans ; "
+        "senior = 5 ans ou plus ou poste de management. vie = Volontariat International en Entreprise.\n\n"
+        f"TITRE : {titre}\n\nDESCRIPTION :\n{nettoyer(texte)[:7000]}"
+    )
+    r = session.post("https://api.anthropic.com/v1/messages", timeout=60, json={
+        "model": os.environ.get("CLAUDE_MODEL", "claude-haiku-5-5"),
+        "max_tokens": 200,
+        "messages": [{"role": "user", "content": consigne}],
+    }, headers={"x-api-key": cle, "anthropic-version": "2023-06-01", "content-type": "application/json"})
+    r.raise_for_status()
+    brut = "".join(b.get("text", "") for b in r.json().get("content", []))
+    return json.loads(re.search(r"\{.*\}", brut, re.S).group(0))
+
+
+# ----------------------------------------------------------------------------
+# Sponsoring de visa : on écarte les offres hors UE qui refusent de sponsoriser (sauf VIE)
+# ----------------------------------------------------------------------------
+REFUS_SPONSOR = re.compile(
+    r"(will not|cannot|can ?not|unable to|does not|do not|not able to|won'?t|is not able to)\s+(?:\w+\s+){0,2}?sponsor"
+    r"|sponsorship\s+(?:is\s+)?(?:not|will not be|cannot be)\s+(?:available|provided|offered|considered)"
+    r"|no\s+(?:visa\s+|immigration\s+)?sponsorship"
+    r"|without\s+(?:the\s+need\s+for\s+)?(?:current\s+or\s+future\s+|any\s+)?(?:visa\s+|employer\s+|immigration\s+)?sponsorship"
+    r"|not\s+eligible\s+for\s+(?:visa\s+)?sponsorship"
+    r"|(?:must|need to|required to)\s+(?:already\s+)?have\s+(?:the\s+|an?\s+)?(?:existing\s+|full\s+)?right to work in the (?:uk|united kingdom)"
+    r"|pas de (?:sponsoring|parrainage)|aucun (?:sponsoring|parrainage)|sans (?:sponsoring|parrainage)", re.I)
+SPONSOR_OK = re.compile(r"(?:visa\s+)?sponsorship\s+(?:is\s+)?(?:available|offered|provided)|will sponsor|able to sponsor", re.I)
+ZONE_LIBRE = re.compile(
+    r"\b(France|Paris|Lyon|Lille|Saclay|Suresnes|Switzerland|Suisse|Schweiz|Basel|Bale|Geneva|Geneve|Zurich|Lausanne|"
+    r"Belgium|Belgique|Brussels|Bruxelles|Braine|Germany|Deutschland|Allemagne|Munich|Berlin|Darmstadt|Ingelheim|"
+    r"Netherlands|Pays Bas|Amsterdam|Leiden|Ireland|Irlande|Dublin|Cork|Spain|Espagne|Madrid|Barcelona|Italy|Italie|Rome|Roma|Milan|"
+    r"Sweden|Suede|Gothenburg|Goteborg|Stockholm|Denmark|Danemark|Copenhagen|Soborg|Austria|Autriche|Vienna|Kundl|Schaftenau|"
+    r"Portugal|Lisbon|Poland|Pologne|Warsaw|Luxembourg|Norway|Norvege|Oslo|Finland|Helsinki|Europe|EU|EMEA)\b", re.I)
+ZONE_VISA = re.compile(
+    r"\b(USA|United States|U\.S\.|US|Canada|Montreal|Toronto|Boston|Cambridge, MA|Massachusetts|New Jersey|NJ|New York|California|"
+    r"San Francisco|San Diego|Illinois|Chicago|Texas|North Carolina|Pennsylvania|Connecticut|Indianapolis|Seattle|"
+    r"United Kingdom|UK|England|London|Macclesfield|Stevenage|Japan|China|Singapore|Australia|Dubai|UAE)\b")
+
+
+def verdict_sponsor(o, texte):
+    """Renvoie 'refus', 'ok' ou None."""
+    t = sans_accents(texte or "")
+    if REFUS_SPONSOR.search(t):
+        lieu = sans_accents(o.get("lieu", "") + " " + o.get("titre", ""))
+        if ZONE_LIBRE.search(lieu) and not ZONE_VISA.search(lieu):
+            return None  # poste en UE ou en Suisse : un citoyen français n'a pas besoin de visa
+        return "refus"
+    if SPONSOR_OK.search(t):
+        return "ok"
+    return None
+
+
+def evaluer_offre(o):
+    try:
+        texte = texte_offre(o)
+    except Exception as e:
+        texte = ""
+        print(f"  [détail] {o['titre']} : page illisible ({e})")
+    res = None
+    if texte:
+        try:
+            res = evaluer_claude(o["titre"], texte)
+        except Exception as e:
+            print(f"  [claude] échec, règles utilisées : {e}")
+    res = res or evaluer_regles(o["titre"], texte)
+    out = {**o, **{k: res.get(k) for k in ("niveau", "annees_min", "vie", "raison")}}
+    out["sponsor"] = verdict_sponsor(o, texte)
+    out["texte"] = nettoyer(texte)[:9000]
+    return out
+
+
+def source_phenom(src, recherches):
+    """Sites carrières Phenom (Roche, UCB, Merck KGaA, Abbott…).
+    `url` = racine avec langue, ex. https://careers.roche.com/global/en .
+    Les offres sont lues dans les données JSON intégrées à la page de résultats."""
+    base = src["url"].rstrip("/")
+    resultats = {}
+    for terme in recherches or [""]:
+        r = session.get(f"{base}/search-results", params={"keywords": terme}, timeout=TIMEOUT)
+        r.raise_for_status()
+        i = r.text.find("phApp.ddo")
+        jobs = []
+        if i >= 0:
+            debut = r.text.find("{", i)
+            try:
+                ddo, _ = json.JSONDecoder().raw_decode(r.text[debut:])
+                jobs = (((ddo.get("eagerLoadRefineSearch") or {}).get("data") or {}).get("jobs")) or []
+            except ValueError:
+                jobs = []
+        for j in jobs:
+            jid = j.get("jobId") or j.get("jobSeqNo")
+            if not jid:
+                continue
+            lieu = j.get("location") or ", ".join(x for x in [j.get("city"), j.get("country")] if x)
+            resultats[jid] = offre(jid, j.get("title", ""), f"{base}/job/{jid}", lieu, (j.get("postedDate") or "")[:10])
+        if not jobs:  # repli : liens présents dans la page
+            for o in source_page({**src, "url": r.url, "motif_lien": src.get("motif_lien", r"/job/")}, None):
+                resultats.setdefault(o["id"], o)
+        time.sleep(0.5)
+    return list(resultats.values())
+
+
+CONNECTEURS = {
+    "phenom": source_phenom,
+    "rss": source_rss,
+    "talentsoft": source_talentsoft,
+    "workday": source_workday,
+    "greenhouse": source_greenhouse,
+    "lever": source_lever,
+    "smartrecruiters": source_smartrecruiters,
+    "ashby": source_ashby,
+    "page": source_page,
+}
+
+
+# ----------------------------------------------------------------------------
+# Notifications
+# ----------------------------------------------------------------------------
+def notifier_ntfy(nouvelles, config):
+    """Les offres prioritaires (VIE, junior, graduate…) partent une par une en alerte urgente.
+    Les autres partent une par une si elles sont peu nombreuses, sinon en un résumé."""
+    sujet = os.environ.get("NTFY_TOPIC") or config.get("notifications", {}).get("ntfy_topic")
+    if not sujet:
+        return
+    serveur = os.environ.get("NTFY_SERVER", "https://ntfy.sh").rstrip("/")
+    prio = [o for o in nouvelles if o.get("prioritaire")]
+    autres = [o for o in nouvelles if not o.get("prioritaire")]
+    if config.get("notifications", {}).get("seulement_prioritaires"):
+        autres = []
+
+    def unitaire(o, urgent):
+        return {
+            "topic": sujet,
+            "title": (("🚨 " if urgent else "") + f"{o['entreprise']} : {o['titre']}")[:250],
+            "message": " | ".join(x for x in [("VIE" if o.get("vie") else None), o.get("raison"),
+                                               ("visa sponsorisé" if o.get("sponsor") == "ok" else None),
+                                               ("CV prêt dans ta boîte mail" if o.get("cv_fichier") else None),
+                                               o.get("lieu", "")[:60], o.get("date")] if x) or "Nouvelle offre",
+            "click": o["url"],
+            "priority": 5 if urgent else 3,
+            "tags": ["rotating_light" if urgent else "briefcase"],
+        }
+
+    messages = [unitaire(o, True) for o in prio]
+    if len(autres) <= 5:
+        messages += [unitaire(o, False) for o in autres]
+    else:
+        lignes = [f"{o['entreprise']} : {o['titre']}" for o in autres[:25]]
+        if len(autres) > 25:
+            lignes.append(f"et {len(autres) - 25} autres")
+        messages.append({
+            "topic": sujet,
+            "title": f"{len(autres)} nouvelles offres",
+            "message": "\n".join(lignes),
+            "click": config.get("notifications", {}).get("lien_rapport", ""),
+            "priority": 3,
+            "tags": ["briefcase"],
+        })
+    for m in messages:
+        if not m.get("click"):
+            m.pop("click", None)
+        try:
+            session.post(serveur, data=json.dumps(m).encode("utf-8"), timeout=TIMEOUT,
+                         headers={"Content-Type": "application/json"}).raise_for_status()
+        except Exception as e:
+            print(f"[ntfy] échec : {e}")
+
+
+def notifier_mail(nouvelles, config):
+    user = os.environ.get("SMTP_USER")
+    mdp = os.environ.get("SMTP_PASSWORD")
+    dest = os.environ.get("MAIL_TO") or user
+    if not (user and mdp and dest):
+        return
+    hote = os.environ.get("SMTP_HOST", "smtp.gmail.com")
+    port = int(os.environ.get("SMTP_PORT", "465"))
+    lignes = "".join(
+        f"<tr><td><b>{html.escape(o['entreprise'])}</b></td>"
+        f"<td><a href=\"{html.escape(o['url'])}\">{html.escape(o['titre'])}</a></td>"
+        f"<td>{html.escape(o.get('lieu', ''))}</td></tr>"
+        for o in nouvelles
+    )
+    corps = (f"<p>{len(nouvelles)} nouvelle(s) offre(s) détectée(s) :</p>"
+             f"<table cellpadding='6' border='1' style='border-collapse:collapse'>"
+             f"<tr><th>Entreprise</th><th>Poste</th><th>Lieu</th></tr>{lignes}</table>")
+    cvs = [o for o in nouvelles if o.get("cv_fichier")]
+    if cvs:
+        corps += "<p><b>CV adaptés en pièce jointe :</b></p><ul>" + "".join(
+            f"<li>{html.escape(o['entreprise'])} : {html.escape(o['titre'])} ({html.escape(o.get('cv_langue', ''))})"
+            + (f"<br><small>Mots clés de l'offre absents de ton CV (à ajouter seulement si c'est vrai) : "
+               f"{html.escape(', '.join(o.get('cv_absents', [])))}</small>" if o.get("cv_absents") else "")
+            + "</li>" for o in cvs) + "</ul>"
+    msg = MIMEMultipart("mixed")
+    msg["Subject"] = (f"🚨 " if any(o.get("prioritaire") for o in nouvelles) else "") + \
+        f"Veille offres : {len(nouvelles)} nouvelle(s) offre(s)"
+    msg["From"] = user
+    msg["To"] = dest
+    msg.attach(MIMEText(corps, "html", "utf-8"))
+    from email.mime.application import MIMEApplication
+    for o in cvs:
+        chemin = Path(o["cv_fichier"])
+        piece = MIMEApplication(chemin.read_bytes())
+        piece.add_header("Content-Disposition", "attachment", filename=("utf-8", "", chemin.name))
+        msg.attach(piece)
+    try:
+        if port == 465:
+            with smtplib.SMTP_SSL(hote, port, timeout=TIMEOUT) as s:
+                s.login(user, mdp)
+                s.sendmail(user, [d.strip() for d in dest.split(",")], msg.as_string())
+        else:
+            with smtplib.SMTP(hote, port, timeout=TIMEOUT) as s:
+                s.starttls()
+                s.login(user, mdp)
+                s.sendmail(user, [d.strip() for d in dest.split(",")], msg.as_string())
+    except Exception as e:
+        print(f"[mail] échec : {e}")
+
+
+def ecrire_rapport(nouvelles, erreurs):
+    """Historique des offres détectées, les plus récentes en haut (n'est réécrit que s'il y a du nouveau)."""
+    if not nouvelles:
+        return
+    maintenant = dt.datetime.now(dt.timezone(dt.timedelta(hours=1))).strftime("%d/%m/%Y %H:%M")
+    bloc = [f"## {maintenant}", ""]
+    bloc += [f"* " + ("🚨 " if o.get("prioritaire") else "") + f"**{o['entreprise']}** : [{o['titre']}]({o['url']})"
+             + (f" ({o['lieu'][:60]})" if o.get("lieu") else "")
+             + (f" : {o['raison']}" if o.get("raison") else "") for o in nouvelles]
+    ancien = FICHIER_RAPPORT.read_text(encoding="utf-8").splitlines() if FICHIER_RAPPORT.exists() else []
+    ancien = [l for l in ancien if not l.startswith("# ")]
+    texte = ["# Offres détectées", ""] + bloc + [""] + ancien
+    FICHIER_RAPPORT.write_text("\n".join(texte[:600]) + "\n", encoding="utf-8")
+
+
+# ----------------------------------------------------------------------------
+# Programme principal
+# ----------------------------------------------------------------------------
+def charger_etat():
+    if FICHIER_ETAT.exists():
+        return json.loads(FICHIER_ETAT.read_text(encoding="utf-8"))
+    return {}
+
+
+def sauver_etat(etat):
+    limite = (dt.date.today() - dt.timedelta(days=JOURS_CONSERVATION)).isoformat()
+    for nom in list(etat):
+        etat[nom] = {k: v for k, v in etat[nom].items() if v >= limite}
+    FICHIER_ETAT.write_text(json.dumps(etat, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+
+
+def executer(verifier=False, sans_notif=False, config_path=FICHIER_CONFIG):
+    config = yaml.safe_load(Path(config_path).read_text(encoding="utf-8"))
+    filtre_global = config.get("filtres", {})
+    recherches_globales = config.get("recherches", [])
+    etat = charger_etat()
+    aujourdhui = dt.date.today().isoformat()
+    nouvelles, erreurs = [], []
+
+    sources = [s for s in config.get("sources", []) if s.get("actif", True) is not False]
+    motifs_prio = [compiler_motif(t) for t in config.get("priorite", [])]
+
+    def collecter(src):
+        try:
+            return CONNECTEURS[src.get("type", "page")](src, src.get("recherches", recherches_globales)), None
+        except Exception as e:
+            return None, f"{type(e).__name__}: {str(e)[:150]}"
+
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        collectes = list(pool.map(collecter, sources))
+
+    for src, (brutes, err) in zip(sources, collectes):
+        nom = src.get("nom") or src.get("url") or src.get("entreprise")
+        type_ = src.get("type", "page")
+        f = Filtre(src.get("mots_cles", filtre_global.get("mots_cles")),
+                   src.get("exclure", filtre_global.get("exclure")),
+                   src.get("lieux", filtre_global.get("lieux")))
+        if err:
+            erreurs.append((nom, err))
+            print(f"[ERREUR] {nom} : {err}")
+            continue
+        retenues = [o for o in brutes if f.accepte(o)]
+        for o in retenues:
+            o["prioritaire"] = any(m.search(sans_accents(o["titre"])) for m in motifs_prio)
+        if verifier:
+            print(f"[OK] {nom} ({type_}) : {len(brutes)} offres lues, {len(retenues)} correspondent aux filtres")
+            for i, o in enumerate(retenues[:5]):
+                extra = ""
+                if i < 2:
+                    e = evaluer_offre(o)
+                    extra = f"  => {e['niveau']} ({e['raison']})"
+                print(f"       * {o['titre']}  [{o.get('lieu', '')[:50]}]{extra}")
+            if not brutes:
+                erreurs.append((nom, "aucune offre lue : URL ou motif à vérifier"))
+            continue
+
+        deja_vu = etat.get(nom)
+        premiere_fois = deja_vu is None
+        deja_vu = deja_vu or {}
+        for o in retenues:
+            if o["id"] not in deja_vu and not premiere_fois:
+                nouvelles.append({**o, "entreprise": nom})
+            deja_vu[o["id"]] = aujourdhui  # date de dernière observation
+        etat[nom] = deja_vu
+        statut = "initialisation, rien n'est notifié" if premiere_fois else "suivi"
+        print(f"[{nom}] {len(brutes)} lues, {len(retenues)} retenues ({statut})")
+
+    if verifier:
+        print(f"\n{len(erreurs)} source(s) à corriger." if erreurs else "\nToutes les sources répondent.")
+        for n, e in erreurs:
+            print(f"  * {n} : {e}")
+        return nouvelles, erreurs
+
+    # Lecture de chaque nouvelle offre pour juger du niveau demandé
+    if nouvelles:
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            nouvelles = list(pool.map(evaluer_offre, nouvelles))
+        max_ans = config.get("niveau", {}).get("annees_max", 4)
+        gardees = []
+        for o in nouvelles:
+            o["prioritaire"] = bool(o.get("vie")) or o.get("niveau") == "junior" or (
+                o.get("niveau") == "inconnu" and o.get("prioritaire"))
+            if o.get("sponsor") == "refus" and not o.get("vie"):
+                print(f"  écartée (pas de sponsoring de visa) : {o['entreprise']} : {o['titre']}")
+                continue
+            trop_senior = o.get("niveau") == "senior" or (o.get("annees_min") or 0) > max_ans
+            if trop_senior and not o.get("vie"):
+                print(f"  écartée (trop senior) : {o['entreprise']} : {o['titre']} ({o.get('raison')})")
+                continue
+            gardees.append(o)
+        nouvelles = sorted(gardees, key=lambda o: not o["prioritaire"])
+        # CV ATS sur mesure pour les offres prioritaires (si clé API et CV de référence fournis)
+        if not sans_notif:
+            try:
+                import cv_ats
+                cv_ats.preparer(nouvelles, config)
+            except Exception as e:
+                print(f"[CV] génération impossible : {e}")
+
+    sauver_etat(etat)
+    ecrire_rapport(nouvelles, erreurs)
+    print(f"\n{len(nouvelles)} nouvelle(s) offre(s).")
+    for o in nouvelles:
+        print(f"  * {'[PRIORITAIRE] ' if o.get('prioritaire') else ''}{o['entreprise']} : {o['titre']} "
+              f"({o.get('lieu', '')[:60]}) [{o.get('niveau')} : {o.get('raison')}]\n    {o['url']}")
+    if nouvelles and not sans_notif:
+        notifier_ntfy(nouvelles, config)
+        notifier_mail(nouvelles, config)
+    return nouvelles, erreurs
+
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser(description="Veille des nouvelles offres d'emploi")
+    p.add_argument("--verifier", action="store_true", help="tester les sources sans enregistrer")
+    p.add_argument("--sans-notif", action="store_true", help="ne pas envoyer de notification")
+    p.add_argument("--config", default=str(FICHIER_CONFIG))
+    p.add_argument("--boucle", type=int, default=0, metavar="SECONDES",
+                   help="relancer en continu toutes les N secondes (sur un ordinateur ou serveur allumé)")
+    a = p.parse_args()
+    while True:
+        try:
+            executer(verifier=a.verifier, sans_notif=a.sans_notif, config_path=a.config)
+        except Exception as e:
+            print(f"[ERREUR GÉNÉRALE] {e}")
+        if not a.boucle:
+            break
+        time.sleep(a.boucle)
+    sys.exit(0)
