@@ -1,0 +1,56 @@
+name: Veille offres
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+    inputs:
+      verifier:
+        description: "Mode vérification (teste les sources sans notifier)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: veille
+  cancel-in-progress: false
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Lancer la veille
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CV_BASE: ${{ secrets.CV_BASE }}
+        run: |
+          if [ "${{ inputs.verifier }}" = "true" ]; then
+            python veille.py --verifier
+          else
+            python veille.py
+          fi
+      - name: Enregistrer l'état
+        if: ${{ inputs.verifier != true }}
+        run: |
+          git config user.name "veille-bot"
+          git config user.email "veille-bot@users.noreply.github.com"
+          git add etat_offres.json
+          [ -f dernieres_offres.md ] && git add dernieres_offres.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Veille du $(TZ=Europe/Paris date +'%d/%m/%Y %H:%M')"
+            git pull --rebase -X ours || true
+            git push
+          fi
