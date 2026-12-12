@@ -11,6 +11,16 @@ recherches:
   - alliance
   - scouting
   - VIE
+  # Programmes jeunes diplômés et fonctions proches (les sites avec moteur de recherche
+  # ne renvoient que les offres qui contiennent ces termes)
+  - graduate
+  - development program
+  - trainee
+  - licensing
+  - due diligence
+  - corporate strategy
+  - medical affairs
+  - affaires médicales
 
 filtres:
   # Une offre est retenue si son TITRE contient au moins un de ces termes
@@ -46,6 +56,9 @@ filtres:
     - graduate
     - graduate programme
     - graduate program
+    - graduate development program
+    - GDP
+    - PharmD fellowship
     - trainee
     - traineeship
     - rotational program
@@ -87,10 +100,17 @@ filtres:
     - commercial assessment
     - strategy consultant
     - consultant stratégie
+    # Affaires médicales
+    - medical affairs
+    - affaires médicales
     # Investissement santé
     - investment analyst
     - investment associate
     - venture capital
+    - chargé d'investissement
+    - chargée d'investissement
+    - capital risque
+    - life sciences consultant
     - jeune diplome
     - programme graduate
   # Une offre est écartée si son titre contient un de ces termes
@@ -128,6 +148,9 @@ filtres:
     - legal
     - contracting
     - benefits
+    - head
+    - IT
+    - information technology
   # Laisser vide pour tous les pays. Exemple : [France, Switzerland, Suisse, Belgium, Belgique, Canada, Boston, Massachusetts]
   lieux: []
 
@@ -139,6 +162,7 @@ niveau:
 
 # Si la description ne précise pas l'expérience, ces mots dans le titre suffisent pour une alerte urgente
 priorite:
+  - GDP
   - VIE
   - V.I.E
   - junior
@@ -296,6 +320,25 @@ sources:
     type: page
     url: https://jobs.stada.com/go/Early-Careers/9741901/
     motif_lien: /job/.+/\d+
+  - nom: Amgen
+    type: page
+    url: https://careers.amgen.com/en/search-jobs/{q}
+    motif_lien: /job/
+  - nom: Biogen
+    type: smartrecruiters
+    entreprise: Biogen
+  - nom: Teva
+    type: page
+    url: https://careers.teva/search/?q={q}&sortColumn=referencedate&sortDirection=desc
+    motif_lien: /job/.+/\d+
+  - nom: Regeneron   # adresse à confirmer
+    type: page
+    url: https://careers.regeneron.com/en/jobs/?page={page}
+    pages: 5
+    motif_lien: /jobs?/r\d+/
+  - nom: Valneva
+    type: workable
+    entreprise: valneva
   - nom: Ascendis Pharma
     type: workable
     entreprise: ascendis-pharma
@@ -419,6 +462,19 @@ sources:
     secteurs: [21, 72]           # 21 industrie pharmaceutique, 72 recherche et développement scientifique
     recherches: [business developer, business development, partenariat, partenariats, valorisation,
                  innovation, licensing, alliance, graduate, VIE, chargé d'affaires]
+
+  - nom: France Travail (Bpifrance, fonds, conseil santé)
+    type: francetravail
+    intervalle_minutes: 30
+    jours: 3
+    recherches: [chargé d'affaires innovation, chargé d'investissement santé, capital risque santé, venture capital,
+                 consultant sciences de la vie, consultant life sciences, consultant stratégie santé,
+                 analyste biotech, business developer biotech, transfert de technologie]
+    mots_cles: [chargé d'investissement, chargée d'investissement, capital risque, venture, investment, investissement,
+                analyste, analyst, chargé d'affaires, chargée d'affaires, consultant, consultante, business developer,
+                business development, innovation, licensing, partenariat, transfert de technologie, VIE]
+    exclure: [director, directeur, directrice, head of, senior, lead, manager commercial, commercial, technico,
+              assurance, immobilier, informatique, IT, comptable]
 
   - nom: Business France (VIE et VIA santé)   # refuse les adresses de GitHub (403 Ip Forbidden)
     actif: false
