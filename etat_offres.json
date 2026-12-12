@@ -52,11 +52,14 @@
  "CNRS": {},
  "Chiesi": {
   "https://careers.chiesi.com/job/Parma-INTERN-Competitive-Intelligence/1374880257": "2026-12-12",
+  "https://careers.chiesi.com/job/Parma-INTERN-Corporate-Strategy/1374827757": "2026-12-12",
   "https://careers.chiesi.com/job/Parma-R&D-GRAPS-Affiliate-and-Partnership-Oversight-Unit-Head/1356607757": "2026-12-12",
   "https://careers.chiesi.com/job/Parma-or-Chiesi-Affiliates-in-Clinical-Partnership-Manager/1371179057": "2026-12-12",
   "https://careers.chiesi.com/job/Parma-or-any-Chiesi-affiliate-Global-New-Product-Planning-Manager%2C-AIR/1368412057": "2026-12-12"
  },
- "Debiopharm": {},
+ "Debiopharm": {
+  "8B3589E44F": "2026-12-12"
+ },
  "Evotec": {
   "https://careers.evotec.com/en/job/alderley-park/business-development-manager-remote-role-eu-or-uk/1296/46794276608": "2026-12-12"
  },
@@ -76,7 +79,10 @@
   "https://jobs.leo-pharma.com/job/Ballerup-Graduate-Program-Finance%2C-Marketing-&-Supply-Chain-2750/1461623333": "2026-12-12",
   "https://jobs.leo-pharma.com/job/Courbevoie-Responsable-Senior-Market-Access-%C3%8Ele-92400/1458223633": "2026-12-12"
  },
- "Lilly": {},
+ "Lilly": {
+  "R-115978": "2026-12-12",
+  "R-116578": "2026-12-12"
+ },
  "Lundbeck": {},
  "Merck KGaA": {
   "304771": "2026-12-12",
@@ -87,6 +93,8 @@
   "306639": "2026-12-12"
  },
  "Novartis": {
+  "https://www.novartis.com/careers/career-search/job/details/req-10094160-head-due-diligence-and-coordinator-global-health": "2026-12-12",
+  "https://www.novartis.com/careers/career-search/job/details/req-10094169-head-due-diligence-and-coordinator-global-health": "2026-12-12",
   "https://www.novartis.com/careers/career-search/job/details/req-10094448-commercial-partnership-alliance-senior-manager": "2026-12-12"
  },
  "Novo Nordisk": {
@@ -189,6 +197,7 @@
  },
  "Servier": {
   "https://jobs.servier.com/job/Laval-Gestionnaire%2C-acc%C3%A8s-au-march%C3%A9-Manager%2C-Market-Access-QC/1374950655": "2026-12-12",
+  "https://jobs.servier.com/job/SURESNES-Digital-Innovation-Scout-&-AI-product-owner-%28H-F%29-fran-92284/1354061655": "2026-12-12",
   "https://jobs.servier.com/job/Suresnes-Stage-Venture-Capital-Fellow-Biotech-Servier-Ventures-%28HF%29-Ile-92150/1375708655": "2026-12-12"
  },
  "Sobi": {
@@ -217,8 +226,9 @@
   "94801": "2026-12-12",
   "94816": "2026-12-12"
  },
+ "VIB (Belgique, transfert de technologie)": {},
  "_meta": {
-  "France Travail (pharma et R&D)": "2026-12-12T21:38:10.696822+00:00",
+  "France Travail (pharma et R&D)": "2026-12-12T22:07:32.806485+00:00",
   "Recherche générale (Adzuna)": "2026-12-12T17:48:32.534666+00:00"
  }
 }

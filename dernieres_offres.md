@@ -1,5 +1,15 @@
 # Offres détectées
 
+## 12/12/2026 23:08
+
+* 🚨 **Lilly** : [Stage - Chargé(e) d'Affaires Médicales CMH - H/F](https://careers.lilly.com/us/en/job/R-116578) (Neuilly Sur Seine, Hauts-de-Seine, France) : profil débutant mentionné
+* 🚨 **Lilly** : [Stagiaire Chargé(e) d'Affaires Médicales - Hématologie](https://careers.lilly.com/us/en/job/R-115978) (Neuilly Sur Seine, Hauts-de-Seine, France) : profil débutant mentionné
+* 🚨 **Debiopharm** : [P2629 - IT Business Analyst | Permanent, Full-Time](https://apply.workable.com/j/8B3589E44F) (Lausanne, Switzerland) : expérience non précisée
+* 🚨 **Chiesi** : [INTERN - Corporate Strategy](https://careers.chiesi.com/job/Parma-INTERN-Corporate-Strategy/1374827757/) : profil débutant mentionné
+* **Novartis** : [Head Due Diligence and Coordinator for Global Health](https://www.novartis.com/careers/career-search/job/details/req-10094160-head-due-diligence-and-coordinator-global-health) : expérience non précisée
+* **Novartis** : [Head Due Diligence and Coordinator for Global Health](https://www.novartis.com/careers/career-search/job/details/req-10094169-head-due-diligence-and-coordinator-global-health) : expérience non précisée
+
+
 ## 12/12/2026 22:09
 
 * **Abbott** : [Market Access Manager (12-month contract) - Diabetes Care (British Columbia)](https://www.jobs.abbott/us/en/job/31163059) (Canada - British Columbia) : expérience non précisée
