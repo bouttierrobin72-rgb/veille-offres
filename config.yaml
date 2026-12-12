@@ -92,6 +92,14 @@ filtres:
     - human resources
     - HRIS
     - payroll
+    # Postes trop seniors ou hors cible même sans expérience chiffrée
+    - senior
+    - principal
+    - lead
+    - leader
+    - legal
+    - contracting
+    - benefits
   # Laisser vide pour tous les pays. Exemple : [France, Switzerland, Suisse, Belgium, Belgique, Canada, Boston, Massachusetts]
   lieux: []
 
@@ -241,7 +249,8 @@ sources:
     type: page
     url: https://jobs.leo-pharma.com/search/?q={q}&sortColumn=referencedate&sortDirection=desc
     motif_lien: /job/.+/\d+
-  - nom: Pierre Fabre
+  - nom: Pierre Fabre   # passé sur Workday, bloqué depuis GitHub
+    actif: false
     type: talentsoft
     url: https://job.pierre-fabre.com
   - nom: BioNTech
@@ -250,32 +259,39 @@ sources:
     motif_lien: /job/.+/\d+
   - nom: STADA
     type: page
-    url: https://jobs.stada.com/search/?q={q}&sortColumn=referencedate&sortDirection=desc
+    url: https://jobs.stada.com/go/Professionals_/9742001/
+    motif_lien: /job/.+/\d+
+  - nom: STADA (early careers)
+    type: page
+    url: https://jobs.stada.com/go/Early-Careers/9741901/
     motif_lien: /job/.+/\d+
   - nom: Ascendis Pharma
     type: workable
     entreprise: ascendis-pharma
   - nom: Evotec
     type: page
-    url: https://careers.evotec.com/en/jobs   # adresse à confirmer
+    url: https://careers.evotec.com/en/search-jobs/{q}
     motif_lien: /en/job/
   # Adresses à confirmer avec le mode vérification
-  - nom: Lundbeck
+  - nom: Lundbeck   # site qui bloque les robots ou sans liste lisible
+    actif: false
     type: page
     url: https://www.lundbeck.com/global/careers/your-job/job-opportunities
     motif_lien: /job
-  - nom: argenx
+  - nom: argenx   # site qui bloque les robots ou sans liste lisible
+    actif: false
     type: page
     url: https://careers.argenx.com/jobs
     motif_lien: /job
-  - nom: bioMérieux
+  - nom: bioMérieux   # site qui bloque les robots ou sans liste lisible
+    actif: false
     type: page
     url: https://careers.biomerieux.com/search/{q}/jobs
     motif_lien: /job
   - nom: Guerbet
     type: page
-    url: https://careers.guerbet.com/
-    motif_lien: /job
+    url: https://careers.guerbet.com/search/?q={q}&sortColumn=referencedate&sortDirection=desc
+    motif_lien: /job/.+/\d+
   - nom: Alcimed
     type: page
     url: https://www.alcimed.com/fr/recrutement/
@@ -365,6 +381,14 @@ sources:
     recherches: [business developer, business development, partenariat, partenariats, valorisation,
                  innovation, licensing, alliance, graduate, VIE, chargé d'affaires]
 
+  - nom: Business France (VIE et VIA santé)
+    type: businessfrance
+    max_offres: 300        # les 300 offres les plus récentes, filtrées sur le secteur santé
+    mots_cles: [business, development, développement, developer, innovation, stratégie, strategy, strategic,
+                partenariat, partnership, partnering, licensing, alliance, scouting, analyst, analyste,
+                projet, project, portfolio, portefeuille, market access, marketing, intelligence, chargé d'affaires,
+                chargé de mission, consultant, graduate, transformation, PMO]
+    exclure: [director, directeur, head of, senior, lead]
   - nom: Service public (valorisation et partenariats)
     type: page
     url: https://choisirleservicepublic.gouv.fr/nos-offres/filtres/mot-cles/{q}/

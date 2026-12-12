@@ -193,6 +193,44 @@ def source_recruitee(src, recherches):
             for j in r.json().get("offers", [])]
 
 
+def source_businessfrance(src, recherches):
+    """Offres VIE et VIA de Business France (mon-vie-via.businessfrance.fr).
+    Le site lit une interface non documentée : on prend les offres les plus récentes,
+    puis on garde celles du secteur santé (pharma, biotech, dispositifs, diagnostic)."""
+    api = "https://civiweb-api-prd.azurewebsites.net/api/Offers/search"
+    vides = {"activitySectorId": [], "missionsTypesIds": [], "missionsDurations": [],
+             "gerographicZones": [], "countriesIds": [], "studiesLevelId": [], "companiesSizes": [],
+             "specializationsIds": [], "entreprisesIds": [0], "missionStartDate": None, "query": None}
+    resultats = {}
+    for skip in range(0, int(src.get("max_offres", 300)), 100):
+        corps = {"limit": 100, "skip": skip, "latest": ["true"], **vides}
+        r = session.post(api, json=corps, timeout=TIMEOUT,
+                         headers={"Accept": "application/json", "Content-Type": "application/json"})
+        if r.status_code >= 400 and skip == 0:   # schéma changé : requête minimale
+            r = session.post(api, json={"limit": 100, "skip": 0}, timeout=TIMEOUT)
+        r.raise_for_status()
+        lot = r.json().get("result") or []
+        for j in lot:
+            entreprise = j.get("organizationName") or ""
+            texte = " ".join(str(j.get(k) or "") for k in (
+                "missionDescription", "missionProfile", "organizationPresentation", "activitySectorN1",
+                "activitySectorN2", "activitySectorN3"))
+            if src.get("exige_secteur", True) and not SECTEUR_SANTE.search(
+                    sans_accents(f"{j.get('missionTitle', '')} {entreprise} {texte}")):
+                continue
+            lieu = ", ".join(x for x in [j.get("cityName"), j.get("countryName")] if x)
+            titre = f"{j.get('missionType') or 'VIE'} {entreprise} : {j.get('missionTitle', '')}"
+            o = offre(j["id"], titre, f"https://mon-vie-via.businessfrance.fr/offres/{j['id']}", lieu,
+                      (j.get("creationDate") or j.get("startBroadcastDate") or "")[:10])
+            o["vie_force"] = True
+            if texte.strip():
+                o["texte_direct"] = BeautifulSoup(texte, "html.parser").get_text(" ")
+            resultats[o["id"]] = o
+        if len(lot) < 100:
+            break
+    return list(resultats.values())
+
+
 def source_ashby(src, recherches):
     nom = src["entreprise"]
     r = session.get(f"https://api.ashbyhq.com/posting-api/job-board/{nom}", timeout=TIMEOUT)
@@ -306,6 +344,8 @@ MOTIFS_VIE = re.compile(r"\bV\.?I\.?E\b|volontariat international|volontaire int
 
 def texte_offre(o):
     """Récupère le texte complet de l'offre (API Workday si disponible, sinon la page)."""
+    if o.get("texte_direct"):
+        return o["texte_direct"]
     if o.get("api_detail"):
         r = session.get(o["api_detail"], timeout=TIMEOUT, headers={"Accept": "application/json"})
         r.raise_for_status()
@@ -338,8 +378,23 @@ def texte_offre(o):
     return texte
 
 
+NOMBRES_EN_LETTRES = {
+    "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8,
+    "nine": 9, "ten": 10, "eleven": 11, "twelve": 12, "fifteen": 15,
+    "un": 1, "une": 1, "deux": 2, "trois": 3, "quatre": 4, "cinq": 5, "sept": 7, "huit": 8,
+    "neuf": 9, "dix": 10, "douze": 12, "quinze": 15,
+}
+_MOTIF_LETTRES = re.compile(r"(?<![\w])(" + "|".join(NOMBRES_EN_LETTRES) + r")(?![\w])", re.I)
+
+
+def chiffres(texte):
+    """« five plus years », « cinq ans », « five (5) years » deviennent « 5 plus years », « 5 ans », « 5 years »."""
+    t = _MOTIF_LETTRES.sub(lambda m: str(NOMBRES_EN_LETTRES[m.group(1).lower()]), texte)
+    return re.sub(r"(\d{1,2})\s*\(\s*\d{1,2}\s*\+?\s*\)", r"\1", t)
+
+
 def evaluer_regles(titre, texte):
-    t = sans_accents(texte)
+    t = chiffres(sans_accents(texte))
     bornes = []
     for m in MOTIFS_ANNEES:
         for x in m.finditer(t):
@@ -440,6 +495,9 @@ def evaluer_offre(o):
             print(f"  [claude] échec, règles utilisées : {e}")
     res = res or evaluer_regles(o["titre"], texte)
     out = {**o, **{k: res.get(k) for k in ("niveau", "annees_min", "vie", "raison")}}
+    if o.get("vie_force"):
+        out["vie"] = True
+    out.pop("texte_direct", None)
     out["sponsor"] = verdict_sponsor(o, texte)
     out["citoyennete"] = bool(CITOYENNETE.search(sans_accents(texte or "")))
     out["texte"] = nettoyer(texte)[:9000]
@@ -563,6 +621,9 @@ CONNECTEURS = {
     "lever": source_lever,
     "smartrecruiters": source_smartrecruiters,
     "ashby": source_ashby,
+    "workable": source_workable,
+    "recruitee": source_recruitee,
+    "businessfrance": source_businessfrance,
     "page": source_page,
 }
 
