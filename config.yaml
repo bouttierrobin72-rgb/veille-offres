@@ -53,6 +53,16 @@ filtres:
     - early career program
     - future leaders
     - leadership development program
+    # Fonctions proches (notification normale ou urgente selon l'expérience demandée)
+    - competitive intelligence
+    - portfolio strategy
+    - portfolio management
+    - new product planning
+    - strategy analyst
+    - strategic planning
+    - market access
+    - innovation manager
+    - chef de projet innovation
     - jeune diplome
     - programme graduate
   # Une offre est écartée si son titre contient un de ces termes
@@ -197,6 +207,81 @@ sources:
     type: phenom
     url: https://www.jobs.abbott/us/en   # adresse à confirmer avec le mode vérification
 
+  # Neurologie, maladies rares et pharmas européennes
+  - nom: Sobi
+    type: smartrecruiters
+    entreprise: Sobi
+  - nom: Galapagos
+    type: recruitee
+    entreprise: glpg
+  - nom: Debiopharm
+    type: workable
+    entreprise: debiopharm
+  - nom: Chiesi
+    type: page
+    url: https://careers.chiesi.com/search/?q={q}&sortColumn=referencedate&sortDirection=desc
+    motif_lien: /job/.+/\d+
+  - nom: Grünenthal
+    type: page
+    url: https://careers.grunenthal.com/search/?q={q}&sortColumn=referencedate&sortDirection=desc
+    motif_lien: /job/.+/\d+
+  - nom: Recordati
+    type: page
+    url: https://careers.recordati.com/search/?q={q}&sortColumn=referencedate&sortDirection=desc
+    motif_lien: /job/.+/\d+
+  - nom: Idorsia
+    type: page
+    url: https://careers.idorsia.com/search/?q={q}&sortColumn=referencedate&sortDirection=desc
+    motif_lien: /job/.+/\d+
+  - nom: Almirall
+    type: page
+    url: https://careers.almirall.com/search/?q={q}&sortColumn=referencedate&sortDirection=desc
+    motif_lien: /job/.+/\d+
+  - nom: LEO Pharma
+    type: page
+    url: https://jobs.leo-pharma.com/search/?q={q}&sortColumn=referencedate&sortDirection=desc
+    motif_lien: /job/.+/\d+
+  - nom: Pierre Fabre
+    type: talentsoft
+    url: https://job.pierre-fabre.com
+  - nom: BioNTech
+    type: page
+    url: https://jobs.biontech.com/search/?q={q}&sortColumn=referencedate&sortDirection=desc
+    motif_lien: /job/.+/\d+
+  - nom: STADA
+    type: page
+    url: https://jobs.stada.com/search/?q={q}&sortColumn=referencedate&sortDirection=desc
+    motif_lien: /job/.+/\d+
+  - nom: Ascendis Pharma
+    type: workable
+    entreprise: ascendis-pharma
+  - nom: Evotec
+    type: page
+    url: https://careers.evotec.com/en/jobs   # adresse à confirmer
+    motif_lien: /en/job/
+  # Adresses à confirmer avec le mode vérification
+  - nom: Lundbeck
+    type: page
+    url: https://www.lundbeck.com/global/careers/your-job/job-opportunities
+    motif_lien: /job
+  - nom: argenx
+    type: page
+    url: https://careers.argenx.com/jobs
+    motif_lien: /job
+  - nom: bioMérieux
+    type: page
+    url: https://careers.biomerieux.com/search/{q}/jobs
+    motif_lien: /job
+  - nom: Guerbet
+    type: page
+    url: https://careers.guerbet.com/
+    motif_lien: /job
+  - nom: Alcimed
+    type: page
+    url: https://www.alcimed.com/fr/recrutement/
+    motif_lien: /(recrutement|recruitment)/.+
+    mots_cles: [consultant, business, healthcare, sante, life sciences, sciences de la vie, analyst, analyste]
+
   # Instituts de recherche (filtres adaptés aux intitulés français)
   - nom: CEA
     type: talentsoft
@@ -279,6 +364,15 @@ sources:
     secteurs: [21, 72]           # 21 industrie pharmaceutique, 72 recherche et développement scientifique
     recherches: [business developer, business development, partenariat, partenariats, valorisation,
                  innovation, licensing, alliance, graduate, VIE, chargé d'affaires]
+
+  - nom: Service public (valorisation et partenariats)
+    type: page
+    url: https://choisirleservicepublic.gouv.fr/nos-offres/filtres/mot-cles/{q}/
+    recherches: [valorisation, transfert de technologie, partenariats recherche, chargé d'affaires innovation,
+                 business developer, propriété intellectuelle, innovation santé, relations industrielles]
+    motif_lien: /offre-emploi/
+    mots_cles: *mots_instituts
+    exclure: *exclure_instituts
 
   # Modèles pour ajouter d'autres entreprises (retirer le # pour activer)
   # - nom: Exemple Greenhouse

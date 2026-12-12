@@ -168,6 +168,31 @@ def source_smartrecruiters(src, recherches):
     return list(resultats.values())
 
 
+def source_workable(src, recherches):
+    """Sites carrières Workable (apply.workable.com/<entreprise>)."""
+    nom = src["entreprise"]
+    r = session.get(f"https://apply.workable.com/api/v1/widget/accounts/{nom}", timeout=TIMEOUT)
+    r.raise_for_status()
+    resultats = []
+    for j in r.json().get("jobs", []):
+        lieu = ", ".join(x for x in [j.get("city"), j.get("country")] if x)
+        url = j.get("url") or f"https://apply.workable.com/{nom}/j/{j.get('shortcode', '')}/"
+        resultats.append(offre(j.get("shortcode") or url, j.get("title", ""), url, lieu,
+                               (j.get("published_on") or "")[:10]))
+    return resultats
+
+
+def source_recruitee(src, recherches):
+    """Sites carrières Recruitee (<entreprise>.recruitee.com)."""
+    nom = src["entreprise"]
+    r = session.get(f"https://{nom}.recruitee.com/api/offers/", timeout=TIMEOUT)
+    r.raise_for_status()
+    return [offre(j["id"], j.get("title", ""), j.get("careers_url", ""),
+                  j.get("location") or ", ".join(x for x in [j.get("city"), j.get("country")] if x),
+                  (j.get("published_at") or "")[:10])
+            for j in r.json().get("offers", [])]
+
+
 def source_ashby(src, recherches):
     nom = src["entreprise"]
     r = session.get(f"https://api.ashbyhq.com/posting-api/job-board/{nom}", timeout=TIMEOUT)
