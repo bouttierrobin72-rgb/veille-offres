@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 12/12/2026 23:57
+
+* **Abbott** : [Specialist Market Access- Abbott Medical- Issy-Les-Moulineaux H/F](https://www.jobs.abbott/us/en/job/31168238) (France > Rungis : Miami Building) : expérience non précisée
+
+
 ## 12/12/2026 23:25
 
 * 🚨 **Novartis** : [Business Support Trainee](https://www.novartis.com/careers/career-search/job/details/req-10094265-business-support-trainee) : expérience non précisée
