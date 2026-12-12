@@ -2,6 +2,7 @@ name: Veille offres
 
 on:
   schedule:
+    # toutes les 5 minutes, le minimum permis par GitHub (qui peut décaler un passage aux heures chargées)
     - cron: "*/5 * * * *"
   workflow_dispatch:
     inputs:
@@ -22,8 +23,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 9
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip
@@ -36,6 +37,10 @@ jobs:
           MAIL_TO: ${{ secrets.MAIL_TO }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CV_BASE: ${{ secrets.CV_BASE }}
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+          FT_CLIENT_ID: ${{ secrets.FT_CLIENT_ID }}
+          FT_CLIENT_SECRET: ${{ secrets.FT_CLIENT_SECRET }}
         run: |
           if [ "${{ inputs.verifier }}" = "true" ]; then
             python veille.py --verifier
