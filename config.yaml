@@ -71,6 +71,17 @@ filtres:
     - vendor
     - consumer
     - e commerce
+    - alliance immunology
+    - non alliance
+    - MSL
+    - medical head
+    - publications
+    - aesthetics
+    - facial
+    - HR
+    - human resources
+    - HRIS
+    - payroll
   # Laisser vide pour tous les pays. Exemple : [France, Switzerland, Suisse, Belgium, Belgique, Canada, Boston, Massachusetts]
   lieux: []
 
@@ -127,8 +138,8 @@ sources:
     type: workday
     url: https://pfizer.wd1.myworkdayjobs.com/PfizerCareers
   - nom: Lilly
-    type: workday
-    url: https://lilly.wd5.myworkdayjobs.com/LLY
+    type: phenom
+    url: https://careers.lilly.com/us/en   # adresse à confirmer
   - nom: GSK
     type: workday
     url: https://gsk.wd5.myworkdayjobs.com/GSKCareers
@@ -209,6 +220,7 @@ sources:
     mots_cles: *mots_instituts
     exclure: *exclure_instituts
   - nom: Institut Curie (site)
+    actif: false   # adresse non trouvée
     type: page
     url: https://institut-curie.org/offres-emploi   # adresse à confirmer
     motif_lien: /offre-emploi/

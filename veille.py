@@ -682,9 +682,17 @@ def executer(verifier=False, sans_notif=False, config_path=FICHIER_CONFIG):
     meta = etat.setdefault("_meta", {})
 
     def a_l_heure(src):
-        """Respecte l'intervalle propre à certaines sources (quotas d'API)."""
+        """Respecte l'intervalle propre à certaines sources (quotas d'API) et étale les sites Workday :
+        chacun n'est interrogé qu'une fois par demi heure, dans son propre créneau de 5 minutes."""
+        if verifier:
+            return True
+        if src.get("type") == "workday" and src.get("etaler", True):
+            import zlib
+            creneau = zlib.crc32(src.get("nom", "").encode()) % 6
+            if (maintenant.minute // 5) % 6 != creneau:
+                return False
         minutes = src.get("intervalle_minutes")
-        if verifier or not minutes:
+        if not minutes:
             return True
         dernier = meta.get(src.get("nom", ""))
         if dernier and (maintenant - dt.datetime.fromisoformat(dernier)).total_seconds() < minutes * 60 - 90:
