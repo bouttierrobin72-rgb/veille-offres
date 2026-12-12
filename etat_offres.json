@@ -6,11 +6,24 @@
  "AbbVie": {
   "3743990017386156": "2026-12-12",
   "3743990017386576": "2026-12-12",
-  "3743990017397136": "2026-12-12"
+  "3743990017397136": "2026-12-12",
+  "3743990017400958": "2026-12-12",
+  "3743990017401495": "2026-12-12"
  },
  "Abbott": {
-  "31164433": "2026-12-12"
+  "31164433": "2026-12-12",
+  "31165414": "2026-12-12"
  },
+ "Alcimed": {
+  "https://www.alcimed.com/fr/recrutement/assistante-de-business-unit-h-f": "2026-12-12",
+  "https://www.alcimed.com/fr/recrutement/business-development-manager-agroalimentaire-agricole": "2026-12-12",
+  "https://www.alcimed.com/fr/recrutement/business-development-manager-h-f": "2026-12-12",
+  "https://www.alcimed.com/fr/recrutement/consultant-explorateur-innovation-politiques-publiques-paris-lyon-h-f": "2026-12-12",
+  "https://www.alcimed.com/fr/recrutement/consultant-sante-innovation-politiques-publiques-h-f": "2026-12-12",
+  "https://www.alcimed.com/fr/recrutement/consultante-sante-senior-h-f": "2026-12-12",
+  "https://www.alcimed.com/fr/recrutement/food-business-developer-marche-suisse": "2026-12-12"
+ },
+ "Almirall": {},
  "Angelini Pharma": {
   "744000163448255": "2026-12-12",
   "744000163448742": "2026-12-12",
@@ -29,10 +42,21 @@
   "744000163450849": "2026-12-12",
   "744000163451648": "2026-12-12",
   "744000163457014": "2026-12-12",
+  "744000164560510": "2026-12-12",
   "744000165695754": "2026-12-12"
  },
+ "BioNTech": {},
  "CEA": {},
  "CNRS": {},
+ "Chiesi": {
+  "https://careers.chiesi.com/job/Parma-INTERN-Competitive-Intelligence/1374880257": "2026-12-12",
+  "https://careers.chiesi.com/job/Parma-R&D-GRAPS-Affiliate-and-Partnership-Oversight-Unit-Head/1356607757": "2026-12-12",
+  "https://careers.chiesi.com/job/Parma-or-Chiesi-Affiliates-in-Clinical-Partnership-Manager/1371179057": "2026-12-12",
+  "https://careers.chiesi.com/job/Parma-or-any-Chiesi-affiliate-Global-New-Product-Planning-Manager%2C-AIR/1368412057": "2026-12-12"
+ },
+ "Grünenthal": {},
+ "Guerbet": {},
+ "Idorsia": {},
  "Inserm": {
   "https://inserm.softy.pro/offers/230980": "2026-12-12"
  },
@@ -40,6 +64,10 @@
  "Institut Curie (site)": {},
  "Institut Pasteur": {
   "https://emploi.pasteur.fr/Pages/Offre/detailoffre.aspx?idOffre=18276&idOrigine=502&LCID=2057&offerReference=2026-18276": "2026-12-12"
+ },
+ "LEO Pharma": {
+  "https://jobs.leo-pharma.com/job/Ballerup-Graduate-Program-Finance%2C-Marketing-&-Supply-Chain-2750/1461623333": "2026-12-12",
+  "https://jobs.leo-pharma.com/job/Courbevoie-Responsable-Senior-Market-Access-%C3%8Ele-92400/1458223633": "2026-12-12"
  },
  "Lilly": {},
  "Merck KGaA": {
@@ -54,11 +82,19 @@
   "https://www.novartis.com/careers/career-search/job/details/req-10094448-commercial-partnership-alliance-senior-manager": "2026-12-12"
  },
  "Novo Nordisk": {
-  "https://careers.novonordisk.com/job/Bangkok-Alliance-Manager-Bang/1465330133": "2026-12-12"
+  "https://careers.novonordisk.com/job/Bangkok-Alliance-Manager-Bang/1465330133": "2026-12-12",
+  "https://careers.novonordisk.com/job/Plainsboro-Senior-Benefits-Manager-Portfolio-Strategy-NJ/1455672633": "2026-12-12",
+  "https://careers.novonordisk.com/job/Puteaux-Market-Access-Leader-%C3%8Ele/1463104133": "2026-12-12"
  },
  "Pfizer": {
   "/job/Hong-Kong---Quarry-Bay/Alliance-Associate_4968328": "2026-12-12",
   "/job/United-States---New-York---New-York-City/Manager--Corporate-Development_4969202": "2026-12-12"
+ },
+ "Recordati": {
+  "https://careers.recordati.com/job/Hemel-Hempstead-Market-Access-Lead-Central/1380094655": "2026-12-12",
+  "https://careers.recordati.com/job/Hemel-Hempstead-Market-Access-Lead-North/1380092855": "2026-12-12",
+  "https://careers.recordati.com/job/Hemel-Hempstead-Market-Access-Lead-South/1380095655": "2026-12-12",
+  "https://careers.recordati.com/job/Milano-Search-and-Evaluation-Manager/1369385855": "2026-12-12"
  },
  "Roche": {
   "202607-118746": "2026-12-12",
@@ -69,9 +105,11 @@
   "202610-127705": "2026-12-12",
   "202611-128725": "2026-12-12",
   "202611-129003": "2026-12-12",
+  "202611-129256": "2026-12-12",
   "202611-130232": "2026-12-12",
   "202611-130318": "2026-12-12"
  },
+ "STADA": {},
  "Sanofi": {
   "https://jobs.sanofi.com/en/job/berlin/junior-brand-associate-vie-contract/2649/45697179392": "2026-12-12",
   "https://jobs.sanofi.com/en/job/berlin/junior-circular-economy-lead-vie-contract/2649/47245436224": "2026-12-12",
@@ -89,10 +127,65 @@
   "https://jobs.sanofi.com/en/job/united-states/msl-gastro-non-alliance-immunology-gi-new-england-me-nh-vt-ma-ri-ct/2649/47572587328": "2026-12-12",
   "https://jobs.sanofi.com/en/job/united-states/msl-or-sr-msl-respiratory-non-alliance-pa-nj-de/2649/46660074688": "2026-12-12",
   "https://jobs.sanofi.com/en/job/united-states/msl-or-sr-msl-respiratory-non-alliance-s-ca-hi-az-nm/2649/46660074944": "2026-12-12",
+  "https://jobs.sanofi.com/en/job/warsaw/market-access-lead-partner-markets-europe-pme/2649/45851571840": "2026-12-12",
   "https://jobs.sanofi.com/en/job/waterford/development-scientist-technology-transfer/2649/47375761088": "2026-12-12"
  },
+ "Service public (valorisation et partenariats)": {
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/-charge-de-developpement-partenariats-de-la-recherche---projets-europeens-fh-reference-2026-2452700": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/business-analyst-data-connaissance-client-fh-reference-2026-2405716": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/business-analyst-experimentee-si-backoffice-finance-fh-reference-2026-2416903": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/business-analyst-rh-reference-2026-2344608": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/business-analyste-experimentee-si-referentiels-finance-fh-reference-2026-2445214": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/charg-de-valorisation-recherche-hf-drci-reference-2026-2471979": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-d-affaires-partenariats-et-innovation-fh-ref-2026-1474-reference-2026-2498008": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-d-affaires-routieres-oa---service-territorial-d-amenagement-du-charolais-brionnais---hf-reference-O071261130000719": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-daffaires-partenariat-et-valorisation--juriste-en-propriete-intellectuelle-hf-reference-MOY2000-ABERAB-001": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-collaborations-de-recherche-fh--reference-APHP_2026-25437": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-des-operations-damenagement-hf---l-hay-les-roses-reference-O094261210000139": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-reglementation-financiere-en-recettes-non-fiscales-et-en-politique-voyage--reference-MINT_BA075ACA-126020": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-sourcing-de-technologies-sur-site-ghu-centre-ap-hp-fh-reference-APHP_2026-24601": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-transitions-productives-et-industries-de-sante---dijon-metropole-reference-O021261124001514": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-projet-valorisation-de-la-recheche-hf-reference-2026-2183686": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-projets---innovation-et-valorisation-du-projet-unite-hf-reference-2026-2426260": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-valorisation-des-collections-antiques-hf---mairie-de-bordeaux-reference-O033261204001495": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-valorisation-et-de-rayonnement-du-festival-constellations-de-metz-hf---mairie-de-metz-reference-O057261116001534": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-des-partenariats-et-de-la-valorisation-4eu-fh-ref-2026-1465-reference-2026-2492729": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-du-partenariat-et-contrats-de-recherche-reference-2026-2494036": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-e-du-partenariat-et-de-la-valorisation-de-la-recherche-hf-reference-INS1619-MOBINT-F58626": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-e-du-partenariat-et-de-la-valorisation-de-la-recherche-reference-2026-2476275": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-valorisation-economique-et-industrielle-du-domaine-public-de-vnf-hf-reference-VNF_2026-3613": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-d-entrepreneuriat-deeptech-reference-2026-2483159": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-partenariats-et-valorisation-de-la-recherche---drv-reference-2026-2484758": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-projet-entrepreneuriat-et-innovation-hf-reference-2026-2296668": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-projet-entrepreneuriat-et-innovation-reference-2026-2360517": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-valorisation-touristique-et-territoriale---communaute-de-communes-yonne-nord-ccyn-reference-O089261123000503": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-des-contrats-de-recherche-et-de-la-propriete-intellectuelle-reference-2026-2449482": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-du-partenariat-et-de-la-valorisation-de-la-recherche-reference-2026-2488229": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/cheffe-de-projet-pole-universitaire-d-innovation-et-carnot-reference-2026-2489841": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/cheffe-du-bureau-partenariats-strategiques-et-ecosystemes-de-l-ia-hf-reference-2026-2494163": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/dga--did--responsable-administrative-en-propriete-intellectuelle-reference-DEF_09-00067733": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/dgddi-dg-ud3---controleur-euse-a-la-cellule-propriete-intellectuelle-et-contrefacon-hf-reference-MEF_2026-33922": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/expert-en-valorisation-comptable-des-immobilisations-reference-DEF_09-00073452": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/expert-juridique-propriete-intellectuelle-reference-DEF_08-00071037": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/ifipatt---dp7---business-analyst-au-sein-de-l-equipe-moa-e-contact-fh--reference-MEF_2026-34167": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/ingenieur-de-recherche-hf---projet-scientifique-et-valorisation-deeptech-reference-UMR8214-ZAKMOU-001": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/ingenieur-electronicien--prototypage-recherche-partenariale-et-pre-industrialisation-start-up-hf-reference-2026-2445662": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/juriste-propriete-intellectuelle-fh-reference-2026-2484803": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/pref-13-sp-istres---chargee-de-mission-securite-industrielle-reference-MINT_BA013ATB-128523": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/responsable-du-partenariat-et-de-la-valorisation-de-la-recherche-fh-reference-2026-2426144": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/responsable-du-service-pole-economie-circulaire-et-valorisation---communaute-com-ventoux-sud-reference-O084261130000911": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/responsable-du-tourisme-de-la-communication-et-de-la-valorisation-du-territoire-hf-reference-O083261014000377": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/responsable-projets-enseignement-superieur-recherche--valorisation-hf-reference-2026-2427809": "2026-12-12",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/stage--chef-de-projet-innovation-si-sante-fh-reference-APHP_2026-25329": "2026-12-12"
+ },
  "Servier": {
+  "https://jobs.servier.com/job/Laval-Gestionnaire%2C-acc%C3%A8s-au-march%C3%A9-Manager%2C-Market-Access-QC/1374950655": "2026-12-12",
   "https://jobs.servier.com/job/Suresnes-Stage-Venture-Capital-Fellow-Biotech-Servier-Ventures-%28HF%29-Ile-92150/1375708655": "2026-12-12"
+ },
+ "Sobi": {
+  "744000154365554": "2026-12-12",
+  "744000162088120": "2026-12-12",
+  "744000162089829": "2026-12-12"
  },
  "Takeda": {
   "https://jobs.takeda.com/job/cambridge/lead-search-and-evaluation-ai-and-automation-drug-discovery/1113/97161652544": "2026-12-12"
@@ -100,6 +193,9 @@
  "UCB": {
   "93756": "2026-12-12",
   "93941": "2026-12-12",
+  "94180": "2026-12-12",
+  "94181": "2026-12-12",
+  "94182": "2026-12-12",
   "94331": "2026-12-12",
   "94359": "2026-12-12",
   "94383": "2026-12-12",
@@ -113,7 +209,7 @@
   "94816": "2026-12-12"
  },
  "_meta": {
-  "France Travail (pharma et R&D)": "2026-12-12T13:52:02.022737+00:00",
+  "France Travail (pharma et R&D)": "2026-12-12T14:32:48.521786+00:00",
   "Recherche générale (Adzuna)": "2026-12-12T10:56:56.814973+00:00"
  }
 }
