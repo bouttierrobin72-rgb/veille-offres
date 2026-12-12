@@ -29,13 +29,17 @@ Il faut pour cela les secrets `ANTHROPIC_API_KEY`, `CV_BASE` (contenu de `cv_bas
 
 Option plus fine : ajoute le secret `ANTHROPIC_API_KEY` (clé API Claude, console.anthropic.com). Claude lit alors chaque nouvelle offre et juge le niveau lui même, avec une phrase d'explication dans la notification. Coût de l'ordre de quelques centimes par mois. Sans clé, l'outil applique ses propres règles de lecture.
 
-## Structures surveillées (27)
+## Sources surveillées (45)
 
-**Pharmas :** AstraZeneca, Pfizer, Lilly, GSK, Bristol Myers Squibb, Johnson & Johnson, Moderna, Ipsen, Novartis, Sanofi, Takeda, Servier, Novo Nordisk, Roche, UCB, Merck KGaA, Abbott, AbbVie, Angelini Pharma.
+**Pharmas et biotechs :** AstraZeneca, Pfizer, GSK, Bristol Myers Squibb, Johnson & Johnson, Moderna (sites Workday, souvent bloqués depuis GitHub), Lilly, Novartis, Sanofi, Takeda, Ipsen, AbbVie, Angelini Pharma, Servier, Novo Nordisk, Roche, UCB, Merck KGaA, Abbott, Sobi, Galapagos, Debiopharm, Chiesi, Grünenthal, Recordati, Idorsia, Almirall, LEO Pharma, BioNTech, STADA, Ascendis Pharma, Evotec, Guerbet.
 
-**Instituts :** CEA, Institut Pasteur, Institut Curie, Gustave Roussy, Inserm, Institut du Cerveau (ICM), CNRS, AP HP.
+**Conseil :** Alcimed.
 
-Non surveillables pour l'instant (pas de site carrières lisible trouvé) : Boehringer Ingelheim, Bayer, Institut Imagine, 4P Pharma, MAbSilico. Leurs offres passent surtout par LinkedIn, Indeed ou Welcome to the Jungle.
+**Instituts et secteur public :** CEA, Institut Pasteur, Institut Curie, Inserm, CNRS, AP HP, et une recherche large sur Choisir le service public (valorisation, transfert de technologie, partenariats).
+
+**Recherches générales :** Adzuna et France Travail (avec leurs clés), Business France pour les VIE et VIA du secteur santé (source à l'essai).
+
+**Désactivées ou non lisibles :** Pierre Fabre (passé sur Workday), Lundbeck et bioMérieux (refusent les robots), argenx, Gustave Roussy, Institut du Cerveau, Boehringer Ingelheim, Bayer, Menarini, Genmab, Zealand Pharma. Pour celles ci, utiliser des alertes LinkedIn, Indeed ou Welcome to the Jungle.
 
 ## Mise en place (environ 15 minutes, à faire depuis un ordinateur)
 
