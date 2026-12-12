@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 12/12/2026 22:09
+
+* **Abbott** : [Market Access Manager (12-month contract) - Diabetes Care (British Columbia)](https://www.jobs.abbott/us/en/job/31163059) (Canada - British Columbia) : expérience non précisée
+
+
 ## 12/12/2026 15:33
 
 * **Sanofi** : [Market Access Lead – Partner Markets Europe (PME)](https://jobs.sanofi.com/en/job/warsaw/market-access-lead-partner-markets-europe-pme/2649/45851571840) (Warsaw, Poland) : expérience non précisée
