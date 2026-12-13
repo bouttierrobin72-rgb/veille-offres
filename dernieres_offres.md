@@ -1,5 +1,11 @@
 # Offres détectées
 
+## 13/12/2026 11:24
+
+* 🚨 **Lilly (R&D junior)** : [Process Engineer, Kilo and High Potency Lab, Lilly Medicine Foundry](https://careers.lilly.com/us/en/job/R-110282) (Lebanon, Indiana, United States of America) : 1 an(s) d'expérience demandé(s)
+* 🚨 **Abbott (R&D junior)** : [Manufacturing Process Engineer](https://www.jobs.abbott/us/en/job/31156145) (United States - Minnesota - New Brighton) : 2 an(s) d'expérience demandé(s)
+
+
 ## 13/12/2026 11:11
 
 * 🚨 **Abbott (R&D junior)** : [Technical Support Scientist](https://www.jobs.abbott/us/en/job/31165798) (United States - California - Pomona) : profil débutant mentionné
