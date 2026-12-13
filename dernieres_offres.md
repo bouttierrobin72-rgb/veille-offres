@@ -1,5 +1,12 @@
 # Offres détectées
 
+## 13/12/2026 11:05
+
+* 🚨 **UCB** : [Early Talent - Technicien(ne) de Production Biotechnologique DSP Junior](https://careers.ucb.com/global/en/job/94162) (Bulle, Gruyere, Switzerland) : profil débutant mentionné
+* **AbbVie** : [Manager, Market Access and Insights](https://jobs.smartrecruiters.com/AbbVie/3743990017305076) (Mettawa, us) : expérience non précisée
+* **AbbVie** : [Data Scientist, Forecasting AI/ML](https://jobs.smartrecruiters.com/AbbVie/3743990017285227) (Mettawa, us) : 4 an(s) d'expérience demandé(s)
+
+
 ## 12/12/2026 23:57
 
 * **Abbott** : [Specialist Market Access- Abbott Medical- Issy-Les-Moulineaux H/F](https://www.jobs.abbott/us/en/job/31168238) (France > Rungis : Miami Building) : expérience non précisée
