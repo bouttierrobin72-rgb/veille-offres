@@ -22,6 +22,25 @@ recherches:
   - medical affairs
   - affaires médicales
 
+# Familles de métiers supplémentaires, avec leurs propres règles d'expérience.
+# Une offre déjà retenue par la famille principale (BD, S&E…) n'est pas comptée deux fois.
+familles:
+  - nom: R&D junior
+    actif: true
+    annees_max: 2            # gardée seulement si 0 à 2 ans demandés (ou junior, graduate, VIE)
+    garder_inconnu: true     # expérience non précisée : gardée, mais sans alerte urgente
+    mots_cles: [scientist, associate scientist, research associate, ingénieur procédés, ingénieur procédé,
+                ingénieure procédés, ingénieur d'études, ingénieure d'études, process development, process engineer,
+                upstream, downstream, purification, formulation, analytical development, CMC]
+    # Termes envoyés aux moteurs de recherche des sites (métiers et modalités ciblées)
+    recherches: [scientist, research associate, process development, upstream, downstream, purification,
+                 formulation, analytical development, CMC, ingénieur procédés, ingénieur d'études,
+                 antibody, ADC, LNP, mRNA, AAV]
+    exclure: [senior, principal, lead, head, director, directeur, directrice, manager, postdoc, post doc,
+              postdoctoral, doctorant, doctorante, PhD student, thèse, technicien, technicienne, technician,
+              alternance, alternant, apprenti, apprentissage, apprenticeship, stage, stagiaire, intern,
+              internship, data scientist]
+
 filtres:
   # Une offre est retenue si son TITRE contient au moins un de ces termes
   mots_cles:

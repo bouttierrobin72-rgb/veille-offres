@@ -768,6 +768,13 @@ def executer(verifier=False, sans_notif=False, config_path=FICHIER_CONFIG):
     config = yaml.safe_load(Path(config_path).read_text(encoding="utf-8"))
     filtre_global = config.get("filtres", {})
     recherches_globales = config.get("recherches", [])
+    # Familles de métiers supplémentaires (ex. R&D junior) : leurs termes s'ajoutent aux recherches
+    familles = [fam for fam in (config.get("familles") or []) if fam.get("actif", True)]
+    recherches_toutes = list(recherches_globales)
+    for fam in familles:
+        for terme in fam.get("recherches", []):
+            if terme not in recherches_toutes:
+                recherches_toutes.append(terme)
     etat = charger_etat()
     aujourdhui = dt.date.today().isoformat()
     nouvelles, erreurs = [], []
@@ -808,7 +815,7 @@ def executer(verifier=False, sans_notif=False, config_path=FICHIER_CONFIG):
 
     def _collecter(src):
         try:
-            return CONNECTEURS[src.get("type", "page")](src, src.get("recherches", recherches_globales)), None
+            return CONNECTEURS[src.get("type", "page")](src, src.get("recherches", recherches_toutes)), None
         except Exception as e:
             return None, f"{type(e).__name__}: {str(e)[:150]}"
 
@@ -828,6 +835,18 @@ def executer(verifier=False, sans_notif=False, config_path=FICHIER_CONFIG):
         retenues = [o for o in brutes if f.accepte(o)]
         for o in retenues:
             o["prioritaire"] = any(m.search(sans_accents(o["titre"])) for m in motifs_prio)
+        # Familles supplémentaires : une offre déjà retenue par la famille principale n'est pas comptée deux fois
+        par_famille = []
+        if src.get("familles", True):
+            ids_principaux = {o["id"] for o in retenues}
+            for fam in familles:
+                ff = Filtre(fam.get("mots_cles", []),
+                            list(filtre_global.get("exclure") or []) + list(fam.get("exclure") or []),
+                            src.get("lieux", filtre_global.get("lieux")))
+                lot = [{**o, "famille": fam["nom"], "prioritaire": False}
+                       for o in brutes if o["id"] not in ids_principaux and ff.accepte(o)]
+                ids_principaux |= {o["id"] for o in lot}
+                par_famille.append((fam, lot))
         if verifier:
             print(f"[OK] {nom} ({type_}) : {len(brutes)} offres lues, {len(retenues)} correspondent aux filtres")
             for i, o in enumerate(retenues[:5]):
@@ -836,6 +855,9 @@ def executer(verifier=False, sans_notif=False, config_path=FICHIER_CONFIG):
                     e = evaluer_offre(o)
                     extra = f"  => {e['niveau']} ({e['raison']})"
                 print(f"       * {o['titre']}  [{o.get('lieu', '')[:50]}]{extra}")
+            for fam, lot in par_famille:
+                if lot:
+                    print(f"       {fam['nom']} : {len(lot)} offre(s), par ex. {lot[0]['titre']}")
             if not brutes:
                 erreurs.append((nom, "aucune offre lue : URL ou motif à vérifier"))
             continue
@@ -850,6 +872,20 @@ def executer(verifier=False, sans_notif=False, config_path=FICHIER_CONFIG):
         etat[nom] = deja_vu
         statut = "initialisation, rien n'est notifié" if premiere_fois else "suivi"
         print(f"[{nom}] {len(brutes)} lues, {len(retenues)} retenues ({statut})")
+        # Chaque famille a sa propre mémoire : à son premier passage, rien n'est notifié
+        for fam, lot in par_famille:
+            cle = f"{nom} [{fam['nom']}]"
+            vu_fam = etat.get(cle)
+            init_fam = vu_fam is None
+            vu_fam = vu_fam or {}
+            for o in lot:
+                if o["id"] not in vu_fam and not init_fam:
+                    nouvelles.append({**o, "entreprise": f"{o.get('societe') or nom} ({fam['nom']})"})
+                vu_fam[o["id"]] = aujourdhui
+            etat[cle] = vu_fam
+            if lot or init_fam:
+                suffixe = " (initialisation, rien n'est notifié)" if init_fam else ""
+                print(f"    {fam['nom']} : {len(lot)} retenue(s){suffixe}")
 
     if verifier:
         print(f"\n{len(erreurs)} source(s) à corriger." if erreurs else "\nToutes les sources répondent.")
@@ -863,9 +899,22 @@ def executer(verifier=False, sans_notif=False, config_path=FICHIER_CONFIG):
             nouvelles = list(pool.map(evaluer_offre, nouvelles))
         max_ans = config.get("niveau", {}).get("annees_max", 4)
         gardees = []
+        familles_par_nom = {fam["nom"]: fam for fam in familles}
         for o in nouvelles:
-            o["prioritaire"] = bool(o.get("vie")) or o.get("niveau") == "junior" or (
-                o.get("niveau") == "inconnu" and o.get("prioritaire"))
+            fam = familles_par_nom.get(o.get("famille"))
+            if fam:
+                # Famille supplémentaire : 0 à N ans seulement, prioritaire seulement si junior ou VIE
+                o["prioritaire"] = bool(o.get("vie")) or o.get("niveau") == "junior"
+                trop = (o.get("annees_min") or 0) > fam.get("annees_max", 2) or o.get("niveau") in ("confirme", "senior")
+                if trop and not o.get("vie"):
+                    print(f"  écartée ({fam['nom']}, expérience trop élevée) : {o['entreprise']} : {o['titre']} ({o.get('raison')})")
+                    continue
+                if o.get("niveau") == "inconnu" and not fam.get("garder_inconnu", True) and not o.get("vie"):
+                    print(f"  écartée ({fam['nom']}, expérience non précisée) : {o['entreprise']} : {o['titre']}")
+                    continue
+            else:
+                o["prioritaire"] = bool(o.get("vie")) or o.get("niveau") == "junior" or (
+                    o.get("niveau") == "inconnu" and o.get("prioritaire"))
             lieu_txt = sans_accents(f"{o.get('lieu', '')} {o.get('titre', '')}")
             hors_zone = bool(ZONE_VISA.search(lieu_txt)) and not ZONE_LIBRE.search(lieu_txt)
             if MOTIFS_GRADUATE.search(sans_accents(o["titre"])) and hors_zone and o.get("sponsor") != "ok":
