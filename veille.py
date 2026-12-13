@@ -441,7 +441,8 @@ def evaluer_claude(titre, texte):
 # Sponsoring de visa : on écarte les offres hors UE qui refusent de sponsoriser (sauf VIE)
 # ----------------------------------------------------------------------------
 REFUS_SPONSOR = re.compile(
-    r"(will not|cannot|can ?not|unable to|does not|do not|not able to|won'?t|is not able to)\s+(?:\w+\s+){0,2}?sponsor"
+    r"(will not|cannot|can ?not|unable to|does not|do not|not able to|won'?t|is not able to)\s+(?:\w+\s+){0,6}?sponsor"
+    r"|(?:must|need to|required to)\s+(?:already\s+)?be\s+(?:legally\s+)?authori[sz]ed\s+to\s+work\s+in\s+the\s+(?:united states|u\.?s\.?a?\b)"
     r"|sponsorship\s+(?:is\s+)?(?:not|will not be|cannot be)\s+(?:available|provided|offered|considered)"
     r"|no\s+(?:visa\s+|immigration\s+)?sponsorship"
     r"|without\s+(?:the\s+need\s+for\s+)?(?:current\s+or\s+future\s+|any\s+)?(?:visa\s+|employer\s+|immigration\s+)?sponsorship"
