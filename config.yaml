@@ -484,6 +484,13 @@ sources:
     recherches: [business developer, business development, partenariat, partenariats, valorisation,
                  innovation, licensing, alliance, graduate, VIE, chargé d'affaires]
 
+  - nom: BioSpace (job board biotech et pharma)
+    type: rss
+    url: https://jobs.biospace.com/jobsrss/?keywords={q}
+    intervalle_minutes: 30
+    recherches: [business development, search and evaluation, external innovation, licensing, alliance management,
+                 corporate strategy, graduate, associate scientist, research associate, process development]
+
   - nom: France Travail (Bpifrance, fonds, conseil santé)
     type: francetravail
     intervalle_minutes: 30

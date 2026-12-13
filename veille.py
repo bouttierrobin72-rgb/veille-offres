@@ -297,7 +297,15 @@ def lire_rss(url):
 
 
 def source_rss(src, recherches):
-    return lire_rss(src["url"])
+    """Flux RSS. Si l'URL contient {q}, un flux est lu par terme de recherche."""
+    if "{q}" not in src["url"]:
+        return lire_rss(src["url"])
+    resultats = {}
+    for terme in src.get("recherches", recherches):
+        for o in lire_rss(src["url"].replace("{q}", quote(terme))):
+            resultats[o["id"]] = o
+        time.sleep(1)
+    return list(resultats.values())
 
 
 def source_talentsoft(src, recherches):
@@ -748,6 +756,119 @@ def ecrire_rapport(nouvelles, erreurs):
 
 
 # ----------------------------------------------------------------------------
+# Récapitulatif par mail (tableau des offres notifiées)
+# ----------------------------------------------------------------------------
+_LIGNE_RAPPORT = re.compile(
+    r"^\* (?P<urgent>🚨 )?\*\*(?P<entreprise>.+?)\*\* : \[(?P<titre>.+?)\]\((?P<url>https?://[^)\s]+)\)"
+    r"(?: \((?P<lieu>[^)]*)\))?(?: : (?P<raison>.*))?$")
+
+
+def lire_historique():
+    """Relit dernieres_offres.md et renvoie les offres notifiées, avec leur date."""
+    offres, date = [], None
+    if not FICHIER_RAPPORT.exists():
+        return offres
+    for ligne in FICHIER_RAPPORT.read_text(encoding="utf-8").splitlines():
+        if ligne.startswith("## "):
+            try:
+                date = dt.datetime.strptime(ligne[3:].strip(), "%d/%m/%Y %H:%M")
+            except ValueError:
+                date = None
+            continue
+        m = _LIGNE_RAPPORT.match(ligne.strip())
+        if m and date:
+            o = {k: (v or "") for k, v in m.groupdict().items()}
+            o["urgent"] = bool(m.group("urgent"))
+            o["date"] = date
+            o["famille"] = "R&D junior" if o["entreprise"].endswith("(R&D junior)") else "BD, S&E et proches"
+            offres.append(o)
+    return offres
+
+
+def envoyer_mail(sujet, corps_html, pieces=()):
+    user = os.environ.get("SMTP_USER")
+    mdp = os.environ.get("SMTP_PASSWORD")
+    dest = os.environ.get("MAIL_TO") or user
+    if not (user and mdp and dest):
+        print("[mail] secrets SMTP_USER, SMTP_PASSWORD et MAIL_TO manquants : aucun mail envoyé")
+        return False
+    hote = os.environ.get("SMTP_HOST", "smtp.gmail.com")
+    port = int(os.environ.get("SMTP_PORT", "465"))
+    from email.mime.application import MIMEApplication
+    msg = MIMEMultipart("mixed")
+    msg["Subject"], msg["From"], msg["To"] = sujet, user, dest
+    msg.attach(MIMEText(corps_html, "html", "utf-8"))
+    for nom_fichier, contenu in pieces:
+        piece = MIMEApplication(contenu)
+        piece.add_header("Content-Disposition", "attachment", filename=("utf-8", "", nom_fichier))
+        msg.attach(piece)
+    try:
+        if port == 465:
+            with smtplib.SMTP_SSL(hote, port, timeout=TIMEOUT) as s:
+                s.login(user, mdp)
+                s.sendmail(user, [d.strip() for d in dest.split(",")], msg.as_string())
+        else:
+            with smtplib.SMTP(hote, port, timeout=TIMEOUT) as s:
+                s.starttls()
+                s.login(user, mdp)
+                s.sendmail(user, [d.strip() for d in dest.split(",")], msg.as_string())
+        return True
+    except Exception as e:
+        print(f"[mail] échec : {e}")
+        return False
+
+
+def envoyer_recap(jours=30, envoyer=True):
+    """Tableau des offres notifiées ces N derniers jours, par famille, urgentes en premier."""
+    import csv, io
+    limite = dt.datetime.now() - dt.timedelta(days=jours)
+    vues, offres = set(), []
+    for o in lire_historique():          # le fichier est du plus récent au plus ancien
+        if o["date"] >= limite and o["url"] not in vues:
+            vues.add(o["url"])
+            offres.append(o)
+    offres.sort(key=lambda o: (not o["urgent"], -o["date"].timestamp()))
+    style_th = "background:#1f3a5f;color:#fff;text-align:left;padding:6px"
+    style_td = "padding:6px;border-bottom:1px solid #ddd;vertical-align:top"
+    corps = [f"<p>Offres notifiées ces {jours} derniers jours : <b>{len(offres)}</b> "
+             f"({sum(o['urgent'] for o in offres)} en alerte urgente, marquées 🚨).</p>"]
+    for famille in ("BD, S&E et proches", "R&D junior"):
+        lot = [o for o in offres if o["famille"] == famille]
+        if not lot:
+            continue
+        corps.append(f"<h3>{famille} ({len(lot)})</h3><table style='border-collapse:collapse;font-size:13px'>"
+                     f"<tr><th style='{style_th}'>Date</th><th style='{style_th}'>Entreprise</th>"
+                     f"<th style='{style_th}'>Poste</th><th style='{style_th}'>Lieu</th>"
+                     f"<th style='{style_th}'>Expérience</th></tr>")
+        for o in lot:
+            ent = o["entreprise"].replace(" (R&D junior)", "")
+            corps.append(
+                f"<tr><td style='{style_td}'>{o['date']:%d/%m}</td>"
+                f"<td style='{style_td}'><b>{html.escape(ent)}</b></td>"
+                f"<td style='{style_td}'>{'🚨 ' if o['urgent'] else ''}"
+                f"<a href=\"{html.escape(o['url'])}\">{html.escape(o['titre'])}</a></td>"
+                f"<td style='{style_td}'>{html.escape(o['lieu'])}</td>"
+                f"<td style='{style_td}'>{html.escape(o['raison'])}</td></tr>")
+        corps.append("</table>")
+    if not offres:
+        corps.append("<p>Aucune offre notifiée sur cette période.</p>")
+    corps.append("<p><small>Le fichier joint s'ouvre dans Excel ou Numbers pour trier et suivre tes candidatures.</small></p>")
+    tampon = io.StringIO()
+    w = csv.writer(tampon, delimiter=";")
+    w.writerow(["Date", "Famille", "Urgent", "Entreprise", "Poste", "Lieu", "Expérience", "Lien", "Candidature"])
+    for o in offres:
+        w.writerow([f"{o['date']:%d/%m/%Y}", o["famille"], "oui" if o["urgent"] else "",
+                    o["entreprise"].replace(" (R&D junior)", ""), o["titre"], o["lieu"], o["raison"], o["url"], ""])
+    pieces = [(f"recap_offres_{dt.date.today():%Y_%m_%d}.csv", ("\ufeff" + tampon.getvalue()).encode("utf-8"))]
+    sujet = f"Récap veille offres : {len(offres)} offre(s) sur {jours} jours"
+    print(f"[récap] {len(offres)} offre(s) sur {jours} jours")
+    if envoyer:
+        if envoyer_mail(sujet, "".join(corps), pieces):
+            print("[récap] mail envoyé")
+    return offres, "".join(corps)
+
+
+# ----------------------------------------------------------------------------
 # Programme principal
 # ----------------------------------------------------------------------------
 def charger_etat():
@@ -958,9 +1079,14 @@ if __name__ == "__main__":
     p.add_argument("--verifier", action="store_true", help="tester les sources sans enregistrer")
     p.add_argument("--sans-notif", action="store_true", help="ne pas envoyer de notification")
     p.add_argument("--config", default=str(FICHIER_CONFIG))
+    p.add_argument("--recap", type=int, nargs="?", const=30, default=0, metavar="JOURS",
+                   help="envoyer par mail le tableau des offres notifiées ces N derniers jours (30 par défaut)")
     p.add_argument("--boucle", type=int, default=0, metavar="SECONDES",
                    help="relancer en continu toutes les N secondes (sur un ordinateur ou serveur allumé)")
     a = p.parse_args()
+    if a.recap:
+        envoyer_recap(a.recap)
+        sys.exit(0)
     while True:
         try:
             executer(verifier=a.verifier, sans_notif=a.sans_notif, config_path=a.config)
