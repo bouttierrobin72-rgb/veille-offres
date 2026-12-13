@@ -1,5 +1,14 @@
 # Offres détectées
 
+## 13/12/2026 11:11
+
+* 🚨 **Abbott (R&D junior)** : [Technical Support Scientist](https://www.jobs.abbott/us/en/job/31165798) (United States - California - Pomona) : profil débutant mentionné
+* 🚨 **Abbott (R&D junior)** : [Process Scientist Operations](https://www.jobs.abbott/us/en/job/31168782) (United States - Illinois - Abbott Park) : 2 an(s) d'expérience demandé(s)
+* 🚨 **Abbott (R&D junior)** : [Associate Scientist II](https://www.jobs.abbott/us/en/job/31168988) (United States - Illinois - Abbott Park) : 1 an(s) d'expérience demandé(s)
+* **Lilly (R&D junior)** : [Scientist, Dissolution & Biopharmaceutical Modeling](https://careers.lilly.com/us/en/job/R-115323) (Indianapolis, Indiana, United States of America) : expérience non précisée
+* **Abbott (R&D junior)** : [Sr. Process Development & Automation Engineer](https://www.jobs.abbott/us/en/job/31169307) (United States > Redwood City : 701 Galveston Dr) : expérience non précisée
+
+
 ## 13/12/2026 11:05
 
 * 🚨 **UCB** : [Early Talent - Technicien(ne) de Production Biotechnologique DSP Junior](https://careers.ucb.com/global/en/job/94162) (Bulle, Gruyere, Switzerland) : profil débutant mentionné
