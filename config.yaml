@@ -168,6 +168,8 @@ filtres:
     - contracting
     - benefits
     - head
+    - sr
+    - data scientist
     - IT
     - information technology
   # Laisser vide pour tous les pays. Exemple : [France, Switzerland, Suisse, Belgium, Belgique, Canada, Boston, Massachusetts]
