@@ -486,10 +486,10 @@ sources:
 
   - nom: BioSpace (job board biotech et pharma)
     type: rss
-    url: https://jobs.biospace.com/jobsrss/?keywords={q}
-    intervalle_minutes: 30
-    recherches: [business development, search and evaluation, external innovation, licensing, alliance management,
-                 corporate strategy, graduate, associate scientist, research associate, process development]
+    # Une seule requête (toutes les offres récentes) toutes les 2 heures : BioSpace a renvoyé 429
+    # avec une requête par mot clé. Si l'erreur continue, mettre actif: false.
+    url: https://jobs.biospace.com/jobsrss/
+    intervalle_minutes: 120
 
   - nom: France Travail (Bpifrance, fonds, conseil santé)
     type: francetravail
