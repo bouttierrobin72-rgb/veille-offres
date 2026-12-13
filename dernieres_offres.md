@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 13/12/2026 19:16
+
+* **Novartis (R&D junior)** : [Raziskovalec MS&T (m/ž/d) / Scientist MS&T (m/f/d)](https://www.novartis.com/careers/career-search/job/details/req-10082919-raziskovalec-mst-mzd-scientist-mst-mfd) : expérience non précisée
+
+
 ## 13/12/2026 11:24
 
 * 🚨 **Lilly (R&D junior)** : [Process Engineer, Kilo and High Potency Lab, Lilly Medicine Foundry](https://careers.lilly.com/us/en/job/R-110282) (Lebanon, Indiana, United States of America) : 1 an(s) d'expérience demandé(s)
