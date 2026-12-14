@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 15/12/2026 00:09
+
+* 🚨 **CEA** : [2026-42364 - Stage de 6 mois– Stratégie & Business Development Deeptech H/F](https://www.emploi.cea.fr/Pages/Offre/detailoffre.aspx?idOffre=42364&idOrigine=502&LCID=1036&offerReference=2026-42364) (Domaine : Administration d'entreprise et communication Contr) : expérience non précisée
+
+
 ## 15/12/2026 00:03
 
 * 🚨 **AbbVie (R&D junior)** : [Associate Scientist II - Translational Safety Pharmacology](https://jobs.smartrecruiters.com/AbbVie/3743990017442056) (North Chicago, us) : 2 an(s) d'expérience demandé(s)

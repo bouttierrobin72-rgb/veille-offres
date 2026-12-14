@@ -213,7 +213,9 @@
  },
  "Biogen": {},
  "Biogen [R&D junior]": {},
- "CEA": {},
+ "CEA": {
+  "https://www.emploi.cea.fr/Pages/Offre/detailoffre.aspx?idOffre=42364&idOrigine=502&LCID=1036&offerReference=2026-42364": "2026-12-14"
+ },
  "CEA [R&D junior]": {},
  "CNRS": {},
  "CNRS [R&D junior]": {
