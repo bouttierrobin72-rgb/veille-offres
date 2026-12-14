@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 14/12/2026 13:07
+
+* 🚨 **Lilly (R&D junior)** : [Pharmacology Research Scientist (R2-R4)](https://careers.lilly.com/us/en/job/R-116906) (Boston, Massachusetts, United States of America) : 2 an(s) d'expérience demandé(s)
+
+
 ## 14/12/2026 12:52
 
 * **Ascendis Pharma (R&D junior)** : [PK-ADME Scientist](https://apply.workable.com/j/6DF3B99C4C) (Hellerup, Denmark) : expérience non précisée
