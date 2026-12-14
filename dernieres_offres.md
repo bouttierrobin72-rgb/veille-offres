@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 14/12/2026 06:12
+
+* **Regeneron (R&D junior)** : [Scientist, Analytial and Biological Mass Spectrometry (ABMS)](https://careers.regeneron.com/en/jobs/r53559/scientist-analytial-and-biological-mass-spectrometry-abms/) : expérience non précisée
+
+
 ## 14/12/2026 03:07
 
 * **Servier** : [Medical Affairs Coordinator](https://jobs.servier.com/job/Buckinghamshire-Medical-Affairs-Coordinator-Slou-SL2-4JS/1361590155/) : expérience non précisée
