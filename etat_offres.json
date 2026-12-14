@@ -198,7 +198,9 @@
  "CEA": {},
  "CEA [R&D junior]": {},
  "CNRS": {},
- "CNRS [R&D junior]": {},
+ "CNRS [R&D junior]": {
+  "https://emploi.cnrs.fr/Offres/CDD/UMR9004-LAUPIC-006/Default.aspx": "2026-12-14"
+ },
  "Chiesi": {
   "https://careers.chiesi.com/job/Parma-INTERN-Competitive-Intelligence/1374880257": "2026-12-14",
   "https://careers.chiesi.com/job/Parma-INTERN-Corporate-Strategy/1374827757": "2026-12-14",
@@ -628,8 +630,8 @@
  "Valneva [R&D junior]": {},
  "_meta": {
   "BioSpace (job board biotech et pharma)": "2026-12-14T09:01:15.056434+00:00",
-  "France Travail (Bpifrance, fonds, conseil santé)": "2026-12-14T10:10:49.076814+00:00",
-  "France Travail (pharma et R&D)": "2026-12-14T10:10:49.076814+00:00",
+  "France Travail (Bpifrance, fonds, conseil santé)": "2026-12-14T10:40:48.147019+00:00",
+  "France Travail (pharma et R&D)": "2026-12-14T10:40:48.147019+00:00",
   "Recherche générale (Adzuna)": "2026-12-14T06:15:49.523441+00:00"
  }
 }

@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 14/12/2026 11:42
+
+* 🚨 **CNRS (R&D junior)** : [Ingénieur d'études en biophysique (H/F) – Interactions cellule hôte / virus Chikungunya par AFM](https://emploi.cnrs.fr/Offres/CDD/UMR9004-LAUPIC-006/Default.aspx) : 1 an(s) d'expérience demandé(s)
+
+
 ## 14/12/2026 09:27
 
 * **Service public (valorisation et partenariats)** : [ADJOINT CHEF DIVISION VALORISATION DATA - LEAD DATA SCIENTIST](https://choisirleservicepublic.gouv.fr/offre-emploi/adjoint-chef-division-valorisation-data---lead-data-scientist-reference-DEF_03-00067818/) : expérience non précisée
