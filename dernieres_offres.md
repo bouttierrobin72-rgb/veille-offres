@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 14/12/2026 22:05
+
+* **AbbVie (R&D junior)** : [Associate Scientist II - Formulation](https://jobs.smartrecruiters.com/AbbVie/3743990017438696) (North Chicago, us) : expérience non précisée
+
+
 ## 14/12/2026 20:09
 
 * **AbbVie (R&D junior)** : [Scientist I - Chemistry](https://jobs.smartrecruiters.com/AbbVie/3743990017434276) (North Chicago, us) : expérience non précisée
