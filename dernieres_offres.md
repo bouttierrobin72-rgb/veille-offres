@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 14/12/2026 18:37
+
+* 🚨 **Abbott** : [Business Development Representative](https://www.jobs.abbott/us/en/job/31168502) (Philippines - Taguig City) : 1 an(s) d'expérience demandé(s)
+
+
 ## 14/12/2026 18:07
 
 * **Sanofi (R&D junior)** : [Process Engineer](https://jobs.sanofi.com/en/job/toluca/process-engineer/2649/47403914368) (Toluca, Mexico) : expérience non précisée
