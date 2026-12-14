@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 14/12/2026 12:03
+
+* **Service public (valorisation et partenariats)** : [CHARGEE / CHARGE DE PARTENARIAT ET VALORISATION DE LA RECHERCHE](https://choisirleservicepublic.gouv.fr/offre-emploi/chargee--charge-de--partenariat-et-valorisation-de---la-recherche-reference-2026-2499469/) : expérience non précisée
+
+
 ## 14/12/2026 11:42
 
 * 🚨 **CNRS (R&D junior)** : [Ingénieur d'études en biophysique (H/F) – Interactions cellule hôte / virus Chikungunya par AFM](https://emploi.cnrs.fr/Offres/CDD/UMR9004-LAUPIC-006/Default.aspx) : 1 an(s) d'expérience demandé(s)
