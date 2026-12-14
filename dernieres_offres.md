@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 14/12/2026 09:27
+
+* **Service public (valorisation et partenariats)** : [ADJOINT CHEF DIVISION VALORISATION DATA - LEAD DATA SCIENTIST](https://choisirleservicepublic.gouv.fr/offre-emploi/adjoint-chef-division-valorisation-data---lead-data-scientist-reference-DEF_03-00067818/) : expérience non précisée
+
+
 ## 14/12/2026 06:12
 
 * **Regeneron (R&D junior)** : [Scientist, Analytial and Biological Mass Spectrometry (ABMS)](https://careers.regeneron.com/en/jobs/r53559/scientist-analytial-and-biological-mass-spectrometry-abms/) : expérience non précisée
