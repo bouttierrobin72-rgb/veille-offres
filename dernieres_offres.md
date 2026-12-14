@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 14/12/2026 18:57
+
+* 🚨 **AbbVie (R&D junior)** : [Associate Scientific Technical Engineer II, PDS&T CMC](https://jobs.smartrecruiters.com/AbbVie/3743990014619985) (Waltham, us) : 0 an(s) d'expérience demandé(s)
+
+
 ## 14/12/2026 18:37
 
 * 🚨 **Abbott** : [Business Development Representative](https://www.jobs.abbott/us/en/job/31168502) (Philippines - Taguig City) : 1 an(s) d'expérience demandé(s)
