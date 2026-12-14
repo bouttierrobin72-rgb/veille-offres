@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 14/12/2026 03:07
+
+* **Servier** : [Medical Affairs Coordinator](https://jobs.servier.com/job/Buckinghamshire-Medical-Affairs-Coordinator-Slou-SL2-4JS/1361590155/) : expérience non précisée
+
+
 ## 13/12/2026 20:37
 
 * 🚨 **Lilly (R&D junior)** : [Scientist – TS/MS (R2-R3)](https://careers.lilly.com/us/en/job/R-116912) (Indianapolis, Indiana, United States of America) : 1 an(s) d'expérience demandé(s)
