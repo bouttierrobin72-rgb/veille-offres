@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 14/12/2026 12:52
+
+* **Ascendis Pharma (R&D junior)** : [PK-ADME Scientist](https://apply.workable.com/j/6DF3B99C4C) (Hellerup, Denmark) : expérience non précisée
+
+
 ## 14/12/2026 12:03
 
 * **Service public (valorisation et partenariats)** : [CHARGEE / CHARGE DE PARTENARIAT ET VALORISATION DE LA RECHERCHE](https://choisirleservicepublic.gouv.fr/offre-emploi/chargee--charge-de--partenariat-et-valorisation-de---la-recherche-reference-2026-2499469/) : expérience non précisée
