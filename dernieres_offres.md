@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 15/12/2026 00:22
+
+* 🚨 **Novo Nordisk (R&D junior)** : [Associate Process Engineer](https://careers.novonordisk.com/job/Kalundborg-Associate-Process-Engineer-Regi/1464649933/) : profil débutant mentionné
+
+
 ## 15/12/2026 00:09
 
 * 🚨 **CEA** : [2026-42364 - Stage de 6 mois– Stratégie & Business Development Deeptech H/F](https://www.emploi.cea.fr/Pages/Offre/detailoffre.aspx?idOffre=42364&idOrigine=502&LCID=1036&offerReference=2026-42364) (Domaine : Administration d'entreprise et communication Contr) : expérience non précisée
