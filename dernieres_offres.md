@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 14/12/2026 18:07
+
+* **Sanofi (R&D junior)** : [Process Engineer](https://jobs.sanofi.com/en/job/toluca/process-engineer/2649/47403914368) (Toluca, Mexico) : expérience non précisée
+
+
 ## 14/12/2026 15:22
 
 * **Merck KGaA (R&D junior)** : [Manufacturing Scientist - DSP Purification](https://careers.merckgroup.com/global/en/job/306929) (Livingston, West Lothian, United Kingdom) : expérience non précisée
