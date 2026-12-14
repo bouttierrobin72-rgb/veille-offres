@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 14/12/2026 15:03
+
+* 🚨 **Sanofi** : [Communication & Project Management Office Specialist - VIE Contract](https://jobs.sanofi.com/en/job/casablanca/communication-and-project-management-office-specialist-vie-contract/2649/47764955776) (Casablanca, Morocco) : 2 an(s) d'expérience demandé(s)
+
+
 ## 14/12/2026 14:03
 
 * 🚨 **Roche (R&D junior)** : [Process Development Scientist TIDES Downstream](https://careers.roche.com/global/en/job/202612-131654) (Basel, Basel-City, Switzerland) : 2 an(s) d'expérience demandé(s)
