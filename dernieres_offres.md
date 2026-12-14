@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 14/12/2026 15:22
+
+* **Merck KGaA (R&D junior)** : [Manufacturing Scientist - DSP Purification](https://careers.merckgroup.com/global/en/job/306929) (Livingston, West Lothian, United Kingdom) : expérience non précisée
+
+
 ## 14/12/2026 15:03
 
 * 🚨 **Sanofi** : [Communication & Project Management Office Specialist - VIE Contract](https://jobs.sanofi.com/en/job/casablanca/communication-and-project-management-office-specialist-vie-contract/2649/47764955776) (Casablanca, Morocco) : 2 an(s) d'expérience demandé(s)
