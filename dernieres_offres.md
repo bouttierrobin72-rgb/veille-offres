@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 14/12/2026 20:09
+
+* **AbbVie (R&D junior)** : [Scientist I - Chemistry](https://jobs.smartrecruiters.com/AbbVie/3743990017434276) (North Chicago, us) : expérience non précisée
+
+
 ## 14/12/2026 18:57
 
 * 🚨 **AbbVie (R&D junior)** : [Associate Scientific Technical Engineer II, PDS&T CMC](https://jobs.smartrecruiters.com/AbbVie/3743990014619985) (Waltham, us) : 0 an(s) d'expérience demandé(s)
