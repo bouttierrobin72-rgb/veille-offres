@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 14/12/2026 14:03
+
+* 🚨 **Roche (R&D junior)** : [Process Development Scientist TIDES Downstream](https://careers.roche.com/global/en/job/202612-131654) (Basel, Basel-City, Switzerland) : 2 an(s) d'expérience demandé(s)
+
+
 ## 14/12/2026 13:07
 
 * 🚨 **Lilly (R&D junior)** : [Pharmacology Research Scientist (R2-R4)](https://careers.lilly.com/us/en/job/R-116906) (Boston, Massachusetts, United States of America) : 2 an(s) d'expérience demandé(s)
