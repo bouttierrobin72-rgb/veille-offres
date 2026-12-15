@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 15/12/2026 12:17
+
+* **Novo Nordisk (R&D junior)** : [Student Assistant - CMC Investment Project Office](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Student-Assistant-CMC-Investment-Project-Office-Capi/1466284433/) : expérience non précisée
+
+
 ## 15/12/2026 12:07
 
 * **Sanofi** : [Market Access-Regional Access Policy & Strategy Manager - Shanghai](https://jobs.sanofi.com/en/job/shanghai/market-access-regional-access-policy-and-strategy-manager-shanghai/2649/46189247296) (Shanghai, China) : expérience non précisée
