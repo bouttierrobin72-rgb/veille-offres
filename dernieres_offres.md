@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 15/12/2026 12:37
+
+* **AbbVie** : [Business Development Manager - Neuroscience](https://jobs.smartrecruiters.com/AbbVie/3743990017448266) (Mumbai, in) : expérience non précisée
+
+
 ## 15/12/2026 12:17
 
 * **Novo Nordisk (R&D junior)** : [Student Assistant - CMC Investment Project Office](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Student-Assistant-CMC-Investment-Project-Office-Capi/1466284433/) : expérience non précisée
