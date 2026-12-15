@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 15/12/2026 17:07
+
+* 🚨 **Novo Nordisk** : [International Operations Business Graduate](https://careers.novonordisk.com/job/Singapore-International-Operations-Business-Graduate-Sing/1466453133/) : profil débutant mentionné
+
+
 ## 15/12/2026 16:53
 
 * 🚨 **Pfizer** : [Commercial Trainee](https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Hong-Kong---Quarry-Bay/Commercial-Trainee_4967176) (Hong Kong - Quarry Bay) : 2 an(s) d'expérience demandé(s)
