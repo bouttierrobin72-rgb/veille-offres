@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 15/12/2026 18:47
+
+* 🚨 **AbbVie (R&D junior)** : [Scientist I](https://jobs.smartrecruiters.com/AbbVie/3743990017459316) (North Chicago, us) : 1 an(s) d'expérience demandé(s)
+
+
 ## 15/12/2026 17:38
 
 * **CNRS** : [Ingénieur d’études en partenariat, valorisation de la recherche (H/F)](https://emploi.cnrs.fr/Offres/CDD/INS1640-SANDUE-008/Default.aspx) : expérience non précisée
