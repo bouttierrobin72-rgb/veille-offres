@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 15/12/2026 10:03
+
+* **Abbott** : [Manager QA Global Audit and Due Diligence](https://www.jobs.abbott/us/en/job/31169762) (India - Mumbai) : expérience non précisée
+
+
 ## 15/12/2026 08:07
 
 * 🚨 **Novo Nordisk (R&D junior)** : [Clinical Research Associate](https://careers.novonordisk.com/job/Shanghai-Clinical-Research-Associate-Shan/1466158133/) : 1 an(s) d'expérience demandé(s)
