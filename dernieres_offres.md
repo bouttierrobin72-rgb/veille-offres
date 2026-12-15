@@ -1,5 +1,18 @@
 # Offres détectées
 
+## 16/12/2026 00:12
+
+* 🚨 **Novo Nordisk** : [Manufacturing Technology Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Manufacturing-Technology-Graduate-Capi/1466373333/) : profil débutant mentionné
+* 🚨 **Novo Nordisk** : [Global Commercial Marketing Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Global-Commercial-Marketing-Graduate-Capi/1466516733/) : profil débutant mentionné
+* 🚨 **Novo Nordisk** : [Global Digital Business Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Global-Digital-Business-Graduate-Capi/1466252233/) : profil débutant mentionné
+* 🚨 **Novo Nordisk** : [Trial Excellence Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Trial-Excellence-Graduate-Capi/1466423033/) : profil débutant mentionné
+* 🚨 **Novo Nordisk** : [Regulatory Affairs Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Regulatory-Affairs-Graduate-Capi/1466418933/) : profil débutant mentionné
+* 🚨 **Novo Nordisk** : [Data Science GMS Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Data-Science-GMS-Graduate-Capi/1466391733/) : profil débutant mentionné
+* 🚨 **Novo Nordisk** : [Global Finance Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Global-Finance-Graduate-Capi/1466518433/) : profil débutant mentionné
+* 🚨 **Novo Nordisk** : [Global Supply Chain Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Global-Supply-Chain-Graduate-Capi/1466255133/) : profil débutant mentionné
+* 🚨 **Novo Nordisk** : [Business & People Strategy Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Business-&-People-Strategy-Graduate-Capi/1464282633/) : profil débutant mentionné
+
+
 ## 15/12/2026 23:12
 
 * 🚨 **Regeneron (R&D junior)** : [Associate Scientist - Product Biochemistry](https://careers.regeneron.com/en/jobs/r53052/associate-scientist-product-biochemistry/) : 0 an(s) d'expérience demandé(s)
