@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 15/12/2026 10:27
+
+* **AbbVie (R&D junior)** : [Clinical Research Associate I (all genders) (Vollzeit, 18 Monate befristet)](https://jobs.smartrecruiters.com/AbbVie/3743990017446655) (Wiesbaden, de) : expérience non précisée
+
+
 ## 15/12/2026 10:03
 
 * **Abbott** : [Manager QA Global Audit and Due Diligence](https://www.jobs.abbott/us/en/job/31169762) (India - Mumbai) : expérience non précisée
