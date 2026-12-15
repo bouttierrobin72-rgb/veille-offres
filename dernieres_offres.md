@@ -1,5 +1,11 @@
 # Offres détectées
 
+## 15/12/2026 23:07
+
+* **Sanofi (R&D junior)** : [Scientist](https://jobs.sanofi.com/en/job/waltham/scientist/2649/47802468672) (Waltham, Massachusetts) : expérience non précisée
+* **Sanofi (R&D junior)** : [Associate Scientist](https://jobs.sanofi.com/en/job/waltham/associate-scientist/2649/47802468800) (Waltham, Massachusetts) : expérience non précisée
+
+
 ## 15/12/2026 19:37
 
 * **Novartis (R&D junior)** : [Master’s Thesis Opportunity in Downstream Process Development – 2027](https://www.novartis.com/careers/career-search/job/details/req-10089252-masters-thesis-opportunity-downstream-process-development-2027) : expérience non précisée
