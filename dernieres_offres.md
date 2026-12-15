@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 15/12/2026 12:07
+
+* **Sanofi** : [Market Access-Regional Access Policy & Strategy Manager - Shanghai](https://jobs.sanofi.com/en/job/shanghai/market-access-regional-access-policy-and-strategy-manager-shanghai/2649/46189247296) (Shanghai, China) : expérience non précisée
+
+
 ## 15/12/2026 10:42
 
 * 🚨 **CEA** : [2026-41244 - Chef de projet Innovation H/F](https://www.emploi.cea.fr/Pages/Offre/detailoffre.aspx?idOffre=41244&idOrigine=502&LCID=1036&offerReference=2026-41244) (Domaine : Administration d'entreprise et communication Contr) : profil débutant mentionné
