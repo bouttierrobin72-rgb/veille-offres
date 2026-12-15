@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 15/12/2026 19:37
+
+* **Novartis (R&D junior)** : [Master’s Thesis Opportunity in Downstream Process Development – 2027](https://www.novartis.com/careers/career-search/job/details/req-10089252-masters-thesis-opportunity-downstream-process-development-2027) : expérience non précisée
+
+
 ## 15/12/2026 18:47
 
 * 🚨 **AbbVie (R&D junior)** : [Scientist I](https://jobs.smartrecruiters.com/AbbVie/3743990017459316) (North Chicago, us) : 1 an(s) d'expérience demandé(s)
