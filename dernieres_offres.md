@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 15/12/2026 08:07
+
+* 🚨 **Novo Nordisk (R&D junior)** : [Clinical Research Associate](https://careers.novonordisk.com/job/Shanghai-Clinical-Research-Associate-Shan/1466158133/) : 1 an(s) d'expérience demandé(s)
+
+
 ## 15/12/2026 07:52
 
 * **Novo Nordisk (R&D junior)** : [Associate Process Scientist](https://careers.novonordisk.com/job/Kalundborg-Associate-Process-Scientist-Regi/1466150733/) : expérience non précisée
