@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 15/12/2026 06:37
+
+* **Ascendis Pharma (R&D junior)** : [Scientist (PhD) - Protein Sciences (f/m/d)](https://apply.workable.com/j/17BC07897B) (Heidelberg, Germany) : expérience non précisée
+
+
 ## 15/12/2026 03:37
 
 * 🚨 **Novartis (R&D junior)** : [Research Scientist I/II* Translational Research in Inflammatory Bowel Disease](https://www.novartis.com/careers/career-search/job/details/req-10093780-research-scientist-iii-translational-research-inflammatory-bowel-disease) : 2 an(s) d'expérience demandé(s)
