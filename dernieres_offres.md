@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 15/12/2026 07:52
+
+* **Novo Nordisk (R&D junior)** : [Associate Process Scientist](https://careers.novonordisk.com/job/Kalundborg-Associate-Process-Scientist-Regi/1466150733/) : expérience non précisée
+
+
 ## 15/12/2026 06:37
 
 * **Ascendis Pharma (R&D junior)** : [Scientist (PhD) - Protein Sciences (f/m/d)](https://apply.workable.com/j/17BC07897B) (Heidelberg, Germany) : expérience non précisée
