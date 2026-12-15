@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 15/12/2026 02:07
+
+* **Abbott** : [Business Development & Strategic Growth Manager](https://www.jobs.abbott/us/en/job/31169615) (United States of America : Remote) : expérience non précisée
+
+
 ## 15/12/2026 01:12
 
 * **Regeneron (R&D junior)** : [Associate Analytical Scientist](https://careers.regeneron.com/en/jobs/r53679/associate-analytical-scientist/) : expérience non précisée
