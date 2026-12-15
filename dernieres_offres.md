@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 15/12/2026 01:12
+
+* **Regeneron (R&D junior)** : [Associate Analytical Scientist](https://careers.regeneron.com/en/jobs/r53679/associate-analytical-scientist/) : expérience non précisée
+
+
 ## 15/12/2026 00:22
 
 * 🚨 **Novo Nordisk (R&D junior)** : [Associate Process Engineer](https://careers.novonordisk.com/job/Kalundborg-Associate-Process-Engineer-Regi/1464649933/) : profil débutant mentionné

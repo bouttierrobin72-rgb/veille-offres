@@ -206,10 +206,10 @@
  },
  "BioNTech": {},
  "BioNTech [R&D junior]": {
-  "https://jobs.biontech.com/job/Gaithersburg-Associate-Scientist%2C-Analytical-Development-MD-MD-20878/1443493633": "2026-12-14",
-  "https://jobs.biontech.com/job/Mainz-Process-Engineer-Automation-Spezialist-f%C3%BCr-PCS-7-%28mwd%29-RP-55131/1441688233": "2026-12-14",
-  "https://jobs.biontech.com/job/Nantong-Downstream-Supervisor%2C-Nantong-MSAT-JS-226000/1441729433": "2026-12-14",
-  "https://jobs.biontech.com/job/Nantong-Upstream-Production-Support-Engineer-JS-226000/1453631633": "2026-12-14"
+  "https://jobs.biontech.com/job/Gaithersburg-Associate-Scientist%2C-Analytical-Development-MD-MD-20878/1443493633": "2026-12-15",
+  "https://jobs.biontech.com/job/Mainz-Process-Engineer-Automation-Spezialist-f%C3%BCr-PCS-7-%28mwd%29-RP-55131/1441688233": "2026-12-15",
+  "https://jobs.biontech.com/job/Nantong-Downstream-Supervisor%2C-Nantong-MSAT-JS-226000/1441729433": "2026-12-15",
+  "https://jobs.biontech.com/job/Nantong-Upstream-Production-Support-Engineer-JS-226000/1453631633": "2026-12-15"
  },
  "Biogen": {},
  "Biogen [R&D junior]": {},
@@ -299,7 +299,7 @@
   "R-111874": "2026-12-15",
   "R-111958": "2026-12-13",
   "R-112047": "2026-12-15",
-  "R-112247": "2026-12-14",
+  "R-112247": "2026-12-15",
   "R-112865": "2026-12-15",
   "R-113635": "2026-12-15",
   "R-113738": "2026-12-15",
@@ -313,12 +313,12 @@
   "R-115767": "2026-12-15",
   "R-115870": "2026-12-15",
   "R-116710": "2026-12-15",
-  "R-116900": "2026-12-14",
-  "R-116904": "2026-12-14",
-  "R-116906": "2026-12-14",
-  "R-116910": "2026-12-14",
+  "R-116900": "2026-12-15",
+  "R-116904": "2026-12-15",
+  "R-116906": "2026-12-15",
+  "R-116910": "2026-12-15",
   "R-116912": "2026-12-15",
-  "R-116915": "2026-12-14"
+  "R-116915": "2026-12-15"
  },
  "Lundbeck": {},
  "Merck KGaA": {
@@ -463,7 +463,8 @@
   "https://careers.regeneron.com/en/jobs/r53363/process-development-engineer-ii-protein-therapies-project-management": "2026-12-15",
   "https://careers.regeneron.com/en/jobs/r53452/process-development-engineer-i-protein-therapies-project-management": "2026-12-15",
   "https://careers.regeneron.com/en/jobs/r53454/process-development-engineer-i-protein-therapies-project-management": "2026-12-15",
-  "https://careers.regeneron.com/en/jobs/r53559/scientist-analytial-and-biological-mass-spectrometry-abms": "2026-12-14"
+  "https://careers.regeneron.com/en/jobs/r53559/scientist-analytial-and-biological-mass-spectrometry-abms": "2026-12-14",
+  "https://careers.regeneron.com/en/jobs/r53679/associate-analytical-scientist": "2026-12-15"
  },
  "Roche": {
   "202508-121477": "2026-12-15",
@@ -684,8 +685,8 @@
  "Valneva [R&D junior]": {},
  "_meta": {
   "BioSpace (job board biotech et pharma)": "2026-12-14T23:01:17.494007+00:00",
-  "France Travail (Bpifrance, fonds, conseil santé)": "2026-12-14T23:40:42.031152+00:00",
-  "France Travail (pharma et R&D)": "2026-12-14T23:40:42.031152+00:00",
+  "France Travail (Bpifrance, fonds, conseil santé)": "2026-12-15T00:10:45.017035+00:00",
+  "France Travail (pharma et R&D)": "2026-12-15T00:10:45.017035+00:00",
   "Recherche générale (Adzuna)": "2026-12-14T18:15:45.362647+00:00"
  }
 }
