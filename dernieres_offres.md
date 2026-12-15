@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 15/12/2026 23:12
+
+* 🚨 **Regeneron (R&D junior)** : [Associate Scientist - Product Biochemistry](https://careers.regeneron.com/en/jobs/r53052/associate-scientist-product-biochemistry/) : 0 an(s) d'expérience demandé(s)
+
+
 ## 15/12/2026 23:07
 
 * **Sanofi (R&D junior)** : [Scientist](https://jobs.sanofi.com/en/job/waltham/scientist/2649/47802468672) (Waltham, Massachusetts) : expérience non précisée
