@@ -223,7 +223,9 @@
   "https://www.emploi.cea.fr/Pages/Offre/detailoffre.aspx?idOffre=42364&idOrigine=502&LCID=1036&offerReference=2026-42364": "2026-12-15"
  },
  "CEA [R&D junior]": {},
- "CNRS": {},
+ "CNRS": {
+  "https://emploi.cnrs.fr/Offres/CDD/INS1640-SANDUE-008/Default.aspx": "2026-12-15"
+ },
  "CNRS [R&D junior]": {
   "https://emploi.cnrs.fr/Offres/CDD/UMR9004-LAUPIC-006/Default.aspx": "2026-12-15"
  },

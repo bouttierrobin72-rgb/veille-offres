@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 15/12/2026 17:38
+
+* **CNRS** : [Ingénieur d’études en partenariat, valorisation de la recherche (H/F)](https://emploi.cnrs.fr/Offres/CDD/INS1640-SANDUE-008/Default.aspx) : expérience non précisée
+
+
 ## 15/12/2026 17:07
 
 * 🚨 **Novo Nordisk** : [International Operations Business Graduate](https://careers.novonordisk.com/job/Singapore-International-Operations-Business-Graduate-Sing/1466453133/) : profil débutant mentionné
