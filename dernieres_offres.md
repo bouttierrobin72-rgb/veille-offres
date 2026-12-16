@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 16/12/2026 01:52
+
+* **AbbVie (R&D junior)** : [Project Engineer, Downstream](https://jobs.smartrecruiters.com/AbbVie/3743990017472946) (Durham, us) : expérience non précisée
+
+
 ## 16/12/2026 01:47
 
 * **AbbVie (R&D junior)** : [Project Engineer, Upstream](https://jobs.smartrecruiters.com/AbbVie/3743990017472896) (Durham, us) : expérience non précisée
