@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 17/12/2026 00:07
+
+* **AbbVie** : [Business Development Manager](https://jobs.smartrecruiters.com/AbbVie/3743990017498176) (Beverly Hills, us) : 3 an(s) d'expérience demandé(s)
+
+
 ## 17/12/2026 00:02
 
 * 🚨 **Service public (valorisation et partenariats)** : [AIDE-SOIGNANT(E) - S.I. DEVELOP. QUAL. VIE PERSONNES 3 ET 4EME AGE](https://choisirleservicepublic.gouv.fr/offre-emploi/aide-soignante---si-develop-qual-vie-personnes-3-et-4eme-age-reference-O059261210000036/) : profil débutant mentionné
