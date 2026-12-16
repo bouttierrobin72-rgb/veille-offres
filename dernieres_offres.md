@@ -1,5 +1,11 @@
 # Offres détectées
 
+## 17/12/2026 00:02
+
+* 🚨 **Service public (valorisation et partenariats)** : [AIDE-SOIGNANT(E) - S.I. DEVELOP. QUAL. VIE PERSONNES 3 ET 4EME AGE](https://choisirleservicepublic.gouv.fr/offre-emploi/aide-soignante---si-develop-qual-vie-personnes-3-et-4eme-age-reference-O059261210000036/) : profil débutant mentionné
+* **AbbVie** : [Business Development Manager](https://jobs.smartrecruiters.com/AbbVie/3743990017498056) (Jacksonville, us) : 3 an(s) d'expérience demandé(s)
+
+
 ## 16/12/2026 23:12
 
 * 🚨 **Regeneron (R&D junior)** : [Process Development Engineer I, Co-op Conversion](https://careers.regeneron.com/en/jobs/r53807/process-development-engineer-i-co-op-conversion/) : 0 an(s) d'expérience demandé(s)
