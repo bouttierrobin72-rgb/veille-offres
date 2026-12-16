@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 16/12/2026 01:47
+
+* **AbbVie (R&D junior)** : [Project Engineer, Upstream](https://jobs.smartrecruiters.com/AbbVie/3743990017472896) (Durham, us) : expérience non précisée
+
+
 ## 16/12/2026 01:07
 
 * **Novartis (R&D junior)** : [Research Scientist II, Biochemistry](https://www.novartis.com/careers/career-search/job/details/req-10090445-research-scientist-ii-biochemistry) : expérience non précisée
