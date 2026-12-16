@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 16/12/2026 07:27
+
+* 🚨 **Novo Nordisk** : [Data Science R&D Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Data-Science-R&D-Graduate-Capi/1466589133/) : profil débutant mentionné
+
+
 ## 16/12/2026 06:12
 
 * 🚨 **Chiesi** : [Intern, Medical Communications and Medical Affairs - Summer 2027](https://careers.chiesi.com/job/Cary%2C-NC-Intern%2C-Medical-Communications-and-Medical-Affairs-Summer-2027-NC/1379852757/) : profil débutant mentionné
