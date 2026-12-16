@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 16/12/2026 20:02
+
+* 🚨 **Chiesi** : [Medical Representative Trainee](https://careers.chiesi.com/job/Belo-Horizonte-Medical-Representative-Trainee/1380360657/) : profil débutant mentionné
+
+
 ## 16/12/2026 19:37
 
 * 🚨 **Evotec** : [Trainee, AD&QC Verona, Italy](https://careers.evotec.com/en/job/verona/trainee-ad-and-qc/1296/47825818176) : expérience non précisée
