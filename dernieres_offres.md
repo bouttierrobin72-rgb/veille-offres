@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 16/12/2026 09:04
+
+* **Service public (valorisation et partenariats)** : [Ingénieur d’études en partenariat, valorisation de la recherche (H/F)](https://choisirleservicepublic.gouv.fr/offre-emploi/ingenieur-detudes-en-partenariat-valorisation-de-la-recherche-hf-reference-INS1640-SANDUE-008/) : expérience non précisée
+
+
 ## 16/12/2026 07:57
 
 * 🚨 **Novo Nordisk** : [IO Business Graduate](https://careers.novonordisk.com/job/%C3%98restad-IO-Business-Graduate-Capi/1466598533/) : profil débutant mentionné
