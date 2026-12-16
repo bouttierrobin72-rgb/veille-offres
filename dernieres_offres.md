@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 16/12/2026 17:22
+
+* 🚨 **Inserm (R&D junior)** : [Ingénieur d'Etudes en bioinformatique_U1138-Equipe FunGeST - H/F Paris 6e](https://inserm.softy.pro/offers/232138) : profil débutant mentionné
+
+
 ## 16/12/2026 12:22
 
 * **Abbott** : [Business Development Manager](https://www.jobs.abbott/us/en/job/31169775) (India - Hyderabad) : expérience non précisée
