@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 17/12/2026 00:12
+
+* **Regeneron (R&D junior)** : [Process Development Associate - Pilot Scale Purification](https://careers.regeneron.com/en/jobs/r52620/process-development-associate-pilot-scale-purification/) : expérience non précisée
+
+
 ## 17/12/2026 00:07
 
 * **AbbVie** : [Business Development Manager](https://jobs.smartrecruiters.com/AbbVie/3743990017498176) (Beverly Hills, us) : 3 an(s) d'expérience demandé(s)
