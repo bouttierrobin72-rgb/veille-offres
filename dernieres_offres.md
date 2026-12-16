@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 16/12/2026 06:12
+
+* 🚨 **Chiesi** : [Intern, Medical Communications and Medical Affairs - Summer 2027](https://careers.chiesi.com/job/Cary%2C-NC-Intern%2C-Medical-Communications-and-Medical-Affairs-Summer-2027-NC/1379852757/) : profil débutant mentionné
+
+
 ## 16/12/2026 06:02
 
 * 🚨 **Chiesi** : [Intern, Business Analyst - Summer 2027](https://careers.chiesi.com/job/Boston%2C-MA-Intern%2C-Business-Analyst-Summer-2027-MA-02108/1379950557/) : profil débutant mentionné
