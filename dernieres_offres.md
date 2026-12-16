@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 16/12/2026 12:22
+
+* **Abbott** : [Business Development Manager](https://www.jobs.abbott/us/en/job/31169775) (India - Hyderabad) : expérience non précisée
+
+
 ## 16/12/2026 12:02
 
 * 🚨 **Service public (valorisation et partenariats)** : [Gestionnaire de valorisation de la recherche H/F](https://choisirleservicepublic.gouv.fr/offre-emploi/gestionnaire-de-valorisation-de-la-recherche-hf-reference-2026-2502196/) : profil débutant mentionné
