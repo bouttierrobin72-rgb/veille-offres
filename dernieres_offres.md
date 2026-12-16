@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 16/12/2026 01:07
+
+* **Novartis (R&D junior)** : [Research Scientist II, Biochemistry](https://www.novartis.com/careers/career-search/job/details/req-10090445-research-scientist-ii-biochemistry) : expérience non précisée
+
+
 ## 16/12/2026 00:12
 
 * 🚨 **Novo Nordisk** : [Manufacturing Technology Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Manufacturing-Technology-Graduate-Capi/1466373333/) : profil débutant mentionné
