@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 16/12/2026 10:52
+
+* **Ascendis Pharma (R&D junior)** : [Scientist in Research Chemistry (f/m/d)](https://apply.workable.com/j/E45F083E96) (Heidelberg, Germany) : expérience non précisée
+
+
 ## 16/12/2026 10:37
 
 * 🚨 **CNRS (R&D junior)** : [Ingénieur d'études en calcul scientifique et traitement de données satellitaires – H/F](https://emploi.cnrs.fr/Offres/CDD/UMR8190-CATCLE-008/Default.aspx) : 1 an(s) d'expérience demandé(s)
