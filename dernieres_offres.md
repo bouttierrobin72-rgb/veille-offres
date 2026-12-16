@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 17/12/2026 00:17
+
+* 🚨 **AbbVie (R&D junior)** : [Associate Scientist I - Biology](https://jobs.smartrecruiters.com/AbbVie/3743990017498355) (San Francisco, us) : 0 an(s) d'expérience demandé(s)
+
+
 ## 17/12/2026 00:12
 
 * **Regeneron (R&D junior)** : [Process Development Associate - Pilot Scale Purification](https://careers.regeneron.com/en/jobs/r52620/process-development-associate-pilot-scale-purification/) : expérience non précisée
