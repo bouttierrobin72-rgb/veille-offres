@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 16/12/2026 03:07
+
+* **Novo Nordisk** : [Business Development Manager - Private Hospitals and Aesthetic Clinics](https://careers.novonordisk.com/job/Ho-Chi-Minh-City-Business-Development-Manager-Private-Hospitals-and-Aesthetic-Clinics-Viet/1457982933/) : 3 an(s) d'expérience demandé(s)
+
+
 ## 16/12/2026 01:52
 
 * **AbbVie (R&D junior)** : [Project Engineer, Downstream](https://jobs.smartrecruiters.com/AbbVie/3743990017472946) (Durham, us) : expérience non précisée
