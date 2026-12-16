@@ -227,7 +227,9 @@
   "https://www.emploi.cea.fr/Pages/Offre/detailoffre.aspx?idOffre=41244&idOrigine=502&LCID=1036&offerReference=2026-41244": "2026-12-15",
   "https://www.emploi.cea.fr/Pages/Offre/detailoffre.aspx?idOffre=42364&idOrigine=502&LCID=1036&offerReference=2026-42364": "2026-12-15"
  },
- "CEA [R&D junior]": {},
+ "CEA [R&D junior]": {
+  "https://www.emploi.cea.fr/Pages/Offre/detailoffre.aspx?idOffre=42841&idOrigine=502&LCID=1036&offerReference=2026-42841": "2026-12-16"
+ },
  "CNRS": {
   "https://emploi.cnrs.fr/Offres/CDD/INS1640-SANDUE-008/Default.aspx": "2026-12-16"
  },
