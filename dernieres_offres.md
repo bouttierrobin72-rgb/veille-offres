@@ -1,5 +1,11 @@
 # Offres détectées
 
+## 16/12/2026 23:12
+
+* 🚨 **Regeneron (R&D junior)** : [Process Development Engineer I, Co-op Conversion](https://careers.regeneron.com/en/jobs/r53807/process-development-engineer-i-co-op-conversion/) : 0 an(s) d'expérience demandé(s)
+* 🚨 **Regeneron (R&D junior)** : [Process Development Engineer 1, Co-op Conversion](https://careers.regeneron.com/en/jobs/r53808/process-development-engineer-1-co-op-conversion/) : 0 an(s) d'expérience demandé(s)
+
+
 ## 16/12/2026 23:07
 
 * **Sanofi** : [Global Regulatory Strategist I&I Alliance](https://jobs.sanofi.com/en/job/morristown/global-regulatory-strategist-i-and-i-alliance/2649/47829241728) (Multiple locations) : 4 an(s) d'expérience demandé(s)
