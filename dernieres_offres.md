@@ -1,5 +1,11 @@
 # Offres détectées
 
+## 16/12/2026 06:02
+
+* 🚨 **Chiesi** : [Intern, Business Analyst - Summer 2027](https://careers.chiesi.com/job/Boston%2C-MA-Intern%2C-Business-Analyst-Summer-2027-MA-02108/1379950557/) : profil débutant mentionné
+* 🚨 **Chiesi** : [Intern, Global Rare Diseases Medical Affairs - Summer 2027](https://careers.chiesi.com/job/Boston%2C-MA-Intern%2C-Global-Rare-Diseases-Medical-Affairs-Summer-2027-MA-02108/1379731557/) : profil débutant mentionné
+
+
 ## 16/12/2026 05:22
 
 * 🚨 **Novo Nordisk** : [Global Market Access Graduate](https://careers.novonordisk.com/job/S%C3%B8borg-Global-Market-Access-Graduate-Capi/1466572933/) : profil débutant mentionné
