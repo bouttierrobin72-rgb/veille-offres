@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 16/12/2026 11:17
+
+* **Merck KGaA (R&D junior)** : [Scientist](https://careers.merckgroup.com/global/en/job/306482) (Shizuoka, Shizuoka, Japan) : expérience non précisée
+
+
 ## 16/12/2026 10:52
 
 * **Ascendis Pharma (R&D junior)** : [Scientist in Research Chemistry (f/m/d)](https://apply.workable.com/j/E45F083E96) (Heidelberg, Germany) : expérience non précisée
