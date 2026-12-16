@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 16/12/2026 10:12
+
+* 🚨 **UCB** : [VIE - Global Product Supply Associate](https://careers.ucb.com/global/en/job/94979) (Braine L'alleud, Walloon Brabant, Belgium) : expérience non précisée
+
+
 ## 16/12/2026 09:04
 
 * **Service public (valorisation et partenariats)** : [Ingénieur d’études en partenariat, valorisation de la recherche (H/F)](https://choisirleservicepublic.gouv.fr/offre-emploi/ingenieur-detudes-en-partenariat-valorisation-de-la-recherche-hf-reference-INS1640-SANDUE-008/) : expérience non précisée
