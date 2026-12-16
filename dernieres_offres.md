@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 16/12/2026 10:37
+
+* 🚨 **CNRS (R&D junior)** : [Ingénieur d'études en calcul scientifique et traitement de données satellitaires – H/F](https://emploi.cnrs.fr/Offres/CDD/UMR8190-CATCLE-008/Default.aspx) : 1 an(s) d'expérience demandé(s)
+
+
 ## 16/12/2026 10:32
 
 * 🚨 **CEA (R&D junior)** : [2026-42841 - Ingénieur d'études en neutronique H/F](https://www.emploi.cea.fr/Pages/Offre/detailoffre.aspx?idOffre=42841&idOrigine=502&LCID=1036&offerReference=2026-42841) (Domaine : Neutronique et physique des réacteurs Contrat : CD) : 1 an(s) d'expérience demandé(s)
