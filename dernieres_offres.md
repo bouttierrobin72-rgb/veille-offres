@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 16/12/2026 20:12
+
+* **Regeneron (R&D junior)** : [Scientist, Protein Characterization - Analytical and Biological Mass Spectrometry (ABMS)](https://careers.regeneron.com/en/jobs/r52855/scientist-protein-characterization-analytical-and-biological-mass-spectrometry-abms/) : expérience non précisée
+
+
 ## 16/12/2026 20:02
 
 * 🚨 **Chiesi** : [Medical Representative Trainee](https://careers.chiesi.com/job/Belo-Horizonte-Medical-Representative-Trainee/1380360657/) : profil débutant mentionné
