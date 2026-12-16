@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 16/12/2026 23:07
+
+* **Sanofi** : [Global Regulatory Strategist I&I Alliance](https://jobs.sanofi.com/en/job/morristown/global-regulatory-strategist-i-and-i-alliance/2649/47829241728) (Multiple locations) : 4 an(s) d'expérience demandé(s)
+
+
 ## 16/12/2026 22:54
 
 * 🚨 **Abbott (R&D junior)** : [Junior Research Scientist](https://www.jobs.abbott/us/en/job/31169063) (India > Mumbai : Mumbai Development Center - EPD) : profil débutant mentionné
