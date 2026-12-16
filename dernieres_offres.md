@@ -1,5 +1,14 @@
 # Offres détectées
 
+## 16/12/2026 22:54
+
+* 🚨 **Abbott (R&D junior)** : [Junior Research Scientist](https://www.jobs.abbott/us/en/job/31169063) (India > Mumbai : Mumbai Development Center - EPD) : profil débutant mentionné
+* **Abbott** : [Regional Laboratory Equipment Business Development Specialist (Astana)](https://www.jobs.abbott/us/en/job/31164378) (Kazakhstan - Remote) : expérience non précisée
+* **Abbott** : [Regional Laboratory Equipment Business Development and Support Specialist](https://www.jobs.abbott/us/en/job/31160927) (Uzbekistan - Tashkent) : expérience non précisée
+* **Abbott** : [Regional Laboratory Equipment Business Development and Support Specialist](https://www.jobs.abbott/us/en/job/31148706) (Kazakhstan - Almaty) : expérience non précisée
+* **Abbott** : [Market Access Manager - Diabetes Care](https://www.jobs.abbott/us/en/job/31168614) (Japan - Tokyo) : expérience non précisée
+
+
 ## 16/12/2026 22:12
 
 * 🚨 **Regeneron (R&D junior)** : [Process Development Associate, Co-op Conversion](https://careers.regeneron.com/en/jobs/r53804/process-development-associate-co-op-conversion/) : 0 an(s) d'expérience demandé(s)
