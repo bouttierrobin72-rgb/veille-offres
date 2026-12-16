@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 16/12/2026 05:22
+
+* 🚨 **Novo Nordisk** : [Global Market Access Graduate](https://careers.novonordisk.com/job/S%C3%B8borg-Global-Market-Access-Graduate-Capi/1466572933/) : profil débutant mentionné
+
+
 ## 16/12/2026 03:07
 
 * **Novo Nordisk** : [Business Development Manager - Private Hospitals and Aesthetic Clinics](https://careers.novonordisk.com/job/Ho-Chi-Minh-City-Business-Development-Manager-Private-Hospitals-and-Aesthetic-Clinics-Viet/1457982933/) : 3 an(s) d'expérience demandé(s)
