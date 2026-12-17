@@ -1,5 +1,12 @@
 # Offres détectées
 
+## 17/12/2026 01:22
+
+* 🚨 **UCB (R&D junior)** : [Research Scientist](https://careers.ucb.com/global/en/job/94856) (Braine L'alleud, Walloon Brabant, Belgium) : profil débutant mentionné
+* **UCB (R&D junior)** : [Non Clinical Safety Outsourcing Scientist (United Kingdom)](https://careers.ucb.com/global/en/job/94983) (Slough, Berkshire, United Kingdom) : expérience non précisée
+* **UCB (R&D junior)** : [Non Clinical Safety Outsourcing Scientist](https://careers.ucb.com/global/en/job/94982) (Braine L'alleud, Walloon Brabant, Belgium) : expérience non précisée
+
+
 ## 17/12/2026 01:12
 
 * 🚨 **Regeneron (R&D junior)** : [Process Development Engineer - Protein Therapies Project Management](https://careers.regeneron.com/en/jobs/r53503/process-development-engineer-protein-therapies-project-management/) : profil débutant mentionné
