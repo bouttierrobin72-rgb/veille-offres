@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 17/12/2026 08:12
+
+* **AbbVie** : [Business Development Manager, Eyecare](https://jobs.smartrecruiters.com/AbbVie/3743990017501816) (Delhi, in) : expérience non précisée
+
+
 ## 17/12/2026 06:27
 
 * **Abbott (R&D junior)** : [Manufacturing Process Engineer, Vascular - Temecula, CA](https://www.jobs.abbott/us/en/job/31169741) (United States - California - Temecula) : expérience non précisée
