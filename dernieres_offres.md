@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 17/12/2026 23:33
+
+* 🚨 **Lilly** : [Trainee - Marketing](https://careers.lilly.com/us/en/job/R-117369) (BOGOTA, Colombia) : expérience non précisée
+
+
 ## 17/12/2026 19:37
 
 * **AbbVie (R&D junior)** : [Scientist II](https://jobs.smartrecruiters.com/AbbVie/3743990017516746) (Waltham, us) : expérience non précisée
@@ -593,8 +598,3 @@
 * **Servier** : [Gestionnaire, accès au marché / Manager, Market Access](https://jobs.servier.com/job/Laval-Gestionnaire%2C-acc%C3%A8s-au-march%C3%A9-Manager%2C-Market-Access-QC/1374950655/) : 3 an(s) d'expérience demandé(s)
 * **Novo Nordisk** : [Senior Benefits Manager - Portfolio Strategy](https://careers.novonordisk.com/job/Plainsboro-Senior-Benefits-Manager-Portfolio-Strategy-NJ/1455672633/) : expérience non précisée
 * **Roche** : [AI Innovation Manager (Access)](https://careers.roche.com/global/en/job/202611-129256) (Shanghai, Shanghai, China's Mainland) : expérience non précisée
-* **UCB** : [Legal Lead Market Access & External Engagement EU](https://careers.ucb.com/global/en/job/94180) (Anderlecht, Brussels, Belgium) : expérience non précisée
-* **UCB** : [Legal Lead Market Access & External Engagement Europe (UK)](https://careers.ucb.com/global/en/job/94182) (Slough, Berkshire, United Kingdom) : expérience non précisée
-* **UCB** : [Legal Lead Market Access & External Engagement EU (ES)](https://careers.ucb.com/global/en/job/94181) (Madrid, Madrid, Spain) : expérience non précisée
-* **Abbott** : [Market Access Lead- diabètes- Rungis H/F](https://www.jobs.abbott/us/en/job/31165414) (France > Rungis : Miami Building) : 3 an(s) d'expérience demandé(s)
-
