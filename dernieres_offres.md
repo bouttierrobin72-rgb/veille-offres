@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 17/12/2026 10:07
+
+* **AbbVie** : [Business Insights & Performance Excellence Manager](https://jobs.smartrecruiters.com/AbbVie/3743990017502756) (Vienna, at) : expérience non précisée
+
+
 ## 17/12/2026 09:37
 
 * **Novartis (R&D junior)** : [AI Scientist – AI-Driven Target Identification](https://www.novartis.com/careers/career-search/job/details/req-10084379-ai-scientist-ai-driven-target-identification) : expérience non précisée
