@@ -99,7 +99,7 @@
   "31168614": "2026-12-16",
   "31169138": "2026-12-17",
   "31169309": "2026-12-16",
-  "31169615": "2026-12-16",
+  "31169615": "2026-12-17",
   "31169762": "2026-12-17",
   "31169775": "2026-12-17"
  },
@@ -237,6 +237,21 @@
  },
  "Biogen": {},
  "Biogen [R&D junior]": {},
+ "Bristol Myers Squibb": {
+  "/job/Cambridge-Crossing---MA---US/Oncology-Research-Co-op--Undergraduate-or-Graduate-_R1608777": "2026-12-17",
+  "/job/New-Brunswick---NJ---US/Manager--Supply-Chain-Analytics-and-Demand-Forecasting_R1609342": "2026-12-17",
+  "/job/Rome---IT/R1556505-Stage-CURRICULARE-in-MEDICAL-AFFAIRS_R1586663": "2026-12-17"
+ },
+ "Bristol Myers Squibb [R&D junior]": {
+  "/job/Cambridge---MA---US/Scientist--Sequencing-and-Plate-Based-Assays_R1607251": "2026-12-17",
+  "/job/Cambridge-Crossing---MA---US/Scientist--In-Vivo-Pharmacology--Neuroscience_R1607339": "2026-12-17",
+  "/job/Cruiserath---IE/Associate-Scientist--Sterile-Drug-Product--Manufacturing--Science---Technology_R1609490": "2026-12-17",
+  "/job/Otemachi-JP/Clinical-Research-Associate_R1608463-2": "2026-12-17",
+  "/job/Princeton---NJ---US/Scientist_R1609283": "2026-12-17",
+  "/job/San-Diego---CA---US/Scientist---Histology_R1607907": "2026-12-17",
+  "/job/San-Diego---CA---US/Scientist_R1609606": "2026-12-17",
+  "/job/Shanghai---CN/Clinical-Research-Associate-II-1_R1609530": "2026-12-17"
+ },
  "CEA": {
   "https://www.emploi.cea.fr/Pages/Offre/detailoffre.aspx?idOffre=41244&idOrigine=502&LCID=1036&offerReference=2026-41244": "2026-12-15",
   "https://www.emploi.cea.fr/Pages/Offre/detailoffre.aspx?idOffre=42364&idOrigine=502&LCID=1036&offerReference=2026-42364": "2026-12-15"
