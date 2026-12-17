@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 17/12/2026 12:07
+
+* 🚨 **Sanofi** : [Lean and Performance Supervisor - VIE Contract](https://jobs.sanofi.com/en/job/hangzhou/lean-and-performance-supervisor-vie-contract/2649/47842133312) (Hangzhou, China) : 2 an(s) d'expérience demandé(s)
+
+
 ## 17/12/2026 11:37
 
 * 🚨 **Guerbet** : [Spécialiste Global Market Access](https://careers.guerbet.com/job/Villepinte-Sp%C3%A9cialiste-Global-Market-Access/1467204933/) : 5 an(s) d'expérience demandé(s)
