@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 17/12/2026 13:47
+
+* **Ascendis Pharma (R&D junior)** : [Associate Scientist Data Integrity (w/m/d)](https://apply.workable.com/j/36620D83D8) (Heidelberg, Germany) : expérience non précisée
+
+
 ## 17/12/2026 12:07
 
 * 🚨 **Sanofi** : [Lean and Performance Supervisor - VIE Contract](https://jobs.sanofi.com/en/job/hangzhou/lean-and-performance-supervisor-vie-contract/2649/47842133312) (Hangzhou, China) : 2 an(s) d'expérience demandé(s)
