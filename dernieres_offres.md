@@ -1,5 +1,11 @@
 # Offres détectées
 
+## 17/12/2026 14:17
+
+* 🚨 **UCB** : [Trainee(m/w/d) People Services Germany&Austria](https://careers.ucb.com/global/en/job/94317) (Monheim, Mettmann, Germany) : expérience non précisée
+* **AbbVie** : [Business Insights & Performance Excellence Manager](https://jobs.smartrecruiters.com/AbbVie/3743990017506596) (Vienna, at) : expérience non précisée
+
+
 ## 17/12/2026 13:47
 
 * **Ascendis Pharma (R&D junior)** : [Associate Scientist Data Integrity (w/m/d)](https://apply.workable.com/j/36620D83D8) (Heidelberg, Germany) : expérience non précisée
