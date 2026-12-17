@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 17/12/2026 09:12
+
+* 🚨 **CNRS (R&D junior)** : [Ingénieur d'études en biologie cellulaire - cancérologie (H/F)](https://emploi.cnrs.fr/Offres/CDD/UMR5286-NICRAM-005/Default.aspx) : 1 an(s) d'expérience demandé(s)
+
+
 ## 17/12/2026 08:17
 
 * **AbbVie** : [Business Development Manager, Eyecare](https://jobs.smartrecruiters.com/AbbVie/3743990017501856) (Delhi, in) : expérience non précisée
