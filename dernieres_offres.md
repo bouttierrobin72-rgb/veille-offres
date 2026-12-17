@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 17/12/2026 16:47
+
+* **AbbVie** : [Business Insights & Performance Excellence Manager (m/w/d)](https://jobs.smartrecruiters.com/AbbVie/3743990017510731) (Vienna, at) : expérience non précisée
+
+
 ## 17/12/2026 16:27
 
 * **AbbVie** : [Business Insights & Performance Excellence Manager (m/w/d)](https://jobs.smartrecruiters.com/AbbVie/3743990017510261) (Vienna, at) : expérience non précisée
