@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 18/12/2026 00:27
+
+* 🚨 **CEA (R&D junior)** : [2026-42395 - Ingénieur d'études technico-économiques H/F](https://www.emploi.cea.fr/Pages/Offre/detailoffre.aspx?idOffre=42395&idOrigine=502&LCID=1036&offerReference=2026-42395) (Domaine : Chimie Contrat : CDD Description du poste : Contex) : 1 an(s) d'expérience demandé(s)
+
+
 ## 18/12/2026 00:12
 
 * **Regeneron (R&D junior)** : [Process Development Engineer II, Novel Molecule Purification Development (PMPD)](https://careers.regeneron.com/en/jobs/r52644/process-development-engineer-ii-novel-molecule-purification-development-pmpd/) : expérience non précisée
@@ -592,9 +597,4 @@
 * 🚨 **Chiesi** : [INTERN - Corporate Strategy](https://careers.chiesi.com/job/Parma-INTERN-Corporate-Strategy/1374827757/) : profil débutant mentionné
 * **Novartis** : [Head Due Diligence and Coordinator for Global Health](https://www.novartis.com/careers/career-search/job/details/req-10094160-head-due-diligence-and-coordinator-global-health) : expérience non précisée
 * **Novartis** : [Head Due Diligence and Coordinator for Global Health](https://www.novartis.com/careers/career-search/job/details/req-10094169-head-due-diligence-and-coordinator-global-health) : expérience non précisée
-
-
-## 12/12/2026 22:09
-
-* **Abbott** : [Market Access Manager (12-month contract) - Diabetes Care (British Columbia)](https://www.jobs.abbott/us/en/job/31163059) (Canada - British Columbia) : expérience non précisée
 
