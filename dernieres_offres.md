@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 17/12/2026 09:37
+
+* **Novartis (R&D junior)** : [AI Scientist – AI-Driven Target Identification](https://www.novartis.com/careers/career-search/job/details/req-10084379-ai-scientist-ai-driven-target-identification) : expérience non précisée
+
+
 ## 17/12/2026 09:19
 
 * 🚨 **Chiesi** : [Trainee (all genders)](https://careers.chiesi.com/job/Hamburg-Trainee-%28all-genders%29/1380395957/) : profil débutant mentionné
