@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 18/12/2026 00:12
+
+* **Regeneron (R&D junior)** : [Process Development Engineer II, Novel Molecule Purification Development (PMPD)](https://careers.regeneron.com/en/jobs/r52644/process-development-engineer-ii-novel-molecule-purification-development-pmpd/) : expérience non précisée
+
+
 ## 18/12/2026 00:02
 
 * **Service public (valorisation et partenariats)** : [UN RESPONSABLE DE LA VALORISATION DES EMBALLAGES MENAGERS, DES DECHETS VERTS ET DES ENCOMBRANTS (F/H)](https://choisirleservicepublic.gouv.fr/offre-emploi/un-responsable-de-la-valorisation-des-emballages-menagers-des-dechets-verts-et-des-encombrants-fh-reference-O014261022000401/) : expérience non précisée
@@ -593,8 +598,3 @@
 
 * **Abbott** : [Market Access Manager (12-month contract) - Diabetes Care (British Columbia)](https://www.jobs.abbott/us/en/job/31163059) (Canada - British Columbia) : expérience non précisée
 
-
-## 12/12/2026 15:33
-
-* **Sanofi** : [Market Access Lead – Partner Markets Europe (PME)](https://jobs.sanofi.com/en/job/warsaw/market-access-lead-partner-markets-europe-pme/2649/45851571840) (Warsaw, Poland) : expérience non précisée
-* **AbbVie** : [(Senior) Contracting Manager - Market Access (all genders) (Vollzeit, unbefristet)](https://jobs.smartrecruiters.com/AbbVie/3743990017400958) (Wiesbaden, de) : expérience non précisée
