@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 17/12/2026 18:47
+
+* 🚨 **AbbVie (R&D junior)** : [Associate Scientist (Temporary Position)](https://jobs.smartrecruiters.com/AbbVie/3743990017515006) (Barceloneta, pr) : 2 an(s) d'expérience demandé(s)
+
+
 ## 17/12/2026 16:47
 
 * **AbbVie** : [Business Insights & Performance Excellence Manager (m/w/d)](https://jobs.smartrecruiters.com/AbbVie/3743990017510731) (Vienna, at) : expérience non précisée
