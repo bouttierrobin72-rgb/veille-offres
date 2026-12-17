@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 17/12/2026 16:27
+
+* **AbbVie** : [Business Insights & Performance Excellence Manager (m/w/d)](https://jobs.smartrecruiters.com/AbbVie/3743990017510261) (Vienna, at) : expérience non précisée
+
+
 ## 17/12/2026 16:12
 
 * **Regeneron (R&D junior)** : [Process Development Associate](https://careers.regeneron.com/en/jobs/r53174/process-development-associate/) : expérience non précisée
