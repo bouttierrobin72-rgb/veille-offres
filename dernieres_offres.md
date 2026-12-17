@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 17/12/2026 06:27
+
+* **Abbott (R&D junior)** : [Manufacturing Process Engineer, Vascular - Temecula, CA](https://www.jobs.abbott/us/en/job/31169741) (United States - California - Temecula) : expérience non précisée
+
+
 ## 17/12/2026 06:07
 
 * **Amgen (R&D junior)** : [Dec. 17, 2026 Associate Scientist, Inflammation Research US - California - South San Francisco](https://careers.amgen.com/en/job/south-san-francisco/associate-scientist-inflammation-research/87/104708829712) : expérience non précisée
