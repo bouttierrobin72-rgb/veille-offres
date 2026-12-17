@@ -1,5 +1,11 @@
 # Offres détectées
 
+## 17/12/2026 19:37
+
+* **AbbVie (R&D junior)** : [Scientist II](https://jobs.smartrecruiters.com/AbbVie/3743990017516746) (Waltham, us) : expérience non précisée
+* **Evotec (R&D junior)** : [Associate Scientist Alderley Park, United Kingdom](https://careers.evotec.com/en/job/alderley-park/associate-scientist/1296/47203123072) : expérience non précisée
+
+
 ## 17/12/2026 18:47
 
 * 🚨 **AbbVie (R&D junior)** : [Associate Scientist (Temporary Position)](https://jobs.smartrecruiters.com/AbbVie/3743990017515006) (Barceloneta, pr) : 2 an(s) d'expérience demandé(s)
@@ -591,9 +597,4 @@
 * **UCB** : [Legal Lead Market Access & External Engagement Europe (UK)](https://careers.ucb.com/global/en/job/94182) (Slough, Berkshire, United Kingdom) : expérience non précisée
 * **UCB** : [Legal Lead Market Access & External Engagement EU (ES)](https://careers.ucb.com/global/en/job/94181) (Madrid, Madrid, Spain) : expérience non précisée
 * **Abbott** : [Market Access Lead- diabètes- Rungis H/F](https://www.jobs.abbott/us/en/job/31165414) (France > Rungis : Miami Building) : 3 an(s) d'expérience demandé(s)
-
-
-## 12/12/2026 15:00
-
-* 🚨 **Sanofi** : [Junior Brand Associate - VIE Contract](https://jobs.sanofi.com/en/job/berlin/junior-brand-associate-vie-contract/2649/45697179392) (Berlin, Germany) : profil débutant mentionné
 
