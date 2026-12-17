@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 17/12/2026 02:12
+
+* 🚨 **Regeneron (R&D junior)** : [Process Development Associate - Automation](https://careers.regeneron.com/en/jobs/r53718/process-development-associate-automation/) : 2 an(s) d'expérience demandé(s)
+
+
 ## 17/12/2026 01:22
 
 * 🚨 **UCB (R&D junior)** : [Research Scientist](https://careers.ucb.com/global/en/job/94856) (Braine L'alleud, Walloon Brabant, Belgium) : profil débutant mentionné
