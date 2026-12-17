@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 17/12/2026 15:27
+
+* **AbbVie** : [Business Insights & Performance Excellence Manager](https://jobs.smartrecruiters.com/AbbVie/3743990017507836) (Vienna, at) : expérience non précisée
+
+
 ## 17/12/2026 14:42
 
 * 🚨 **Novo Nordisk** : [Market Access & Pricing Intern](https://careers.novonordisk.com/job/%C4%B0stanbul-Market-Access-&-Pricing-Intern-Marm/1467309133/) : expérience non précisée
