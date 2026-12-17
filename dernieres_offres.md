@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 17/12/2026 06:07
+
+* **Amgen (R&D junior)** : [Dec. 17, 2026 Associate Scientist, Inflammation Research US - California - South San Francisco](https://careers.amgen.com/en/job/south-san-francisco/associate-scientist-inflammation-research/87/104708829712) : expérience non précisée
+
+
 ## 17/12/2026 02:12
 
 * 🚨 **Regeneron (R&D junior)** : [Process Development Associate - Automation](https://careers.regeneron.com/en/jobs/r53718/process-development-associate-automation/) : 2 an(s) d'expérience demandé(s)
