@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 17/12/2026 11:37
+
+* 🚨 **Guerbet** : [Spécialiste Global Market Access](https://careers.guerbet.com/job/Villepinte-Sp%C3%A9cialiste-Global-Market-Access/1467204933/) : 5 an(s) d'expérience demandé(s)
+
+
 ## 17/12/2026 10:27
 
 * **AbbVie** : [Business Development Manager, FA](https://jobs.smartrecruiters.com/AbbVie/3743990017502782) (Delhi, in) : expérience non précisée
