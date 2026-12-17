@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 17/12/2026 10:27
+
+* **AbbVie** : [Business Development Manager, FA](https://jobs.smartrecruiters.com/AbbVie/3743990017502782) (Delhi, in) : expérience non précisée
+
+
 ## 17/12/2026 10:07
 
 * **AbbVie** : [Business Insights & Performance Excellence Manager](https://jobs.smartrecruiters.com/AbbVie/3743990017502756) (Vienna, at) : expérience non précisée
