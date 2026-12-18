@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 18/12/2026 19:07
+
+* 🚨 **Moderna (R&D junior)** : [Scientist, Protein Design](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/Scientist--Protein-Design_R20365) : profil débutant mentionné
+
+
 ## 18/12/2026 18:07
 
 * 🚨 **Sanofi** : [Medical Affairs Intern Dermatology North Europe](https://jobs.sanofi.com/en/job/amsterdam/medical-affairs-intern-dermatology-north-europe/2649/47878842624) (Amsterdam, Netherlands) : profil débutant mentionné
@@ -593,8 +598,3 @@
 
 
 ## 14/12/2026 06:12
-
-* **Regeneron (R&D junior)** : [Scientist, Analytial and Biological Mass Spectrometry (ABMS)](https://careers.regeneron.com/en/jobs/r53559/scientist-analytial-and-biological-mass-spectrometry-abms/) : expérience non précisée
-
-
-## 14/12/2026 03:07
