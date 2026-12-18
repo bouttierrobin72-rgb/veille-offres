@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 18/12/2026 16:57
+
+* **Roche** : [Customer Partnering Manager (m/w/d) im Bereich Ophthalmologie - Brandenburg](https://careers.roche.com/global/en/job/202612-132237) (Brandenburg, Brandenburg, Germany) : expérience non précisée
+
+
 ## 18/12/2026 16:52
 
 * **AbbVie (R&D junior)** : [Manufacturing/Process Engineer III EMDs](https://jobs.smartrecruiters.com/AbbVie/3743990017535696) (Heredia, cr) : expérience non précisée
@@ -593,8 +598,3 @@
 * 🚨 **Abbott (R&D junior)** : [Manufacturing Process Engineer](https://www.jobs.abbott/us/en/job/31156145) (United States - Minnesota - New Brighton) : 2 an(s) d'expérience demandé(s)
 
 
-## 13/12/2026 11:11
-
-* 🚨 **Abbott (R&D junior)** : [Technical Support Scientist](https://www.jobs.abbott/us/en/job/31165798) (United States - California - Pomona) : profil débutant mentionné
-* 🚨 **Abbott (R&D junior)** : [Process Scientist Operations](https://www.jobs.abbott/us/en/job/31168782) (United States - Illinois - Abbott Park) : 2 an(s) d'expérience demandé(s)
-* 🚨 **Abbott (R&D junior)** : [Associate Scientist II](https://www.jobs.abbott/us/en/job/31168988) (United States - Illinois - Abbott Park) : 1 an(s) d'expérience demandé(s)
