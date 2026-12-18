@@ -1,5 +1,11 @@
 # Offres détectées
 
+## 18/12/2026 17:03
+
+* **AbbVie (R&D junior)** : [Manufacturing/Process Engineer III EMDs](https://jobs.smartrecruiters.com/AbbVie/3743990017536106) (Heredia, cr) : expérience non précisée
+* **AbbVie (R&D junior)** : [Manufacturing/Process Engineer III EMDs](https://jobs.smartrecruiters.com/AbbVie/3743990017535741) (Heredia, cr) : expérience non précisée
+
+
 ## 18/12/2026 16:57
 
 * **Roche** : [Customer Partnering Manager (m/w/d) im Bereich Ophthalmologie - Brandenburg](https://careers.roche.com/global/en/job/202612-132237) (Brandenburg, Brandenburg, Germany) : expérience non précisée
@@ -590,11 +596,5 @@
 ## 13/12/2026 19:16
 
 * **Novartis (R&D junior)** : [Raziskovalec MS&T (m/ž/d) / Scientist MS&T (m/f/d)](https://www.novartis.com/careers/career-search/job/details/req-10082919-raziskovalec-mst-mzd-scientist-mst-mfd) : expérience non précisée
-
-
-## 13/12/2026 11:24
-
-* 🚨 **Lilly (R&D junior)** : [Process Engineer, Kilo and High Potency Lab, Lilly Medicine Foundry](https://careers.lilly.com/us/en/job/R-110282) (Lebanon, Indiana, United States of America) : 1 an(s) d'expérience demandé(s)
-* 🚨 **Abbott (R&D junior)** : [Manufacturing Process Engineer](https://www.jobs.abbott/us/en/job/31156145) (United States - Minnesota - New Brighton) : 2 an(s) d'expérience demandé(s)
 
 
