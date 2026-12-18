@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 18/12/2026 18:03
+
+* 🚨 **Service public (valorisation et partenariats)** : [Chargé.e de projet entrepreneuriat - Accompagnement à la pré-incubation](https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-projet-entrepreneuriat---accompagnement-a-la-pre-incubation-reference-2026-2505482/) : profil débutant mentionné
+
+
 ## 18/12/2026 17:12
 
 * **Regeneron (R&D junior)** : [Process Development Associate - Downstream Purification](https://careers.regeneron.com/en/jobs/r52844/process-development-associate-downstream-purification/) : expérience non précisée
@@ -593,8 +598,3 @@
 
 
 ## 13/12/2026 20:37
-
-* 🚨 **Lilly (R&D junior)** : [Scientist – TS/MS (R2-R3)](https://careers.lilly.com/us/en/job/R-116912) (Indianapolis, Indiana, United States of America) : 1 an(s) d'expérience demandé(s)
-* 🚨 **Lilly (R&D junior)** : [Scientist – TS/MS Sterility Assurance](https://careers.lilly.com/us/en/job/R-114235) (Indianapolis, Indiana, United States of America) : 2 an(s) d'expérience demandé(s)
-
-
