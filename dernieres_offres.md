@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 18/12/2026 21:12
+
+* 🚨 **Regeneron (R&D junior)** : [Associate Scientist](https://careers.regeneron.com/en/jobs/r51622/associate-scientist/) : 2 an(s) d'expérience demandé(s)
+
+
 ## 18/12/2026 19:32
 
 * **AbbVie (R&D junior)** : [Scientist II - Analytical Chemistry](https://jobs.smartrecruiters.com/AbbVie/3743990017541566) (North Chicago, us) : expérience non précisée
@@ -593,8 +598,3 @@
 
 
 ## 14/12/2026 11:42
-
-* 🚨 **CNRS (R&D junior)** : [Ingénieur d'études en biophysique (H/F) – Interactions cellule hôte / virus Chikungunya par AFM](https://emploi.cnrs.fr/Offres/CDD/UMR9004-LAUPIC-006/Default.aspx) : 1 an(s) d'expérience demandé(s)
-
-
-## 14/12/2026 09:27
