@@ -1,5 +1,11 @@
 # Offres détectées
 
+## 18/12/2026 09:12
+
+* **CNRS** : [Chargé d'affaires partenariat et valorisation de la recherche (H/F)](https://emploi.cnrs.fr/Offres/CDD/MOY1300-MELDUM-033/Default.aspx) : expérience non précisée
+* **CNRS (R&D junior)** : [Ingénieur d'études en microfabrication (H/F)](https://emploi.cnrs.fr/Offres/CDD/UMR6174-NICPAS-008/Default.aspx) : expérience non précisée
+
+
 ## 18/12/2026 06:57
 
 * **Novo Nordisk** : [Business Development Manager](https://careers.novonordisk.com/job/Manila-Business-Development-Manager-Nati/1467550833/) : expérience non précisée
@@ -592,9 +598,3 @@
 * **AbbVie** : [Manager, Immunology Copay Forecasting](https://jobs.smartrecruiters.com/AbbVie/3743990016979146) (Mettawa, us) : expérience non précisée
 * **Novo Nordisk** : [Business Development Manager - Pharmacy Chains and E health](https://careers.novonordisk.com/job/Ho-Chi-Minh-City-Business-Development-Manager-Pharmacy-Chains-and-E-health-Viet/1457978333/) : 3 an(s) d'expérience demandé(s)
 * **Novo Nordisk** : [Competitive Intelligence Advisor](https://careers.novonordisk.com/job/Beijing-Competitive-Intelligence-Advisor-Beij/1457438933/) : expérience non précisée
-* **Roche** : [Medical Affairs Expert](https://careers.roche.com/global/en/job/202611-129434) (Shanghai, Shanghai, China's Mainland) : 4 an(s) d'expérience demandé(s)
-* **Roche** : [Medical Affairs Expert (Neuroscience)](https://careers.roche.com/global/en/job/202609-123383) (Shanghai, Shanghai, China's Mainland) : 3 an(s) d'expérience demandé(s)
-* **Roche** : [Medical Affairs Partner — Cardiovascular, Renal & Metabolism (Obesity/Weight Management)](https://careers.roche.com/global/en/job/202607-118803) (London, United Kingdom) : expérience non précisée
-* **Abbott** : [Manager QA Global Audit and Due Diligence](https://www.jobs.abbott/us/en/job/31169138) (India - Mumbai) : expérience non précisée
-* **Abbott** : [Market Access Manager Southern Europe- APOC- Rungis H/F](https://www.jobs.abbott/us/en/job/31168520) (France > Rungis : Miami Building) : expérience non précisée
-

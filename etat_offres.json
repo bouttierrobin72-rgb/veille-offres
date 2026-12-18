@@ -277,10 +277,12 @@
   "https://www.emploi.cea.fr/Pages/Offre/detailoffre.aspx?idOffre=42841&idOrigine=502&LCID=1036&offerReference=2026-42841": "2026-12-17"
  },
  "CNRS": {
-  "https://emploi.cnrs.fr/Offres/CDD/INS1640-SANDUE-008/Default.aspx": "2026-12-16"
+  "https://emploi.cnrs.fr/Offres/CDD/INS1640-SANDUE-008/Default.aspx": "2026-12-16",
+  "https://emploi.cnrs.fr/Offres/CDD/MOY1300-MELDUM-033/Default.aspx": "2026-12-18"
  },
  "CNRS [R&D junior]": {
   "https://emploi.cnrs.fr/Offres/CDD/UMR5286-NICRAM-005/Default.aspx": "2026-12-18",
+  "https://emploi.cnrs.fr/Offres/CDD/UMR6174-NICPAS-008/Default.aspx": "2026-12-18",
   "https://emploi.cnrs.fr/Offres/CDD/UMR8190-CATCLE-008/Default.aspx": "2026-12-17",
   "https://emploi.cnrs.fr/Offres/CDD/UMR9004-LAUPIC-006/Default.aspx": "2026-12-15"
  },
