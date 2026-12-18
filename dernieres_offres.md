@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 18/12/2026 17:12
+
+* **Regeneron (R&D junior)** : [Process Development Associate - Downstream Purification](https://careers.regeneron.com/en/jobs/r52844/process-development-associate-downstream-purification/) : expérience non précisée
+
+
 ## 18/12/2026 17:03
 
 * **AbbVie (R&D junior)** : [Manufacturing/Process Engineer III EMDs](https://jobs.smartrecruiters.com/AbbVie/3743990017536106) (Heredia, cr) : expérience non précisée
@@ -591,10 +596,5 @@
 
 * 🚨 **Lilly (R&D junior)** : [Scientist – TS/MS (R2-R3)](https://careers.lilly.com/us/en/job/R-116912) (Indianapolis, Indiana, United States of America) : 1 an(s) d'expérience demandé(s)
 * 🚨 **Lilly (R&D junior)** : [Scientist – TS/MS Sterility Assurance](https://careers.lilly.com/us/en/job/R-114235) (Indianapolis, Indiana, United States of America) : 2 an(s) d'expérience demandé(s)
-
-
-## 13/12/2026 19:16
-
-* **Novartis (R&D junior)** : [Raziskovalec MS&T (m/ž/d) / Scientist MS&T (m/f/d)](https://www.novartis.com/careers/career-search/job/details/req-10082919-raziskovalec-mst-mzd-scientist-mst-mfd) : expérience non précisée
 
 
