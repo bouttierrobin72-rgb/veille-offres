@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 18/12/2026 10:14
+
+* **Servier (R&D junior)** : [Chemical Scientist (H/F) - CDD 18 Months](https://jobs.servier.com/job/Bolbec-Chemical-Scientist-%28HF%29-CDD-18-Months-fran-76210/1381510855/) : expérience non précisée
+
+
 ## 18/12/2026 09:12
 
 * **CNRS** : [Chargé d'affaires partenariat et valorisation de la recherche (H/F)](https://emploi.cnrs.fr/Offres/CDD/MOY1300-MELDUM-033/Default.aspx) : expérience non précisée
@@ -593,8 +598,3 @@
 * 🚨 **Abbott** : [Marketing Trainee (1 Year Contract)](https://www.jobs.abbott/us/en/job/31169309) (Türkiye - İstanbul) : expérience non précisée
 * 🚨 **Abbott** : [Técnico(a) de Montagem Trainee - Divisão de Doenças Estruturais do Coração/Manufatura (SH-M) - Belo Horizonte/MG](https://www.jobs.abbott/us/en/job/31136487) (Brazil - Minas Gerais - Belo Horizonte) : expérience non précisée
 * 🚨 **Recordati** : [Trainee Quality Assurance](https://careers.recordati.com/job/Puteaux-Trainee-Quality%C2%A0Assurance/1378500855/) : expérience non précisée
-* 🚨 **Recordati** : [Industrial Business development & Integration Specialist](https://careers.recordati.com/job/Milano-Industrial-Business-development-&-Integration-Specialist/1374150655/) : 2 an(s) d'expérience demandé(s)
-* **Sanofi** : [Pharmaziepraktikant*in im Bereich Medical Affairs der Franchise Rare Diseases Mai 2028](https://jobs.sanofi.com/en/job/frankfurt-am-main/pharmaziepraktikant-in-im-bereich-medical-affairs-der-franchise-rare-diseases-mai-2028/2649/35514141760) (Frankfurt am Main, Germany) : expérience non précisée
-* **AbbVie** : [Manager, Immunology Copay Forecasting](https://jobs.smartrecruiters.com/AbbVie/3743990016979146) (Mettawa, us) : expérience non précisée
-* **Novo Nordisk** : [Business Development Manager - Pharmacy Chains and E health](https://careers.novonordisk.com/job/Ho-Chi-Minh-City-Business-Development-Manager-Pharmacy-Chains-and-E-health-Viet/1457978333/) : 3 an(s) d'expérience demandé(s)
-* **Novo Nordisk** : [Competitive Intelligence Advisor](https://careers.novonordisk.com/job/Beijing-Competitive-Intelligence-Advisor-Beij/1457438933/) : expérience non précisée
