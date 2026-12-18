@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 18/12/2026 11:12
+
+* **Roche** : [Medical Affairs Partner](https://careers.roche.com/global/en/job/202612-132248) (Subang Jaya, Selangor, Malaysia) : expérience non précisée
+
+
 ## 18/12/2026 10:17
 
 * **Inserm (R&D junior)** : [Assistant Ingénieur / Ingénieur d'études - H/F Paris 15e](https://inserm.softy.pro/offers/232375) : expérience non précisée
@@ -593,8 +598,3 @@
 * 🚨 **Servier** : [Assistant Affaires Médicales (H/F) - CDD 18 mois](https://jobs.servier.com/job/Suresnes-Assistant-Affaires-M%C3%A9dicales-%28HF%29-CDD-18-mois-Fran-92150/1363514555/) : profil débutant mentionné
 * 🚨 **Novo Nordisk** : [Advanced Business Analyst I](https://careers.novonordisk.com/job/Bangalore-Advanced-Business-Analyst-I-Karn/1464087333/) : expérience non précisée
 * 🚨 **Novo Nordisk** : [Associate Forecasting Manager - GLP-1 Diabetes](https://careers.novonordisk.com/job/Plainsboro-Associate-Forecasting-Manager-GLP-1-Diabetes-NJ/1462609233/) : 2 an(s) d'expérience demandé(s)
-* 🚨 **Novo Nordisk** : [Associate Forecasting Manager](https://careers.novonordisk.com/job/Plainsboro-Associate-Forecasting-Manager-NJ/1458864133/) : 2 an(s) d'expérience demandé(s)
-* 🚨 **Roche** : [People Relations Trainee](https://careers.roche.com/global/en/job/202607-118294) (Sant Cugat del Vallès, Barcelona, Spain) : expérience non précisée
-* 🚨 **UCB** : [GDP - Learning Partners and Transversal Capability Building Graduate](https://careers.ucb.com/global/en/job/94740) (Anderlecht, Brussels, Belgium) : 2 an(s) d'expérience demandé(s)
-* 🚨 **UCB** : [Communication Trainee](https://careers.ucb.com/global/en/job/94505) (Bulle, Gruyere, Switzerland) : expérience non précisée
-* 🚨 **Merck KGaA** : [GOglobal Trainee R&D CMS, Healthcare](https://careers.merckgroup.com/global/en/job/302954) (Bangalore, Karnataka, India) : expérience non précisée
