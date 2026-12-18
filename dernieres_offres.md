@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 18/12/2026 10:17
+
+* **Inserm (R&D junior)** : [Assistant Ingénieur / Ingénieur d'études - H/F Paris 15e](https://inserm.softy.pro/offers/232375) : expérience non précisée
+
+
 ## 18/12/2026 10:14
 
 * **Servier (R&D junior)** : [Chemical Scientist (H/F) - CDD 18 Months](https://jobs.servier.com/job/Bolbec-Chemical-Scientist-%28HF%29-CDD-18-Months-fran-76210/1381510855/) : expérience non précisée
@@ -593,8 +598,3 @@
 * 🚨 **UCB** : [GDP - Learning Partners and Transversal Capability Building Graduate](https://careers.ucb.com/global/en/job/94740) (Anderlecht, Brussels, Belgium) : 2 an(s) d'expérience demandé(s)
 * 🚨 **UCB** : [Communication Trainee](https://careers.ucb.com/global/en/job/94505) (Bulle, Gruyere, Switzerland) : expérience non précisée
 * 🚨 **Merck KGaA** : [GOglobal Trainee R&D CMS, Healthcare](https://careers.merckgroup.com/global/en/job/302954) (Bangalore, Karnataka, India) : expérience non précisée
-* 🚨 **Abbott** : [PROTÉGÉ Trainee](https://www.jobs.abbott/us/en/job/31137246) (Malaysia > Selangor : Imazium, No. 8, Jalan SS 21/37) : expérience non précisée
-* 🚨 **Abbott** : [Trainee TBM](https://www.jobs.abbott/us/en/job/31119200) (India - Remote) : expérience non précisée
-* 🚨 **Abbott** : [Marketing Trainee (1 Year Contract)](https://www.jobs.abbott/us/en/job/31169309) (Türkiye - İstanbul) : expérience non précisée
-* 🚨 **Abbott** : [Técnico(a) de Montagem Trainee - Divisão de Doenças Estruturais do Coração/Manufatura (SH-M) - Belo Horizonte/MG](https://www.jobs.abbott/us/en/job/31136487) (Brazil - Minas Gerais - Belo Horizonte) : expérience non précisée
-* 🚨 **Recordati** : [Trainee Quality Assurance](https://careers.recordati.com/job/Puteaux-Trainee-Quality%C2%A0Assurance/1378500855/) : expérience non précisée
