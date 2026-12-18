@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 18/12/2026 14:03
+
+* **Roche** : [Medical Affairs Partner - Oncology](https://careers.roche.com/global/en/job/202612-132101) (Welwyn, Hertfordshire, United Kingdom) : expérience non précisée
+
+
 ## 18/12/2026 12:07
 
 * 🚨 **Sanofi** : [Oncology Medical Affairs Student Worker](https://jobs.sanofi.com/en/job/%c3%b8sterbro/oncology-medical-affairs-student-worker/2649/46952241408) (Østerbro, Denmark) : profil débutant mentionné
@@ -591,10 +596,5 @@
 * 🚨 **UCB** : [Early Talent - Technicien(ne) de Production Biotechnologique DSP Junior](https://careers.ucb.com/global/en/job/94162) (Bulle, Gruyere, Switzerland) : profil débutant mentionné
 * **AbbVie** : [Manager, Market Access and Insights](https://jobs.smartrecruiters.com/AbbVie/3743990017305076) (Mettawa, us) : expérience non précisée
 * **AbbVie** : [Data Scientist, Forecasting AI/ML](https://jobs.smartrecruiters.com/AbbVie/3743990017285227) (Mettawa, us) : 4 an(s) d'expérience demandé(s)
-
-
-## 12/12/2026 23:57
-
-* **Abbott** : [Specialist Market Access- Abbott Medical- Issy-Les-Moulineaux H/F](https://www.jobs.abbott/us/en/job/31168238) (France > Rungis : Miami Building) : expérience non précisée
 
 
