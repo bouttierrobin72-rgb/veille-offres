@@ -1,5 +1,11 @@
 # Offres détectées
 
+## 19/12/2026 00:07
+
+* **Service public (valorisation et partenariats)** : [Chargé de mission maîtrise des risques (h/f) - Saint-Ouen-sur-Seine](https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-maitrise-des-risques-hf---saint-ouen-sur-seine-reference-O093261218001713/) : expérience non précisée
+* **Service public (valorisation et partenariats)** : [Chargé de mission démocratie locale (h/f) - Colombes](https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-democratie-locale--hf---colombes-reference-O092261217000653/) : expérience non précisée
+
+
 ## 18/12/2026 21:12
 
 * 🚨 **Regeneron (R&D junior)** : [Associate Scientist](https://careers.regeneron.com/en/jobs/r51622/associate-scientist/) : 2 an(s) d'expérience demandé(s)
@@ -592,9 +598,3 @@
 * **Ascendis Pharma (R&D junior)** : [PK-ADME Scientist](https://apply.workable.com/j/6DF3B99C4C) (Hellerup, Denmark) : expérience non précisée
 
 
-## 14/12/2026 12:03
-
-* **Service public (valorisation et partenariats)** : [CHARGEE / CHARGE DE PARTENARIAT ET VALORISATION DE LA RECHERCHE](https://choisirleservicepublic.gouv.fr/offre-emploi/chargee--charge-de--partenariat-et-valorisation-de---la-recherche-reference-2026-2499469/) : expérience non précisée
-
-
-## 14/12/2026 11:42
