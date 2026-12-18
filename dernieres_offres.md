@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 18/12/2026 15:37
+
+* 🚨 **AbbVie (R&D junior)** : [Associate Scientist I, Biologics Drug Product Development](https://jobs.smartrecruiters.com/AbbVie/3743990017533496) (South San Francisco, us) : 0 an(s) d'expérience demandé(s)
+
+
 ## 18/12/2026 14:03
 
 * **Roche** : [Medical Affairs Partner - Oncology](https://careers.roche.com/global/en/job/202612-132101) (Welwyn, Hertfordshire, United Kingdom) : expérience non précisée
@@ -592,9 +597,4 @@
 
 
 ## 13/12/2026 11:05
-
-* 🚨 **UCB** : [Early Talent - Technicien(ne) de Production Biotechnologique DSP Junior](https://careers.ucb.com/global/en/job/94162) (Bulle, Gruyere, Switzerland) : profil débutant mentionné
-* **AbbVie** : [Manager, Market Access and Insights](https://jobs.smartrecruiters.com/AbbVie/3743990017305076) (Mettawa, us) : expérience non précisée
-* **AbbVie** : [Data Scientist, Forecasting AI/ML](https://jobs.smartrecruiters.com/AbbVie/3743990017285227) (Mettawa, us) : 4 an(s) d'expérience demandé(s)
-
 
