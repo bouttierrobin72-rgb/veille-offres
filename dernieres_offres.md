@@ -1,5 +1,11 @@
 # Offres détectées
 
+## 18/12/2026 12:07
+
+* 🚨 **Sanofi** : [Oncology Medical Affairs Student Worker](https://jobs.sanofi.com/en/job/%c3%b8sterbro/oncology-medical-affairs-student-worker/2649/46952241408) (Østerbro, Denmark) : profil débutant mentionné
+* 🚨 **Sanofi** : [Medical Affairs Intern – Neurology](https://jobs.sanofi.com/en/job/%c3%b8sterbro/medical-affairs-intern-neurology/2649/47869174848) (Østerbro, Denmark) : profil débutant mentionné
+
+
 ## 18/12/2026 12:03
 
 * **Service public (valorisation et partenariats)** : [Responsable des contrats de la recherche et de la valorisation](https://choisirleservicepublic.gouv.fr/offre-emploi/responsable-des-contrats-de-la-recherche-et-de-la-valorisation-reference-2026-2505156/) : expérience non précisée
@@ -592,9 +598,3 @@
 * **Abbott** : [Specialist Market Access- Abbott Medical- Issy-Les-Moulineaux H/F](https://www.jobs.abbott/us/en/job/31168238) (France > Rungis : Miami Building) : expérience non précisée
 
 
-## 12/12/2026 23:25
-
-* 🚨 **Novartis** : [Business Support Trainee](https://www.novartis.com/careers/career-search/job/details/req-10094265-business-support-trainee) : expérience non précisée
-* 🚨 **Sanofi** : [Medical Graduate (Sanofi Italy Graduate Skills Accelerator Programme)](https://jobs.sanofi.com/en/job/milan/medical-graduate-sanofi-italy-graduate-skills-accelerator-programme/2649/47624450368) (Milan, Italy) : profil débutant mentionné
-* 🚨 **Sanofi** : [Commercial Graduate (Sanofi Italy Skills Accelerator Graduate Programme)](https://jobs.sanofi.com/en/job/milan/commercial-graduate-sanofi-italy-skills-accelerator-graduate-programme/2649/47624450304) (Milan, Italy) : profil débutant mentionné
-* 🚨 **Sanofi** : [Manager Commercial Graduate Program Vaccines](https://jobs.sanofi.com/en/job/cambridge/manager-commercial-graduate-program-vaccines/2649/44064222464) (Multiple locations) : profil débutant mentionné
