@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 18/12/2026 18:07
+
+* 🚨 **Sanofi** : [Medical Affairs Intern Dermatology North Europe](https://jobs.sanofi.com/en/job/amsterdam/medical-affairs-intern-dermatology-north-europe/2649/47878842624) (Amsterdam, Netherlands) : profil débutant mentionné
+
+
 ## 18/12/2026 18:03
 
 * 🚨 **Service public (valorisation et partenariats)** : [Chargé.e de projet entrepreneuriat - Accompagnement à la pré-incubation](https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-projet-entrepreneuriat---accompagnement-a-la-pre-incubation-reference-2026-2505482/) : profil débutant mentionné
@@ -593,8 +598,3 @@
 
 
 ## 14/12/2026 03:07
-
-* **Servier** : [Medical Affairs Coordinator](https://jobs.servier.com/job/Buckinghamshire-Medical-Affairs-Coordinator-Slou-SL2-4JS/1361590155/) : expérience non précisée
-
-
-## 13/12/2026 20:37
