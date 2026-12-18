@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 18/12/2026 06:57
+
+* **Novo Nordisk** : [Business Development Manager](https://careers.novonordisk.com/job/Manila-Business-Development-Manager-Nati/1467550833/) : expérience non précisée
+
+
 ## 18/12/2026 06:03
 
 * 🚨 **AP-HP** : [Chef de Cabinet (Direction de la Recherche Clinque et de l'Innovation) F/H](https://choisirleservicepublic.gouv.fr/offre-emploi/chef-de-cabinet-direction-de-la-recherche-clinque-et-de-l-innovation-fh--reference-APHP_2026-25686/) : 2 an(s) d'expérience demandé(s)
@@ -593,8 +598,3 @@
 * **Abbott** : [Manager QA Global Audit and Due Diligence](https://www.jobs.abbott/us/en/job/31169138) (India - Mumbai) : expérience non précisée
 * **Abbott** : [Market Access Manager Southern Europe- APOC- Rungis H/F](https://www.jobs.abbott/us/en/job/31168520) (France > Rungis : Miami Building) : expérience non précisée
 
-
-## 12/12/2026 23:08
-
-* 🚨 **Lilly** : [Stage - Chargé(e) d'Affaires Médicales CMH - H/F](https://careers.lilly.com/us/en/job/R-116578) (Neuilly Sur Seine, Hauts-de-Seine, France) : profil débutant mentionné
-* 🚨 **Lilly** : [Stagiaire Chargé(e) d'Affaires Médicales - Hématologie](https://careers.lilly.com/us/en/job/R-115978) (Neuilly Sur Seine, Hauts-de-Seine, France) : profil débutant mentionné
