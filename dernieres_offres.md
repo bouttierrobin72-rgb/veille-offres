@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 18/12/2026 19:32
+
+* **AbbVie (R&D junior)** : [Scientist II - Analytical Chemistry](https://jobs.smartrecruiters.com/AbbVie/3743990017541566) (North Chicago, us) : expérience non précisée
+
+
 ## 18/12/2026 19:07
 
 * 🚨 **Moderna (R&D junior)** : [Scientist, Protein Design](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/Scientist--Protein-Design_R20365) : profil débutant mentionné
@@ -593,8 +598,3 @@
 
 
 ## 14/12/2026 09:27
-
-* **Service public (valorisation et partenariats)** : [ADJOINT CHEF DIVISION VALORISATION DATA - LEAD DATA SCIENTIST](https://choisirleservicepublic.gouv.fr/offre-emploi/adjoint-chef-division-valorisation-data---lead-data-scientist-reference-DEF_03-00067818/) : expérience non précisée
-
-
-## 14/12/2026 06:12
