@@ -1,5 +1,12 @@
 # Offres détectées
 
+## 18/12/2026 12:03
+
+* **Service public (valorisation et partenariats)** : [Responsable des contrats de la recherche et de la valorisation](https://choisirleservicepublic.gouv.fr/offre-emploi/responsable-des-contrats-de-la-recherche-et-de-la-valorisation-reference-2026-2505156/) : expérience non précisée
+* **Service public (valorisation et partenariats)** : [Responsable de Partenariats et de Valorisation de la Recherche de l'Alliance UNINOVIS – F/H](https://choisirleservicepublic.gouv.fr/offre-emploi/responsable-de-partenariats-et-de-valorisation-de-la-recherche-de-l-alliance-uninovis--fh-reference-2026-2505208/) : 3 an(s) d'expérience demandé(s)
+* **Service public (valorisation et partenariats)** : [Juriste propriété intellectuelle et contrats H/F](https://choisirleservicepublic.gouv.fr/offre-emploi/juriste-propriete-intellectuelle-et-contrats-hf-reference-2026-2505150/) : expérience non précisée
+
+
 ## 18/12/2026 11:12
 
 * **Roche** : [Medical Affairs Partner](https://careers.roche.com/global/en/job/202612-132248) (Subang Jaya, Selangor, Malaysia) : expérience non précisée
@@ -591,10 +598,3 @@
 * 🚨 **Sanofi** : [Medical Graduate (Sanofi Italy Graduate Skills Accelerator Programme)](https://jobs.sanofi.com/en/job/milan/medical-graduate-sanofi-italy-graduate-skills-accelerator-programme/2649/47624450368) (Milan, Italy) : profil débutant mentionné
 * 🚨 **Sanofi** : [Commercial Graduate (Sanofi Italy Skills Accelerator Graduate Programme)](https://jobs.sanofi.com/en/job/milan/commercial-graduate-sanofi-italy-skills-accelerator-graduate-programme/2649/47624450304) (Milan, Italy) : profil débutant mentionné
 * 🚨 **Sanofi** : [Manager Commercial Graduate Program Vaccines](https://jobs.sanofi.com/en/job/cambridge/manager-commercial-graduate-program-vaccines/2649/44064222464) (Multiple locations) : profil débutant mentionné
-* 🚨 **Sanofi** : [Market Access Intern – Health Economics & Policy Research](https://jobs.sanofi.com/en/job/amsterdam/market-access-intern-health-economics-and-policy-research/2649/47187209536) (Amsterdam, Netherlands) : profil débutant mentionné
-* 🚨 **Sanofi** : [Medical Affairs Intern – Immunology](https://jobs.sanofi.com/en/job/amsterdam/medical-affairs-intern-immunology/2649/46985308032) (Amsterdam, Netherlands) : profil débutant mentionné
-* 🚨 **Sanofi** : [Medical Affairs Intern – Rare Hematology](https://jobs.sanofi.com/en/job/amsterdam/medical-affairs-intern-rare-hematology/2649/46956570240) (Amsterdam, Netherlands) : profil débutant mentionné
-* 🚨 **Sanofi** : [Medical Affairs Intern – Neurology](https://jobs.sanofi.com/en/job/%c3%b8sterbro/medical-affairs-intern-neurology/2649/46961507136) (Østerbro, Denmark) : profil débutant mentionné
-* 🚨 **Servier** : [Assistant Affaires Médicales (H/F) - CDD 18 mois](https://jobs.servier.com/job/Suresnes-Assistant-Affaires-M%C3%A9dicales-%28HF%29-CDD-18-mois-Fran-92150/1363514555/) : profil débutant mentionné
-* 🚨 **Novo Nordisk** : [Advanced Business Analyst I](https://careers.novonordisk.com/job/Bangalore-Advanced-Business-Analyst-I-Karn/1464087333/) : expérience non précisée
-* 🚨 **Novo Nordisk** : [Associate Forecasting Manager - GLP-1 Diabetes](https://careers.novonordisk.com/job/Plainsboro-Associate-Forecasting-Manager-GLP-1-Diabetes-NJ/1462609233/) : 2 an(s) d'expérience demandé(s)
