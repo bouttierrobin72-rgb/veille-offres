@@ -1,5 +1,12 @@
 # Offres détectées
 
+## 19/12/2026 00:54
+
+* **Pfizer (R&D junior)** : [Associate Scientist - Analytical](https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-States---Missouri---St-Louis---Chesterfield/Associate-Scientist---Analytical_4969522-1) (United States - Missouri - St. Louis - Chesterfield) : expérience non précisée
+* **Johnson & Johnson (R&D junior)** : [Distinguished Scientist, Discovery Immunology](https://jj.wd5.myworkdayjobs.com/JJ/job/Spring-House-Pennsylvania-United-States-of-America/Distinguished-Scientist--Discovery-Immunology_R-109091-1) (3 Locations) : expérience non précisée
+* **Johnson & Johnson (R&D junior)** : [Scientific Writing and Reporting Scientist - Hyderabad](https://jj.wd5.myworkdayjobs.com/JJ/job/Hyderabad-Andhra-Pradesh-India/Scientific-Writing-and-Reporting-Scientist---Hyderabad_R-111524) (Hyderabad, Andhra Pradesh, India) : expérience non précisée
+
+
 ## 19/12/2026 00:07
 
 * **Service public (valorisation et partenariats)** : [Chargé de mission maîtrise des risques (h/f) - Saint-Ouen-sur-Seine](https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-maitrise-des-risques-hf---saint-ouen-sur-seine-reference-O093261218001713/) : expérience non précisée
@@ -591,10 +598,3 @@
 ## 14/12/2026 13:07
 
 * 🚨 **Lilly (R&D junior)** : [Pharmacology Research Scientist (R2-R4)](https://careers.lilly.com/us/en/job/R-116906) (Boston, Massachusetts, United States of America) : 2 an(s) d'expérience demandé(s)
-
-
-## 14/12/2026 12:52
-
-* **Ascendis Pharma (R&D junior)** : [PK-ADME Scientist](https://apply.workable.com/j/6DF3B99C4C) (Hellerup, Denmark) : expérience non précisée
-
-
