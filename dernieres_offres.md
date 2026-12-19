@@ -1,5 +1,11 @@
 # Offres détectées
 
+## 19/12/2026 09:02
+
+* **Service public (valorisation et partenariats)** : [Chargé d'affaires partenariat et valorisation de la recherche (H/F)](https://choisirleservicepublic.gouv.fr/offre-emploi/charge-d-affaires-partenariat-et-valorisation-de-la-recherche-hf-reference-MOY1300-MELDUM-033/) : expérience non précisée
+* **Service public (valorisation et partenariats)** : [DGA/AID - Responsable des partenariats de recherche et écoles](https://choisirleservicepublic.gouv.fr/offre-emploi/dgaaid---responsable-des-partenariats-de-recherche-et-ecoles-reference-DEF_09-00073832/) : expérience non précisée
+
+
 ## 19/12/2026 00:54
 
 * **Pfizer (R&D junior)** : [Associate Scientist - Analytical](https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-States---Missouri---St-Louis---Chesterfield/Associate-Scientist---Analytical_4969522-1) (United States - Missouri - St. Louis - Chesterfield) : expérience non précisée
@@ -592,9 +598,3 @@
 
 ## 14/12/2026 14:03
 
-* 🚨 **Roche (R&D junior)** : [Process Development Scientist TIDES Downstream](https://careers.roche.com/global/en/job/202612-131654) (Basel, Basel-City, Switzerland) : 2 an(s) d'expérience demandé(s)
-
-
-## 14/12/2026 13:07
-
-* 🚨 **Lilly (R&D junior)** : [Pharmacology Research Scientist (R2-R4)](https://careers.lilly.com/us/en/job/R-116906) (Boston, Massachusetts, United States of America) : 2 an(s) d'expérience demandé(s)
