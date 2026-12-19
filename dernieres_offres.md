@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 20/12/2026 00:03
+
+* **Service public (valorisation et partenariats)** : [Chargé de mission démocratie locale (h/f) - Colombes](https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-democratie-locale-hf---colombes-reference-O092261217000730/) : expérience non précisée
+
+
 ## 19/12/2026 09:02
 
 * **Service public (valorisation et partenariats)** : [Chargé d'affaires partenariat et valorisation de la recherche (H/F)](https://choisirleservicepublic.gouv.fr/offre-emploi/charge-d-affaires-partenariat-et-valorisation-de-la-recherche-hf-reference-MOY1300-MELDUM-033/) : expérience non précisée
@@ -592,9 +597,4 @@
 
 
 ## 14/12/2026 15:03
-
-* 🚨 **Sanofi** : [Communication & Project Management Office Specialist - VIE Contract](https://jobs.sanofi.com/en/job/casablanca/communication-and-project-management-office-specialist-vie-contract/2649/47764955776) (Casablanca, Morocco) : 2 an(s) d'expérience demandé(s)
-
-
-## 14/12/2026 14:03
 
