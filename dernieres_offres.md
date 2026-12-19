@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 20/12/2026 00:12
+
+* **Novo Nordisk (R&D junior)** : [LEAN Partner | CMC Analysis & Characterisation](https://careers.novonordisk.com/job/M%C3%A5l%C3%B8v-LEAN-Partner-CMC-Analysis-&-Characterisation-Capi/1466525533/) : expérience non précisée
+
+
 ## 20/12/2026 00:03
 
 * **Service public (valorisation et partenariats)** : [Chargé de mission démocratie locale (h/f) - Colombes](https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-democratie-locale-hf---colombes-reference-O092261217000730/) : expérience non précisée
@@ -592,9 +597,4 @@
 
 
 ## 14/12/2026 15:22
-
-* **Merck KGaA (R&D junior)** : [Manufacturing Scientist - DSP Purification](https://careers.merckgroup.com/global/en/job/306929) (Livingston, West Lothian, United Kingdom) : expérience non précisée
-
-
-## 14/12/2026 15:03
 
