@@ -1,5 +1,12 @@
 # Offres détectées
 
+## 21/12/2026 00:17
+
+* 🚨 **Novo Nordisk (R&D junior)** : [Associate Process Scientist (Parental Leave Cover)](https://careers.novonordisk.com/job/Kalundborg-Associate-Process-Scientist-%28Parental-Leave-Cover%29-Regi/1466896933/) : profil débutant mentionné
+* **Novo Nordisk (R&D junior)** : [Process Scientist](https://careers.novonordisk.com/job/Kalundborg-Process-Scientist-Regi/1466894533/) : expérience non précisée
+* **Novo Nordisk (R&D junior)** : [Driftansvarlig til Clean Utility, CMC API Pilots](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Driftansvarlig-til-Clean-Utility%2C-CMC-API-Pilots-Capi/1466339733/) : expérience non précisée
+
+
 ## 20/12/2026 00:12
 
 * **Novo Nordisk (R&D junior)** : [LEAN Partner | CMC Analysis & Characterisation](https://careers.novonordisk.com/job/M%C3%A5l%C3%B8v-LEAN-Partner-CMC-Analysis-&-Characterisation-Capi/1466525533/) : expérience non précisée
@@ -590,11 +597,4 @@
 
 * 🚨 **Abbott** : [Business Development Representative](https://www.jobs.abbott/us/en/job/31168502) (Philippines - Taguig City) : 1 an(s) d'expérience demandé(s)
 
-
-## 14/12/2026 18:07
-
-* **Sanofi (R&D junior)** : [Process Engineer](https://jobs.sanofi.com/en/job/toluca/process-engineer/2649/47403914368) (Toluca, Mexico) : expérience non précisée
-
-
-## 14/12/2026 15:22
 
