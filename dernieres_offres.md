@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 21/12/2026 22:32
+
+* 🚨 **AbbVie (R&D junior)** : [Clinical Research Associate II - Neuroscience (Miami, FL)](https://jobs.smartrecruiters.com/AbbVie/3743990017572051) (Miami, us) : 1 an(s) d'expérience demandé(s)
+
+
 ## 21/12/2026 20:12
 
 * 🚨 **Regeneron (R&D junior)** : [Assoc Scientist - Drug Product Development and Technology (Analytical Method Development)](https://careers.regeneron.com/en/jobs/r53899/assoc-scientist-drug-product-development-and-technology-analytical-method-development/) : 0 an(s) d'expérience demandé(s)
@@ -593,8 +598,3 @@
 
 
 ## 15/12/2026 17:07
-
-* 🚨 **Novo Nordisk** : [International Operations Business Graduate](https://careers.novonordisk.com/job/Singapore-International-Operations-Business-Graduate-Sing/1466453133/) : profil débutant mentionné
-
-
-## 15/12/2026 16:53
