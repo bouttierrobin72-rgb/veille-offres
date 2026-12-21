@@ -1,5 +1,17 @@
 # Offres détectées
 
+## 21/12/2026 10:47
+
+* 🚨 **Angelini Pharma** : [Tech Ops Graduate - Quality](https://jobs.smartrecruiters.com/AngeliniPharmaSpa/744000168193849) (Ancona, it) : expérience non précisée
+* 🚨 **Angelini Pharma** : [Commercial Graduate Italy](https://jobs.smartrecruiters.com/AngeliniPharmaSpa/744000168193729) (Rome, it) : expérience non précisée
+* 🚨 **Angelini Pharma** : [Commercial Graduate Poland](https://jobs.smartrecruiters.com/AngeliniPharmaSpa/744000168193579) (Warsaw, pl) : expérience non précisée
+* 🚨 **Angelini Pharma** : [Medical Graduate](https://jobs.smartrecruiters.com/AngeliniPharmaSpa/744000168192827) (Rome, it) : expérience non précisée
+* 🚨 **Angelini Pharma** : [Tech Ops Graduate - Process Engineering](https://jobs.smartrecruiters.com/AngeliniPharmaSpa/744000168192486) (Ancona, it) : expérience non précisée
+* 🚨 **Angelini Pharma** : [Tech Ops Graduate - Supply Chain](https://jobs.smartrecruiters.com/AngeliniPharmaSpa/744000168193059) (Ancona, it) : expérience non précisée
+* 🚨 **Angelini Pharma** : [R&D Graduate – Toxicology & Non-Clinical Safety](https://jobs.smartrecruiters.com/AngeliniPharmaSpa/744000168192979) (Rome, it) : expérience non précisée
+* 🚨 **Angelini Pharma** : [Finance Graduate](https://jobs.smartrecruiters.com/AngeliniPharmaSpa/744000168193590) (Rome, it) : expérience non précisée
+
+
 ## 21/12/2026 10:42
 
 * 🚨 **Angelini Pharma** : [Tech Ops Graduate - MS&T](https://jobs.smartrecruiters.com/AngeliniPharmaSpa/744000168191839) (Ancona, it) : expérience non précisée
@@ -585,16 +597,4 @@
 
 * 🚨 **Novo Nordisk (R&D junior)** : [Associate Process Engineer](https://careers.novonordisk.com/job/Kalundborg-Associate-Process-Engineer-Regi/1464649933/) : profil débutant mentionné
 
-
-## 15/12/2026 00:09
-
-* 🚨 **CEA** : [2026-42364 - Stage de 6 mois– Stratégie & Business Development Deeptech H/F](https://www.emploi.cea.fr/Pages/Offre/detailoffre.aspx?idOffre=42364&idOrigine=502&LCID=1036&offerReference=2026-42364) (Domaine : Administration d'entreprise et communication Contr) : expérience non précisée
-
-
-## 15/12/2026 00:03
-
-* 🚨 **AbbVie (R&D junior)** : [Associate Scientist II - Translational Safety Pharmacology](https://jobs.smartrecruiters.com/AbbVie/3743990017442056) (North Chicago, us) : 2 an(s) d'expérience demandé(s)
-
-
-## 14/12/2026 22:14
 
