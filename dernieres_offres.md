@@ -1,5 +1,11 @@
 # Offres détectées
 
+## 21/12/2026 13:22
+
+* 🚨 **UCB** : [Business Analyst - Patient Impact Analytics](https://careers.ucb.com/global/en/job/95025) (Anderlecht, Brussels, Belgium) : expérience non précisée
+* 🚨 **UCB** : [Business Analyst (m/f/d) - Patient Impact Analytics](https://careers.ucb.com/global/en/job/95027) (Monheim, Mettmann, Germany) : expérience non précisée
+
+
 ## 21/12/2026 12:07
 
 * **Sanofi** : [Pharmaziepraktikant*in im Bereich Medical Affairs - Immuno-Respiratory für November 2027](https://jobs.sanofi.com/en/job/berlin/pharmaziepraktikant-in-im-bereich-medical-affairs-immuno-respiratory-fur-november-2027/2649/47956845888) (Berlin, Germany) : expérience non précisée
@@ -592,9 +598,3 @@
 * **Abbott** : [Manager QA Global Audit and Due Diligence](https://www.jobs.abbott/us/en/job/31169762) (India - Mumbai) : expérience non précisée
 
 
-## 15/12/2026 08:07
-
-* 🚨 **Novo Nordisk (R&D junior)** : [Clinical Research Associate](https://careers.novonordisk.com/job/Shanghai-Clinical-Research-Associate-Shan/1466158133/) : 1 an(s) d'expérience demandé(s)
-
-
-## 15/12/2026 07:52
