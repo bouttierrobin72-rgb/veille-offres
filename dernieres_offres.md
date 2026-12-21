@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 21/12/2026 18:03
+
+* **Service public (valorisation et partenariats)** : [Chargé de mission culture scientifique, technique industrielle et tutelle Universcience H/F](https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-culture-scientifique-technique-industrielle-et-tutelle-universcience-hf-reference-2026-2507217/) : expérience non précisée
+
+
 ## 21/12/2026 17:42
 
 * **AbbVie** : [Business Development Manager](https://jobs.smartrecruiters.com/AbbVie/3743990017561656) (Macon, us) : 3 an(s) d'expérience demandé(s)
@@ -591,10 +596,5 @@
 ## 15/12/2026 12:17
 
 * **Novo Nordisk (R&D junior)** : [Student Assistant - CMC Investment Project Office](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Student-Assistant-CMC-Investment-Project-Office-Capi/1466284433/) : expérience non précisée
-
-
-## 15/12/2026 12:07
-
-* **Sanofi** : [Market Access-Regional Access Policy & Strategy Manager - Shanghai](https://jobs.sanofi.com/en/job/shanghai/market-access-regional-access-policy-and-strategy-manager-shanghai/2649/46189247296) (Shanghai, China) : expérience non précisée
 
 
