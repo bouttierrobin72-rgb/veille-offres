@@ -1,5 +1,11 @@
 # Offres détectées
 
+## 21/12/2026 10:57
+
+* 🚨 **Angelini Pharma** : [Global Regulatory Operations Licensing & Partner Intern](https://jobs.smartrecruiters.com/AngeliniPharmaSpa/744000168195078) (Rome, it) : expérience non précisée
+* **Angelini Pharma (R&D junior)** : [PhD – API Process Development & Optimization](https://jobs.smartrecruiters.com/AngeliniPharmaSpa/744000168194169) (Aprilia, it) : expérience non précisée
+
+
 ## 21/12/2026 10:52
 
 * 🚨 **Angelini Pharma** : [Graduate Commercial – Munich, Germany (m/w/d)](https://jobs.smartrecruiters.com/AngeliniPharmaSpa/744000168194659) (Munich, de) : expérience non précisée
@@ -592,9 +598,3 @@
 * **Novartis (R&D junior)** : [Associate, Process Engineer](https://www.novartis.com/careers/career-search/job/details/req-10087793-associate-process-engineer) : expérience non précisée
 
 
-## 15/12/2026 02:07
-
-* **Abbott** : [Business Development & Strategic Growth Manager](https://www.jobs.abbott/us/en/job/31169615) (United States of America : Remote) : expérience non précisée
-
-
-## 15/12/2026 01:12
