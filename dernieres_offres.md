@@ -1,5 +1,12 @@
 # Offres détectées
 
+## 21/12/2026 09:17
+
+* 🚨 **CNRS (R&D junior)** : [Ingénieur d'études - Etude de la coloration par cementation H/F](https://emploi.cnrs.fr/Offres/CDD/UMR7076-SANBOY-008/Default.aspx) : 1 an(s) d'expérience demandé(s)
+* **CNRS (R&D junior)** : [Ingénieur d'études en protection contre la corrosion des matériaux métalliques en environnement CO₂ (H/F)](https://emploi.cnrs.fr/Offres/CDD/UMR8247-SANLAB-006/Default.aspx) : expérience non précisée
+* **CNRS (R&D junior)** : [H/F Ingénieur·e d'études en analyse de données transcriptomiques et de physiologie des microalgues](https://emploi.cnrs.fr/Offres/CDD/UMR8197-VALHER-274/Default.aspx) : expérience non précisée
+
+
 ## 21/12/2026 08:12
 
 * **AbbVie (R&D junior)** : [Pharmaceutical Process Engineer (all genders) – Vollzeit, befristet für 2 Jahre](https://jobs.smartrecruiters.com/AbbVie/3743990017554185) (Ludwigshafen, de) : expérience non précisée
@@ -591,10 +598,3 @@
 ## 14/12/2026 20:09
 
 * **AbbVie (R&D junior)** : [Scientist I - Chemistry](https://jobs.smartrecruiters.com/AbbVie/3743990017434276) (North Chicago, us) : expérience non précisée
-
-
-## 14/12/2026 18:57
-
-* 🚨 **AbbVie (R&D junior)** : [Associate Scientific Technical Engineer II, PDS&T CMC](https://jobs.smartrecruiters.com/AbbVie/3743990014619985) (Waltham, us) : 0 an(s) d'expérience demandé(s)
-
-
