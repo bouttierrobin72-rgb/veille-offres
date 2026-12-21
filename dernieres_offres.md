@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 21/12/2026 08:12
+
+* **AbbVie (R&D junior)** : [Pharmaceutical Process Engineer (all genders) – Vollzeit, befristet für 2 Jahre](https://jobs.smartrecruiters.com/AbbVie/3743990017554185) (Ludwigshafen, de) : expérience non précisée
+
+
 ## 21/12/2026 00:17
 
 * 🚨 **Novo Nordisk (R&D junior)** : [Associate Process Scientist (Parental Leave Cover)](https://careers.novonordisk.com/job/Kalundborg-Associate-Process-Scientist-%28Parental-Leave-Cover%29-Regi/1466896933/) : profil débutant mentionné
@@ -591,10 +596,5 @@
 ## 14/12/2026 18:57
 
 * 🚨 **AbbVie (R&D junior)** : [Associate Scientific Technical Engineer II, PDS&T CMC](https://jobs.smartrecruiters.com/AbbVie/3743990014619985) (Waltham, us) : 0 an(s) d'expérience demandé(s)
-
-
-## 14/12/2026 18:37
-
-* 🚨 **Abbott** : [Business Development Representative](https://www.jobs.abbott/us/en/job/31168502) (Philippines - Taguig City) : 1 an(s) d'expérience demandé(s)
 
 
