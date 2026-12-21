@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 21/12/2026 09:22
+
+* **Inserm** : [Chargé du partenariat et de la valorisation de la recherche - H/F Toulouse](https://inserm.softy.pro/offers/229273) : expérience non précisée
+
+
 ## 21/12/2026 09:17
 
 * 🚨 **CNRS (R&D junior)** : [Ingénieur d'études - Etude de la coloration par cementation H/F](https://emploi.cnrs.fr/Offres/CDD/UMR7076-SANBOY-008/Default.aspx) : 1 an(s) d'expérience demandé(s)
@@ -593,8 +598,3 @@
 ## 14/12/2026 22:05
 
 * **AbbVie (R&D junior)** : [Associate Scientist II - Formulation](https://jobs.smartrecruiters.com/AbbVie/3743990017438696) (North Chicago, us) : expérience non précisée
-
-
-## 14/12/2026 20:09
-
-* **AbbVie (R&D junior)** : [Scientist I - Chemistry](https://jobs.smartrecruiters.com/AbbVie/3743990017434276) (North Chicago, us) : expérience non précisée
