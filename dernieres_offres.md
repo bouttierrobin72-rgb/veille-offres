@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 21/12/2026 16:33
+
+* 🚨 **UCB** : [Graduate Program Quality in Biopharma Manufacturing (GDP)](https://careers.ucb.com/global/en/job/95028) (Bulle, Gruyere, Switzerland) : 2 an(s) d'expérience demandé(s)
+
+
 ## 21/12/2026 13:42
 
 * **CEA** : [2026-42916 - Chargé de mission qualité achats publics H/F](https://www.emploi.cea.fr/Pages/Offre/detailoffre.aspx?idOffre=42916&idOrigine=502&LCID=1036&offerReference=2026-42916) (Domaine : Qualité et environnement Contrat : CDI Description) : 3 an(s) d'expérience demandé(s)
@@ -591,10 +596,5 @@
 ## 15/12/2026 10:42
 
 * 🚨 **CEA** : [2026-41244 - Chef de projet Innovation H/F](https://www.emploi.cea.fr/Pages/Offre/detailoffre.aspx?idOffre=41244&idOrigine=502&LCID=1036&offerReference=2026-41244) (Domaine : Administration d'entreprise et communication Contr) : profil débutant mentionné
-
-
-## 15/12/2026 10:27
-
-* **AbbVie (R&D junior)** : [Clinical Research Associate I (all genders) (Vollzeit, 18 Monate befristet)](https://jobs.smartrecruiters.com/AbbVie/3743990017446655) (Wiesbaden, de) : expérience non précisée
 
 
