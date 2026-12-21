@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 21/12/2026 12:03
+
+* **Service public (valorisation et partenariats)** : [Chargé de mission cohésion sociale, adjointe au sous-préfet délégué à la cohésion sociale](https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-cohesion-sociale-adjointe-au-sous-prefet-delegue-a-la-cohesion-sociale-reference-2026-2507100/) : expérience non précisée
+
+
 ## 21/12/2026 11:03
 
 * 🚨 **Angelini Pharma** : [Information & Digital Graduate - Data AI](https://jobs.smartrecruiters.com/AngeliniPharmaSpa/744000168196419) (Rome, it) : expérience non précisée
@@ -593,8 +598,3 @@
 
 
 ## 15/12/2026 06:37
-
-* **Ascendis Pharma (R&D junior)** : [Scientist (PhD) - Protein Sciences (f/m/d)](https://apply.workable.com/j/17BC07897B) (Heidelberg, Germany) : expérience non précisée
-
-
-## 15/12/2026 03:37
