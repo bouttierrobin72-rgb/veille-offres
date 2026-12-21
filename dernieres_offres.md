@@ -1,5 +1,12 @@
 # Offres détectées
 
+## 21/12/2026 19:33
+
+* **AbbVie** : [Business Development Manager](https://jobs.smartrecruiters.com/AbbVie/3743990017566286) (Baltimore, us) : 3 an(s) d'expérience demandé(s)
+* **Evotec (R&D junior)** : [Research Associate (all genders) Precision Medicine Hamburg, Germany](https://careers.evotec.com/en/job/hamburg/research-associate-all-genders-precision-medicine/1296/47968067712) : expérience non précisée
+* **Evotec (R&D junior)** : [Research Associate (all genders) Molecular Biology Hamburg, Germany](https://careers.evotec.com/en/job/hamburg/research-associate-all-genders-molecular-biology/1296/47968067648) : expérience non précisée
+
+
 ## 21/12/2026 18:07
 
 * **Sanofi (R&D junior)** : [Clinical Research Associate (CRA)](https://jobs.sanofi.com/en/job/bogota/clinical-research-associate-cra/2649/47966179200) (Bogotá, Colombia) : expérience non précisée
@@ -591,10 +598,3 @@
 * **Pfizer** : [[MA] Medical Affairs Scientist (MAS), Office Medical, GU/GI Cancer](https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Japan---Tokyo/XMLNAME--MA--Medical-Affairs-Scientist--MAS---Office-Medical--FU-GI-Cancer_4969158-1) (Japan - Tokyo) : expérience non précisée
 * **Pfizer** : [[MA] Amyloidosis, Field Medical Affairs Scientist](https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Japan---Tokyo/XMLNAME--MA--Amyloidosis--Field-Medical-Affairs-Scientist_4965346) (Japan - Tokyo) : expérience non précisée
 * **Pfizer** : [Inflammation & Immunology Medical Affairs Advisor/Manager - Respiratory](https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-Kingdom---Remote/Inflammation---Immunology-Medical-Affairs-Advisor-Manager---Respiratory_4968385-1) (2 Locations) : expérience non précisée
-* **Pfizer** : [Medical Affairs Scientist Field (m/w/d) Oncology – Lungenkrebs](https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Germany---Remote/Medical-Affairs-Scientist-Field--m-w-d--Oncology---Lungenkrebs_4968065-1) (Germany - Remote) : expérience non précisée
-
-
-## 15/12/2026 12:37
-
-* **AbbVie** : [Business Development Manager - Neuroscience](https://jobs.smartrecruiters.com/AbbVie/3743990017448266) (Mumbai, in) : expérience non précisée
-
