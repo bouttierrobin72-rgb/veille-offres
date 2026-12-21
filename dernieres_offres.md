@@ -1,5 +1,11 @@
 # Offres détectées
 
+## 21/12/2026 10:42
+
+* 🚨 **Angelini Pharma** : [Tech Ops Graduate - MS&T](https://jobs.smartrecruiters.com/AngeliniPharmaSpa/744000168191839) (Ancona, it) : expérience non précisée
+* **Angelini Pharma** : [Regional Market Access Specialist](https://jobs.smartrecruiters.com/AngeliniPharmaSpa/744000168192229) (Madrid, es) : 3 an(s) d'expérience demandé(s)
+
+
 ## 21/12/2026 09:22
 
 * **Inserm** : [Chargé du partenariat et de la valorisation de la recherche - H/F Toulouse](https://inserm.softy.pro/offers/229273) : expérience non précisée
@@ -592,9 +598,3 @@
 
 ## 14/12/2026 22:14
 
-* 🚨 **Amgen (R&D junior)** : [Dec. 14, 2026 Process Development Associate Scientist US - Massachusetts - Cambridge](https://careers.amgen.com/en/job/cambridge/process-development-associate-scientist/87/104187521296) : 2 an(s) d'expérience demandé(s)
-
-
-## 14/12/2026 22:05
-
-* **AbbVie (R&D junior)** : [Associate Scientist II - Formulation](https://jobs.smartrecruiters.com/AbbVie/3743990017438696) (North Chicago, us) : expérience non précisée
