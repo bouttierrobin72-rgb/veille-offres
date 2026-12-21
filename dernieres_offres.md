@@ -1,5 +1,14 @@
 # Offres détectées
 
+## 21/12/2026 10:52
+
+* 🚨 **Angelini Pharma** : [Graduate Commercial – Munich, Germany (m/w/d)](https://jobs.smartrecruiters.com/AngeliniPharmaSpa/744000168194659) (Munich, de) : expérience non précisée
+* 🚨 **Angelini Pharma** : [Graduate Integrated Risk & Compliance](https://jobs.smartrecruiters.com/AngeliniPharmaSpa/744000168191970) (Rome, it) : expérience non précisée
+* 🚨 **Angelini Pharma** : [R&D Graduate - Clinical Physician](https://jobs.smartrecruiters.com/AngeliniPharmaSpa/744000168194599) (Rome, it) : expérience non précisée
+* 🚨 **Angelini Pharma** : [Procurement Graduate](https://jobs.smartrecruiters.com/AngeliniPharmaSpa/744000168193865) (Rome, it) : expérience non précisée
+* 🚨 **Angelini Pharma** : [Commercial Graduate Spain](https://jobs.smartrecruiters.com/AngeliniPharmaSpa/744000168191906) (Barcelona, es) : expérience non précisée
+
+
 ## 21/12/2026 10:47
 
 * 🚨 **Angelini Pharma** : [Tech Ops Graduate - Quality](https://jobs.smartrecruiters.com/AngeliniPharmaSpa/744000168193849) (Ancona, it) : expérience non précisée
@@ -589,12 +598,3 @@
 
 
 ## 15/12/2026 01:12
-
-* **Regeneron (R&D junior)** : [Associate Analytical Scientist](https://careers.regeneron.com/en/jobs/r53679/associate-analytical-scientist/) : expérience non précisée
-
-
-## 15/12/2026 00:22
-
-* 🚨 **Novo Nordisk (R&D junior)** : [Associate Process Engineer](https://careers.novonordisk.com/job/Kalundborg-Associate-Process-Engineer-Regi/1464649933/) : profil débutant mentionné
-
-
