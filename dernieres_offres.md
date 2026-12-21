@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 22/12/2026 00:17
+
+* 🚨 **Novo Nordisk (R&D junior)** : [Adv Development Scientist](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Adv-Development-Scientist-Capi/1467388333/) : 1 an(s) d'expérience demandé(s)
+
+
 ## 22/12/2026 00:03
 
 * **Service public (valorisation et partenariats)** : [Chargé.e de mission Valorisation des Biodéchets](https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-mission-valorisation-des-biodechets-reference-O077261221001069/) : expérience non précisée
@@ -593,8 +598,3 @@
 ## 15/12/2026 23:07
 
 * **Sanofi (R&D junior)** : [Scientist](https://jobs.sanofi.com/en/job/waltham/scientist/2649/47802468672) (Waltham, Massachusetts) : expérience non précisée
-* **Sanofi (R&D junior)** : [Associate Scientist](https://jobs.sanofi.com/en/job/waltham/associate-scientist/2649/47802468800) (Waltham, Massachusetts) : expérience non précisée
-
-
-## 15/12/2026 19:37
-
