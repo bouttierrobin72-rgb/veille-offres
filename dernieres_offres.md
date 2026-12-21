@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 21/12/2026 12:07
+
+* **Sanofi** : [Pharmaziepraktikant*in im Bereich Medical Affairs - Immuno-Respiratory für November 2027](https://jobs.sanofi.com/en/job/berlin/pharmaziepraktikant-in-im-bereich-medical-affairs-immuno-respiratory-fur-november-2027/2649/47956845888) (Berlin, Germany) : expérience non précisée
+
+
 ## 21/12/2026 12:03
 
 * **Service public (valorisation et partenariats)** : [Chargé de mission cohésion sociale, adjointe au sous-préfet délégué à la cohésion sociale](https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-cohesion-sociale-adjointe-au-sous-prefet-delegue-a-la-cohesion-sociale-reference-2026-2507100/) : expérience non précisée
@@ -593,8 +598,3 @@
 
 
 ## 15/12/2026 07:52
-
-* **Novo Nordisk (R&D junior)** : [Associate Process Scientist](https://careers.novonordisk.com/job/Kalundborg-Associate-Process-Scientist-Regi/1466150733/) : expérience non précisée
-
-
-## 15/12/2026 06:37
