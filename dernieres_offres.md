@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 21/12/2026 23:07
+
+* **AbbVie** : [Business Development Manager](https://jobs.smartrecruiters.com/AbbVie/3743990017572836) (Baltimore, us) : 3 an(s) d'expérience demandé(s)
+
+
 ## 21/12/2026 22:32
 
 * 🚨 **AbbVie (R&D junior)** : [Clinical Research Associate II - Neuroscience (Miami, FL)](https://jobs.smartrecruiters.com/AbbVie/3743990017572051) (Miami, us) : 1 an(s) d'expérience demandé(s)
@@ -593,8 +598,3 @@
 
 
 ## 15/12/2026 17:38
-
-* **CNRS** : [Ingénieur d’études en partenariat, valorisation de la recherche (H/F)](https://emploi.cnrs.fr/Offres/CDD/INS1640-SANDUE-008/Default.aspx) : expérience non précisée
-
-
-## 15/12/2026 17:07
