@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 21/12/2026 17:42
+
+* **AbbVie** : [Business Development Manager](https://jobs.smartrecruiters.com/AbbVie/3743990017561656) (Macon, us) : 3 an(s) d'expérience demandé(s)
+
+
 ## 21/12/2026 16:33
 
 * 🚨 **UCB** : [Graduate Program Quality in Biopharma Manufacturing (GDP)](https://careers.ucb.com/global/en/job/95028) (Bulle, Gruyere, Switzerland) : 2 an(s) d'expérience demandé(s)
@@ -591,10 +596,5 @@
 ## 15/12/2026 12:07
 
 * **Sanofi** : [Market Access-Regional Access Policy & Strategy Manager - Shanghai](https://jobs.sanofi.com/en/job/shanghai/market-access-regional-access-policy-and-strategy-manager-shanghai/2649/46189247296) (Shanghai, China) : expérience non précisée
-
-
-## 15/12/2026 10:42
-
-* 🚨 **CEA** : [2026-41244 - Chef de projet Innovation H/F](https://www.emploi.cea.fr/Pages/Offre/detailoffre.aspx?idOffre=41244&idOrigine=502&LCID=1036&offerReference=2026-41244) (Domaine : Administration d'entreprise et communication Contr) : profil débutant mentionné
 
 
