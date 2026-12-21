@@ -1,5 +1,12 @@
 # Offres détectées
 
+## 21/12/2026 20:12
+
+* 🚨 **Regeneron (R&D junior)** : [Assoc Scientist - Drug Product Development and Technology (Analytical Method Development)](https://careers.regeneron.com/en/jobs/r53899/assoc-scientist-drug-product-development-and-technology-analytical-method-development/) : 0 an(s) d'expérience demandé(s)
+* 🚨 **Regeneron (R&D junior)** : [Process Development Associate](https://careers.regeneron.com/en/jobs/r52613/process-development-associate/) : 0 an(s) d'expérience demandé(s)
+* 🚨 **Regeneron (R&D junior)** : [Process Development Engineer I](https://careers.regeneron.com/en/jobs/r52772/process-development-engineer-i/) : 0 an(s) d'expérience demandé(s)
+
+
 ## 21/12/2026 19:33
 
 * **AbbVie** : [Business Development Manager](https://jobs.smartrecruiters.com/AbbVie/3743990017566286) (Baltimore, us) : 3 an(s) d'expérience demandé(s)
@@ -591,10 +598,3 @@
 
 
 ## 15/12/2026 16:53
-
-* 🚨 **Pfizer** : [Commercial Trainee](https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Hong-Kong---Quarry-Bay/Commercial-Trainee_4967176) (Hong Kong - Quarry Bay) : 2 an(s) d'expérience demandé(s)
-* **Pfizer** : [Pharmazeut:in (m/w/d) im Praktikum im Bereich Market Access (ab Mai 2027)](https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Germany---Berlin/Pharmazeut-in--m-w-d--im-Praktikum-im-Bereich-Market-Access--ab-Mai-2027-_4967530-1) (Germany - Berlin) : expérience non précisée
-* **Pfizer** : [[MA] Vaccines Medical Affairs Scientist, Manager](https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Japan---Tokyo/XMLNAME--MA--Vaccines-Medical-Affairs-Scientist--Manager_4964216-1) (Japan - Tokyo) : expérience non précisée
-* **Pfizer** : [[MA] Medical Affairs Scientist (MAS), Office Medical, GU/GI Cancer](https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Japan---Tokyo/XMLNAME--MA--Medical-Affairs-Scientist--MAS---Office-Medical--FU-GI-Cancer_4969158-1) (Japan - Tokyo) : expérience non précisée
-* **Pfizer** : [[MA] Amyloidosis, Field Medical Affairs Scientist](https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Japan---Tokyo/XMLNAME--MA--Amyloidosis--Field-Medical-Affairs-Scientist_4965346) (Japan - Tokyo) : expérience non précisée
-* **Pfizer** : [Inflammation & Immunology Medical Affairs Advisor/Manager - Respiratory](https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-Kingdom---Remote/Inflammation---Immunology-Medical-Affairs-Advisor-Manager---Respiratory_4968385-1) (2 Locations) : expérience non précisée
