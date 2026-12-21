@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 21/12/2026 13:42
+
+* **CEA** : [2026-42916 - Chargé de mission qualité achats publics H/F](https://www.emploi.cea.fr/Pages/Offre/detailoffre.aspx?idOffre=42916&idOrigine=502&LCID=1036&offerReference=2026-42916) (Domaine : Qualité et environnement Contrat : CDI Description) : 3 an(s) d'expérience demandé(s)
+
+
 ## 21/12/2026 13:22
 
 * 🚨 **UCB** : [Business Analyst - Patient Impact Analytics](https://careers.ucb.com/global/en/job/95025) (Anderlecht, Brussels, Belgium) : expérience non précisée
@@ -591,10 +596,5 @@
 ## 15/12/2026 10:27
 
 * **AbbVie (R&D junior)** : [Clinical Research Associate I (all genders) (Vollzeit, 18 Monate befristet)](https://jobs.smartrecruiters.com/AbbVie/3743990017446655) (Wiesbaden, de) : expérience non précisée
-
-
-## 15/12/2026 10:03
-
-* **Abbott** : [Manager QA Global Audit and Due Diligence](https://www.jobs.abbott/us/en/job/31169762) (India - Mumbai) : expérience non précisée
 
 
