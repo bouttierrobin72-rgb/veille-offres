@@ -1,5 +1,14 @@
 # Offres détectées
 
+## 22/12/2026 00:03
+
+* **Service public (valorisation et partenariats)** : [Chargé.e de mission Valorisation des Biodéchets](https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-mission-valorisation-des-biodechets-reference-O077261221001069/) : expérience non précisée
+* **Service public (valorisation et partenariats)** : [Chargé de mission valorisation des déchets et financement du service public de gestion des déchets](https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-valorisation-des-dechets-et-financement-du-service-public-de-gestion-des-dechets-reference-O014261218001039/) : expérience non précisée
+* **Service public (valorisation et partenariats)** : [Chargé de mission gouvernance des données et gestion de risques - DEPARTEMENT DE LA MEUSE](https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-gouvernance-des-donnees-et-gestion-de-risques---departement-de-la-meuse-reference-O055261221000139/) : expérience non précisée
+* **Service public (valorisation et partenariats)** : [Une ou un délégué à l'innovation et à la transformation en charge du silver développement[...]](https://choisirleservicepublic.gouv.fr/offre-emploi/une-ou-un-delegue-a-l-innovation-et-a-la-transformation-en-charge-du-silver-developpement-reference-O067261218001239/) : expérience non précisée
+* **Service public (valorisation et partenariats)** : [Chargé.e de mission développement de la création musicale "Die Drei Ecken"](https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-mission-developpement-de-la-creation-musicale-die-drei-ecken-reference-O067261218001784/) : expérience non précisée
+
+
 ## 21/12/2026 23:07
 
 * **AbbVie** : [Business Development Manager](https://jobs.smartrecruiters.com/AbbVie/3743990017572836) (Baltimore, us) : 3 an(s) d'expérience demandé(s)
@@ -589,12 +598,3 @@
 
 ## 15/12/2026 19:37
 
-* **Novartis (R&D junior)** : [Master’s Thesis Opportunity in Downstream Process Development – 2027](https://www.novartis.com/careers/career-search/job/details/req-10089252-masters-thesis-opportunity-downstream-process-development-2027) : expérience non précisée
-
-
-## 15/12/2026 18:47
-
-* 🚨 **AbbVie (R&D junior)** : [Scientist I](https://jobs.smartrecruiters.com/AbbVie/3743990017459316) (North Chicago, us) : 1 an(s) d'expérience demandé(s)
-
-
-## 15/12/2026 17:38

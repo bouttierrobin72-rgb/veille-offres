@@ -874,10 +874,12 @@
   "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-democratie-locale--hf---colombes-reference-O092261217000653": "2026-12-21",
   "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-democratie-locale-hf---colombes-reference-O092261217000730": "2026-12-21",
   "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-des-operations-damenagement-hf---l-hay-les-roses-reference-O094261210000139": "2026-12-18",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-gouvernance-des-donnees-et-gestion-de-risques---departement-de-la-meuse-reference-O055261221000139": "2026-12-21",
   "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-maitrise-des-risques-hf---saint-ouen-sur-seine-reference-O093261218001713": "2026-12-21",
   "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-reglementation-financiere-en-recettes-non-fiscales-et-en-politique-voyage--reference-MINT_BA075ACA-126020": "2026-12-18",
   "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-sourcing-de-technologies-sur-site-ghu-centre-ap-hp-fh-reference-APHP_2026-24601": "2026-12-21",
   "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-transitions-productives-et-industries-de-sante---dijon-metropole-reference-O021261124001514": "2026-12-21",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-valorisation-des-dechets-et-financement-du-service-public-de-gestion-des-dechets-reference-O014261218001039": "2026-12-21",
   "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-projet-valorisation-de-la-recheche-hf-reference-2026-2183686": "2026-12-21",
   "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-projets---innovation-et-valorisation-du-projet-unite-hf-reference-2026-2426260": "2026-12-21",
   "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-valorisation-des-collections-antiques-hf---mairie-de-bordeaux-reference-O033261204001495": "2026-12-17",
@@ -889,6 +891,8 @@
   "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-valorisation-economique-et-industrielle-du-domaine-public-de-vnf-hf-reference-VNF_2026-3613": "2026-12-21",
   "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee--charge-de--partenariat-et-valorisation-de---la-recherche-reference-2026-2499469": "2026-12-21",
   "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-d-entrepreneuriat-deeptech-reference-2026-2483159": "2026-12-21",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-mission-developpement-de-la-creation-musicale-die-drei-ecken-reference-O067261218001784": "2026-12-21",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-mission-valorisation-des-biodechets-reference-O077261221001069": "2026-12-21",
   "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-partenariats-et-valorisation-de-la-recherche---drv-reference-2026-2484758": "2026-12-21",
   "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-projet-entrepreneuriat---accompagnement-a-la-pre-incubation-reference-2026-2505482": "2026-12-21",
   "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-projet-entrepreneuriat-et-innovation-hf-reference-2026-2296668": "2026-12-21",
@@ -918,7 +922,8 @@
   "https://choisirleservicepublic.gouv.fr/offre-emploi/responsable-du-tourisme-de-la-communication-et-de-la-valorisation-du-territoire-hf-reference-O083261014000377": "2026-12-14",
   "https://choisirleservicepublic.gouv.fr/offre-emploi/responsable-projets-enseignement-superieur-recherche--valorisation-hf-reference-2026-2427809": "2026-12-21",
   "https://choisirleservicepublic.gouv.fr/offre-emploi/stage--chef-de-projet-innovation-si-sante-fh-reference-APHP_2026-25329": "2026-12-21",
-  "https://choisirleservicepublic.gouv.fr/offre-emploi/un-responsable-de-la-valorisation-des-emballages-menagers-des-dechets-verts-et-des-encombrants-fh-reference-O014261022000401": "2026-12-21"
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/un-responsable-de-la-valorisation-des-emballages-menagers-des-dechets-verts-et-des-encombrants-fh-reference-O014261022000401": "2026-12-21",
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/une-ou-un-delegue-a-l-innovation-et-a-la-transformation-en-charge-du-silver-developpement-reference-O067261218001239": "2026-12-21"
  },
  "Service public (valorisation et partenariats) [R&D junior]": {},
  "Servier": {
@@ -1003,8 +1008,8 @@
  "Valneva [R&D junior]": {},
  "_meta": {
   "BioSpace (job board biotech et pharma)": "2026-12-21T21:05:45.180602+00:00",
-  "France Travail (Bpifrance, fonds, conseil santé)": "2026-12-21T22:31:06.489945+00:00",
-  "France Travail (pharma et R&D)": "2026-12-21T22:31:06.489945+00:00",
+  "France Travail (Bpifrance, fonds, conseil santé)": "2026-12-21T23:01:25.323925+00:00",
+  "France Travail (pharma et R&D)": "2026-12-21T23:01:25.323925+00:00",
   "Recherche générale (Adzuna)": "2026-12-21T18:15:50.341583+00:00"
  }
 }
