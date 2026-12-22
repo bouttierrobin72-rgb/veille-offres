@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 22/12/2026 03:22
+
+* **BioNTech (R&D junior)** : [Upstream Production Support Engineer](https://jobs.biontech.com/job/Nantong-Upstream-Production-Support-Engineer-JS-226000/1453631533/) : expérience non précisée
+
+
 ## 22/12/2026 00:17
 
 * 🚨 **Novo Nordisk (R&D junior)** : [Adv Development Scientist](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Adv-Development-Scientist-Capi/1467388333/) : 1 an(s) d'expérience demandé(s)
@@ -593,8 +598,3 @@
 ## 15/12/2026 23:12
 
 * 🚨 **Regeneron (R&D junior)** : [Associate Scientist - Product Biochemistry](https://careers.regeneron.com/en/jobs/r53052/associate-scientist-product-biochemistry/) : 0 an(s) d'expérience demandé(s)
-
-
-## 15/12/2026 23:07
-
-* **Sanofi (R&D junior)** : [Scientist](https://jobs.sanofi.com/en/job/waltham/scientist/2649/47802468672) (Waltham, Massachusetts) : expérience non précisée
