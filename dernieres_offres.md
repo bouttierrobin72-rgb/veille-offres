@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 22/12/2026 03:33
+
+* **BioNTech (R&D junior)** : [Upstream Production Support Engineer, Production Support](https://jobs.biontech.com/job/Nantong-Upstream-Production-Support-Engineer%2C-Production-Support-JS-226000/1453631533/) : expérience non précisée
+
+
 ## 22/12/2026 03:22
 
 * **BioNTech (R&D junior)** : [Upstream Production Support Engineer](https://jobs.biontech.com/job/Nantong-Upstream-Production-Support-Engineer-JS-226000/1453631533/) : expérience non précisée
@@ -593,8 +598,3 @@
 * 🚨 **Novo Nordisk** : [Global Finance Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Global-Finance-Graduate-Capi/1466518433/) : profil débutant mentionné
 * 🚨 **Novo Nordisk** : [Global Supply Chain Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Global-Supply-Chain-Graduate-Capi/1466255133/) : profil débutant mentionné
 * 🚨 **Novo Nordisk** : [Business & People Strategy Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Business-&-People-Strategy-Graduate-Capi/1464282633/) : profil débutant mentionné
-
-
-## 15/12/2026 23:12
-
-* 🚨 **Regeneron (R&D junior)** : [Associate Scientist - Product Biochemistry](https://careers.regeneron.com/en/jobs/r53052/associate-scientist-product-biochemistry/) : 0 an(s) d'expérience demandé(s)
