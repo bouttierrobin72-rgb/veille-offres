@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 22/12/2026 17:17
+
+* 🚨 **Grünenthal** : [Global Graduate Programme](https://careers.grunenthal.com/job/Origgio-%28Varese%29-Global-Graduate-Programme/1468748933/) : profil débutant mentionné
+
+
 ## 22/12/2026 16:22
 
 * 🚨 **UCB (R&D junior)** : [Research Scientist - Target Validation](https://careers.ucb.com/global/en/job/95036) (Braine L'alleud, Walloon Brabant, Belgium) : 1 an(s) d'expérience demandé(s)
@@ -591,10 +596,5 @@
 ## 16/12/2026 07:27
 
 * 🚨 **Novo Nordisk** : [Data Science R&D Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Data-Science-R&D-Graduate-Capi/1466589133/) : profil débutant mentionné
-
-
-## 16/12/2026 06:12
-
-* 🚨 **Chiesi** : [Intern, Medical Communications and Medical Affairs - Summer 2027](https://careers.chiesi.com/job/Cary%2C-NC-Intern%2C-Medical-Communications-and-Medical-Affairs-Summer-2027-NC/1379852757/) : profil débutant mentionné
 
 

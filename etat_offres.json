@@ -397,7 +397,9 @@
  },
  "Galapagos": {},
  "Galapagos [R&D junior]": {},
- "Grünenthal": {},
+ "Grünenthal": {
+  "https://careers.grunenthal.com/job/Origgio-%28Varese%29-Global-Graduate-Programme/1468748933": "2026-12-22"
+ },
  "Grünenthal [R&D junior]": {
   "https://careers.grunenthal.com/job/Aachen-Pharmaziepraktikum-CMC-Compliance-%28mwd%29/1459645333": "2026-12-22",
   "https://careers.grunenthal.com/job/Origgio-%28Varese%29-Analytical-Development-Analyst/1458192633": "2026-12-22"
@@ -545,6 +547,7 @@
   "306822": "2026-12-16",
   "306929": "2026-12-22",
   "307001": "2026-12-22",
+  "307032": "2026-12-22",
   "307204": "2026-12-22"
  },
  "Moderna": {
