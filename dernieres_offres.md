@@ -1,5 +1,11 @@
 # Offres détectées
 
+## 23/12/2026 00:03
+
+* 🚨 **Service public (valorisation et partenariats)** : [Chargé de mission Écologie Industrielle Territoriale (H/F) - CC TOURAINE-EST VALLEES](https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-cologie-industrielle-territoriale-hf---cc-touraine-est-vallees-reference-O037261217000124/) : profil débutant mentionné
+* **Service public (valorisation et partenariats)** : [Chargé de mission santé (h/f) - Aubervilliers](https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-sante-hf---aubervilliers-reference-O093261222000454/) : expérience non précisée
+
+
 ## 22/12/2026 22:07
 
 * **AbbVie** : [Business Development Manager](https://jobs.smartrecruiters.com/AbbVie/3743990017595406) (Little Rock, us) : 3 an(s) d'expérience demandé(s)
@@ -592,9 +598,3 @@
 ## 16/12/2026 10:37
 
 * 🚨 **CNRS (R&D junior)** : [Ingénieur d'études en calcul scientifique et traitement de données satellitaires – H/F](https://emploi.cnrs.fr/Offres/CDD/UMR8190-CATCLE-008/Default.aspx) : 1 an(s) d'expérience demandé(s)
-
-
-## 16/12/2026 10:32
-
-* 🚨 **CEA (R&D junior)** : [2026-42841 - Ingénieur d'études en neutronique H/F](https://www.emploi.cea.fr/Pages/Offre/detailoffre.aspx?idOffre=42841&idOrigine=502&LCID=1036&offerReference=2026-42841) (Domaine : Neutronique et physique des réacteurs Contrat : CD) : 1 an(s) d'expérience demandé(s)
-
