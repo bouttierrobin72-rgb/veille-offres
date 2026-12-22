@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 22/12/2026 05:47
+
+* **AbbVie** : [Business Development Manager, Retina](https://jobs.smartrecruiters.com/AbbVie/3743990017576586) (Mumbai, in) : expérience non précisée
+
+
 ## 22/12/2026 03:33
 
 * **BioNTech (R&D junior)** : [Upstream Production Support Engineer, Production Support](https://jobs.biontech.com/job/Nantong-Upstream-Production-Support-Engineer%2C-Production-Support-JS-226000/1453631533/) : expérience non précisée
@@ -593,8 +598,3 @@
 * 🚨 **Novo Nordisk** : [Global Commercial Marketing Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Global-Commercial-Marketing-Graduate-Capi/1466516733/) : profil débutant mentionné
 * 🚨 **Novo Nordisk** : [Global Digital Business Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Global-Digital-Business-Graduate-Capi/1466252233/) : profil débutant mentionné
 * 🚨 **Novo Nordisk** : [Trial Excellence Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Trial-Excellence-Graduate-Capi/1466423033/) : profil débutant mentionné
-* 🚨 **Novo Nordisk** : [Regulatory Affairs Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Regulatory-Affairs-Graduate-Capi/1466418933/) : profil débutant mentionné
-* 🚨 **Novo Nordisk** : [Data Science GMS Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Data-Science-GMS-Graduate-Capi/1466391733/) : profil débutant mentionné
-* 🚨 **Novo Nordisk** : [Global Finance Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Global-Finance-Graduate-Capi/1466518433/) : profil débutant mentionné
-* 🚨 **Novo Nordisk** : [Global Supply Chain Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Global-Supply-Chain-Graduate-Capi/1466255133/) : profil débutant mentionné
-* 🚨 **Novo Nordisk** : [Business & People Strategy Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Business-&-People-Strategy-Graduate-Capi/1464282633/) : profil débutant mentionné
