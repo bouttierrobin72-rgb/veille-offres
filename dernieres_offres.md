@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 22/12/2026 12:02
+
+* **Inserm (R&D junior)** : [Ingénieur d'études en expérimentation in vivo et biologie cellulaire - H/F Toulouse](https://inserm.softy.pro/offers/224881) : expérience non précisée
+
+
 ## 22/12/2026 11:07
 
 * 🚨 **Merck KGaA (R&D junior)** : [Scientist](https://careers.merckgroup.com/global/en/job/306396) (Bangalore, Karnataka, India) : profil débutant mentionné
@@ -591,10 +596,5 @@
 ## 16/12/2026 03:07
 
 * **Novo Nordisk** : [Business Development Manager - Private Hospitals and Aesthetic Clinics](https://careers.novonordisk.com/job/Ho-Chi-Minh-City-Business-Development-Manager-Private-Hospitals-and-Aesthetic-Clinics-Viet/1457982933/) : 3 an(s) d'expérience demandé(s)
-
-
-## 16/12/2026 01:52
-
-* **AbbVie (R&D junior)** : [Project Engineer, Downstream](https://jobs.smartrecruiters.com/AbbVie/3743990017472946) (Durham, us) : expérience non précisée
 
 
