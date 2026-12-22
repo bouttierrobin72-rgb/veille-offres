@@ -1,5 +1,11 @@
 # Offres détectées
 
+## 22/12/2026 11:07
+
+* 🚨 **Merck KGaA (R&D junior)** : [Scientist](https://careers.merckgroup.com/global/en/job/306396) (Bangalore, Karnataka, India) : profil débutant mentionné
+* **Novo Nordisk (R&D junior)** : [Research Scientist - Analytical Execution Team 5](https://careers.novonordisk.com/job/M%C3%A5l%C3%B8v-Research-Scientist-Analytical-Execution-Team-5-Capi/1468555933/) : expérience non précisée
+
+
 ## 22/12/2026 10:12
 
 * **Roche** : [Customer Partnering Manager (m/w/d) im Bereich Ophthalmologie - Saarbrücken, Trier, Koblenz, Frankfurt, Kassel](https://careers.roche.com/global/en/job/202608-120887) (Hesse, DE-HE, Germany) : expérience non précisée
@@ -592,9 +598,3 @@
 * **AbbVie (R&D junior)** : [Project Engineer, Downstream](https://jobs.smartrecruiters.com/AbbVie/3743990017472946) (Durham, us) : expérience non précisée
 
 
-## 16/12/2026 01:47
-
-* **AbbVie (R&D junior)** : [Project Engineer, Upstream](https://jobs.smartrecruiters.com/AbbVie/3743990017472896) (Durham, us) : expérience non précisée
-
-
-## 16/12/2026 01:07
