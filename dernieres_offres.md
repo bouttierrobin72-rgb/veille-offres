@@ -1,5 +1,11 @@
 # Offres détectées
 
+## 22/12/2026 15:11
+
+* 🚨 **Sanofi** : [Marketing & Brand Coordination Associate - VIE Contract](https://jobs.sanofi.com/en/job/berlin/marketing-and-brand-coordination-associate-vie-contract/2649/47991067648) (Berlin, Germany) : expérience non précisée
+* 🚨 **Sanofi** : [Global Brand Marketing Associate — Hemophilia - VIE Contract](https://jobs.sanofi.com/en/job/cambridge/global-brand-marketing-associate-hemophilia-vie-contract/2649/47991067520) (Cambridge, Massachusetts) : 1 an(s) d'expérience demandé(s)
+
+
 ## 22/12/2026 13:25
 
 * **CEA** : [2026-42946 - Chargé(e) de secteur valorisation H/F](https://www.emploi.cea.fr/Pages/Offre/detailoffre.aspx?idOffre=42946&idOrigine=502&LCID=1036&offerReference=2026-42946) (Domaine : Administration d'entreprise et communication Contr) : expérience non précisée
@@ -591,10 +597,4 @@
 
 * 🚨 **Chiesi** : [Intern, Business Analyst - Summer 2027](https://careers.chiesi.com/job/Boston%2C-MA-Intern%2C-Business-Analyst-Summer-2027-MA-02108/1379950557/) : profil débutant mentionné
 * 🚨 **Chiesi** : [Intern, Global Rare Diseases Medical Affairs - Summer 2027](https://careers.chiesi.com/job/Boston%2C-MA-Intern%2C-Global-Rare-Diseases-Medical-Affairs-Summer-2027-MA-02108/1379731557/) : profil débutant mentionné
-
-
-## 16/12/2026 05:22
-
-* 🚨 **Novo Nordisk** : [Global Market Access Graduate](https://careers.novonordisk.com/job/S%C3%B8borg-Global-Market-Access-Graduate-Capi/1466572933/) : profil débutant mentionné
-
 
