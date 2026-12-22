@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 22/12/2026 10:12
+
+* **Roche** : [Customer Partnering Manager (m/w/d) im Bereich Ophthalmologie - Saarbrücken, Trier, Koblenz, Frankfurt, Kassel](https://careers.roche.com/global/en/job/202608-120887) (Hesse, DE-HE, Germany) : expérience non précisée
+
+
 ## 22/12/2026 09:22
 
 * **BioNTech (R&D junior)** : [Upstream Production Support Engineer, Production Support](https://jobs.biontech.com/job/Nantong-Upstream-Production-Support-Engineer%2C-Production-Support-JS-226000/1453631633/) : expérience non précisée
@@ -593,8 +598,3 @@
 
 
 ## 16/12/2026 01:07
-
-* **Novartis (R&D junior)** : [Research Scientist II, Biochemistry](https://www.novartis.com/careers/career-search/job/details/req-10090445-research-scientist-ii-biochemistry) : expérience non précisée
-
-
-## 16/12/2026 00:12
