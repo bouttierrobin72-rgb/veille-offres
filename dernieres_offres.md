@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 22/12/2026 22:07
+
+* **AbbVie** : [Business Development Manager](https://jobs.smartrecruiters.com/AbbVie/3743990017595406) (Little Rock, us) : 3 an(s) d'expérience demandé(s)
+
+
 ## 22/12/2026 18:32
 
 * 🚨 **Grünenthal** : [Global Graduate Programme Operational Excellence Origgio Site](https://careers.grunenthal.com/job/Origgio-%28Varese%29-Global-Graduate-Programme-Operational-Excellence-Origgio-Site/1468748933/) : profil débutant mentionné
@@ -592,9 +597,4 @@
 ## 16/12/2026 10:32
 
 * 🚨 **CEA (R&D junior)** : [2026-42841 - Ingénieur d'études en neutronique H/F](https://www.emploi.cea.fr/Pages/Offre/detailoffre.aspx?idOffre=42841&idOrigine=502&LCID=1036&offerReference=2026-42841) (Domaine : Neutronique et physique des réacteurs Contrat : CD) : 1 an(s) d'expérience demandé(s)
-
-
-## 16/12/2026 10:12
-
-* 🚨 **UCB** : [VIE - Global Product Supply Associate](https://careers.ucb.com/global/en/job/94979) (Braine L'alleud, Walloon Brabant, Belgium) : expérience non précisée
 
