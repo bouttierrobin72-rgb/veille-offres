@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 22/12/2026 13:25
+
+* **CEA** : [2026-42946 - Chargé(e) de secteur valorisation H/F](https://www.emploi.cea.fr/Pages/Offre/detailoffre.aspx?idOffre=42946&idOrigine=502&LCID=1036&offerReference=2026-42946) (Domaine : Administration d'entreprise et communication Contr) : expérience non précisée
+
+
 ## 22/12/2026 12:02
 
 * **Inserm (R&D junior)** : [Ingénieur d'études en expérimentation in vivo et biologie cellulaire - H/F Toulouse](https://inserm.softy.pro/offers/224881) : expérience non précisée
@@ -591,10 +596,5 @@
 ## 16/12/2026 05:22
 
 * 🚨 **Novo Nordisk** : [Global Market Access Graduate](https://careers.novonordisk.com/job/S%C3%B8borg-Global-Market-Access-Graduate-Capi/1466572933/) : profil débutant mentionné
-
-
-## 16/12/2026 03:07
-
-* **Novo Nordisk** : [Business Development Manager - Private Hospitals and Aesthetic Clinics](https://careers.novonordisk.com/job/Ho-Chi-Minh-City-Business-Development-Manager-Private-Hospitals-and-Aesthetic-Clinics-Viet/1457982933/) : 3 an(s) d'expérience demandé(s)
 
 
