@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 22/12/2026 18:32
+
+* 🚨 **Grünenthal** : [Global Graduate Programme Operational Excellence Origgio Site](https://careers.grunenthal.com/job/Origgio-%28Varese%29-Global-Graduate-Programme-Operational-Excellence-Origgio-Site/1468748933/) : profil débutant mentionné
+
+
 ## 22/12/2026 18:17
 
 * **Abbott (R&D junior)** : [Manufacturing Process Engineer](https://www.jobs.abbott/us/en/job/31170456) (United States - Maine - Scarborough) : expérience non précisée
@@ -592,9 +597,4 @@
 ## 16/12/2026 10:12
 
 * 🚨 **UCB** : [VIE - Global Product Supply Associate](https://careers.ucb.com/global/en/job/94979) (Braine L'alleud, Walloon Brabant, Belgium) : expérience non précisée
-
-
-## 16/12/2026 09:04
-
-* **Service public (valorisation et partenariats)** : [Ingénieur d’études en partenariat, valorisation de la recherche (H/F)](https://choisirleservicepublic.gouv.fr/offre-emploi/ingenieur-detudes-en-partenariat-valorisation-de-la-recherche-hf-reference-INS1640-SANDUE-008/) : expérience non précisée
 
