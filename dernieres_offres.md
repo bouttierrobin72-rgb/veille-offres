@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 22/12/2026 17:22
+
+* 🚨 **Chiesi** : [Communication Trainee](https://careers.chiesi.com/job/Madrid-Communication-Trainee/1363457857/) : profil débutant mentionné
+
+
 ## 22/12/2026 17:17
 
 * 🚨 **Grünenthal** : [Global Graduate Programme](https://careers.grunenthal.com/job/Origgio-%28Varese%29-Global-Graduate-Programme/1468748933/) : profil débutant mentionné
@@ -591,10 +596,5 @@
 * 🚨 **Novo Nordisk** : [IO Business Graduate](https://careers.novonordisk.com/job/%C4%B0stanbul-IO-Business-Graduate-Marm/1466600533/) : profil débutant mentionné
 * 🚨 **Novo Nordisk** : [IO Finance Graduate](https://careers.novonordisk.com/job/%C3%98restad-IO-Finance-Graduate-Capi/1466597533/) : profil débutant mentionné
 * 🚨 **Novo Nordisk** : [IO Finance Graduate](https://careers.novonordisk.com/job/%C4%B0stanbul-IO-Finance-Graduate-Marm/1466597733/) : profil débutant mentionné
-
-
-## 16/12/2026 07:27
-
-* 🚨 **Novo Nordisk** : [Data Science R&D Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Data-Science-R&D-Graduate-Capi/1466589133/) : profil débutant mentionné
 
 
