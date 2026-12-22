@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 22/12/2026 18:17
+
+* **Abbott (R&D junior)** : [Manufacturing Process Engineer](https://www.jobs.abbott/us/en/job/31170456) (United States - Maine - Scarborough) : expérience non précisée
+
+
 ## 22/12/2026 18:12
 
 * 🚨 **Amgen (R&D junior)** : [Dec. 22, 2026 Associate Manufacturing - AML 6 Upstream US - Puerto Rico - Juncos](https://careers.amgen.com/en/job/juncos/associate-manufacturing-aml-6-upstream/87/104931716160) : 2 an(s) d'expérience demandé(s)
@@ -593,8 +598,3 @@
 
 * **Service public (valorisation et partenariats)** : [Ingénieur d’études en partenariat, valorisation de la recherche (H/F)](https://choisirleservicepublic.gouv.fr/offre-emploi/ingenieur-detudes-en-partenariat-valorisation-de-la-recherche-hf-reference-INS1640-SANDUE-008/) : expérience non précisée
 
-
-## 16/12/2026 07:57
-
-* 🚨 **Novo Nordisk** : [IO Business Graduate](https://careers.novonordisk.com/job/%C3%98restad-IO-Business-Graduate-Capi/1466598533/) : profil débutant mentionné
-* 🚨 **Novo Nordisk** : [IO Business Graduate](https://careers.novonordisk.com/job/%C3%98restad-IO-Business-Graduate-Capi/1466599333/) : profil débutant mentionné
