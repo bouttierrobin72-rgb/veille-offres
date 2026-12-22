@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 22/12/2026 16:22
+
+* 🚨 **UCB (R&D junior)** : [Research Scientist - Target Validation](https://careers.ucb.com/global/en/job/95036) (Braine L'alleud, Walloon Brabant, Belgium) : 1 an(s) d'expérience demandé(s)
+
+
 ## 22/12/2026 15:11
 
 * 🚨 **Sanofi** : [Marketing & Brand Coordination Associate - VIE Contract](https://jobs.sanofi.com/en/job/berlin/marketing-and-brand-coordination-associate-vie-contract/2649/47991067648) (Berlin, Germany) : expérience non précisée
@@ -592,9 +597,4 @@
 
 * 🚨 **Chiesi** : [Intern, Medical Communications and Medical Affairs - Summer 2027](https://careers.chiesi.com/job/Cary%2C-NC-Intern%2C-Medical-Communications-and-Medical-Affairs-Summer-2027-NC/1379852757/) : profil débutant mentionné
 
-
-## 16/12/2026 06:02
-
-* 🚨 **Chiesi** : [Intern, Business Analyst - Summer 2027](https://careers.chiesi.com/job/Boston%2C-MA-Intern%2C-Business-Analyst-Summer-2027-MA-02108/1379950557/) : profil débutant mentionné
-* 🚨 **Chiesi** : [Intern, Global Rare Diseases Medical Affairs - Summer 2027](https://careers.chiesi.com/job/Boston%2C-MA-Intern%2C-Global-Rare-Diseases-Medical-Affairs-Summer-2027-MA-02108/1379731557/) : profil débutant mentionné
 
