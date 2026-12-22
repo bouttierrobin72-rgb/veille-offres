@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 22/12/2026 18:12
+
+* 🚨 **Amgen (R&D junior)** : [Dec. 22, 2026 Associate Manufacturing - AML 6 Upstream US - Puerto Rico - Juncos](https://careers.amgen.com/en/job/juncos/associate-manufacturing-aml-6-upstream/87/104931716160) : 2 an(s) d'expérience demandé(s)
+
+
 ## 22/12/2026 17:22
 
 * 🚨 **Chiesi** : [Communication Trainee](https://careers.chiesi.com/job/Madrid-Communication-Trainee/1363457857/) : profil débutant mentionné
@@ -593,8 +598,3 @@
 
 * 🚨 **Novo Nordisk** : [IO Business Graduate](https://careers.novonordisk.com/job/%C3%98restad-IO-Business-Graduate-Capi/1466598533/) : profil débutant mentionné
 * 🚨 **Novo Nordisk** : [IO Business Graduate](https://careers.novonordisk.com/job/%C3%98restad-IO-Business-Graduate-Capi/1466599333/) : profil débutant mentionné
-* 🚨 **Novo Nordisk** : [IO Business Graduate](https://careers.novonordisk.com/job/%C4%B0stanbul-IO-Business-Graduate-Marm/1466600533/) : profil débutant mentionné
-* 🚨 **Novo Nordisk** : [IO Finance Graduate](https://careers.novonordisk.com/job/%C3%98restad-IO-Finance-Graduate-Capi/1466597533/) : profil débutant mentionné
-* 🚨 **Novo Nordisk** : [IO Finance Graduate](https://careers.novonordisk.com/job/%C4%B0stanbul-IO-Finance-Graduate-Marm/1466597733/) : profil débutant mentionné
-
-
