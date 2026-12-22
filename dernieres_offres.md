@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 22/12/2026 09:22
+
+* **BioNTech (R&D junior)** : [Upstream Production Support Engineer, Production Support](https://jobs.biontech.com/job/Nantong-Upstream-Production-Support-Engineer%2C-Production-Support-JS-226000/1453631633/) : expérience non précisée
+
+
 ## 22/12/2026 05:47
 
 * **AbbVie** : [Business Development Manager, Retina](https://jobs.smartrecruiters.com/AbbVie/3743990017576586) (Mumbai, in) : expérience non précisée
@@ -593,8 +598,3 @@
 
 
 ## 16/12/2026 00:12
-
-* 🚨 **Novo Nordisk** : [Manufacturing Technology Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Manufacturing-Technology-Graduate-Capi/1466373333/) : profil débutant mentionné
-* 🚨 **Novo Nordisk** : [Global Commercial Marketing Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Global-Commercial-Marketing-Graduate-Capi/1466516733/) : profil débutant mentionné
-* 🚨 **Novo Nordisk** : [Global Digital Business Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Global-Digital-Business-Graduate-Capi/1466252233/) : profil débutant mentionné
-* 🚨 **Novo Nordisk** : [Trial Excellence Graduate](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Trial-Excellence-Graduate-Capi/1466423033/) : profil débutant mentionné
