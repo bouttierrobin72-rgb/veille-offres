@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 23/12/2026 21:15
+
+* **Roche** : [Business Development Manager - NGS (Sequencing Solutions) | São Paulo](https://careers.roche.com/global/en/job/202612-133158) (Sao Paulo, São Paulo, Brazil) : expérience non précisée
+
+
 ## 23/12/2026 17:24
 
 * 🚨 **Johnson & Johnson** : [Medical Affairs Excellence Internship (Curricolare)](https://jj.wd5.myworkdayjobs.com/JJ/job/Milano-Italy/Medical-Affairs-Excellence-Internship--Curricolare-_R-116185) (Milano, Italy) : expérience non précisée
@@ -593,8 +598,3 @@
 * **Abbott** : [Regional Laboratory Equipment Business Development Specialist (Astana)](https://www.jobs.abbott/us/en/job/31164378) (Kazakhstan - Remote) : expérience non précisée
 * **Abbott** : [Regional Laboratory Equipment Business Development and Support Specialist](https://www.jobs.abbott/us/en/job/31160927) (Uzbekistan - Tashkent) : expérience non précisée
 * **Abbott** : [Regional Laboratory Equipment Business Development and Support Specialist](https://www.jobs.abbott/us/en/job/31148706) (Kazakhstan - Almaty) : expérience non précisée
-* **Abbott** : [Market Access Manager - Diabetes Care](https://www.jobs.abbott/us/en/job/31168614) (Japan - Tokyo) : expérience non précisée
-
-
-## 16/12/2026 22:12
-
