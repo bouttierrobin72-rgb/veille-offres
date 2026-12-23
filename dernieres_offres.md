@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 23/12/2026 11:12
+
+* **Inserm (R&D junior)** : [Ingénieur d'études en techniques biologiques - H/F Toulouse](https://inserm.softy.pro/offers/232961) : expérience non précisée
+
+
 ## 23/12/2026 10:03
 
 * **Abbott (R&D junior)** : [Scientist](https://www.jobs.abbott/us/en/job/31170439) (Japan - Tokyo) : expérience non précisée
@@ -593,8 +598,3 @@
 ## 16/12/2026 12:02
 
 * 🚨 **Service public (valorisation et partenariats)** : [Gestionnaire de valorisation de la recherche H/F](https://choisirleservicepublic.gouv.fr/offre-emploi/gestionnaire-de-valorisation-de-la-recherche-hf-reference-2026-2502196/) : profil débutant mentionné
-
-
-## 16/12/2026 11:17
-
-* **Merck KGaA (R&D junior)** : [Scientist](https://careers.merckgroup.com/global/en/job/306482) (Shizuoka, Shizuoka, Japan) : expérience non précisée
