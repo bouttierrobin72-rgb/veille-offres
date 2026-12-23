@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 23/12/2026 05:07
+
+* 🚨 **Sanofi** : [Medical Science Liaison - Alliance Dermatology New England](https://jobs.sanofi.com/en/job/united-states/medical-science-liaison-alliance-dermatology-new-england/2649/48006897024) (Remote, USA) : 2 an(s) d'expérience demandé(s)
+
+
 ## 23/12/2026 00:03
 
 * 🚨 **Service public (valorisation et partenariats)** : [Chargé de mission Écologie Industrielle Territoriale (H/F) - CC TOURAINE-EST VALLEES](https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-cologie-industrielle-territoriale-hf---cc-touraine-est-vallees-reference-O037261217000124/) : profil débutant mentionné
@@ -593,8 +598,3 @@
 ## 16/12/2026 10:52
 
 * **Ascendis Pharma (R&D junior)** : [Scientist in Research Chemistry (f/m/d)](https://apply.workable.com/j/E45F083E96) (Heidelberg, Germany) : expérience non précisée
-
-
-## 16/12/2026 10:37
-
-* 🚨 **CNRS (R&D junior)** : [Ingénieur d'études en calcul scientifique et traitement de données satellitaires – H/F](https://emploi.cnrs.fr/Offres/CDD/UMR8190-CATCLE-008/Default.aspx) : 1 an(s) d'expérience demandé(s)
