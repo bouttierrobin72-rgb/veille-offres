@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 23/12/2026 10:03
+
+* **Abbott (R&D junior)** : [Scientist](https://www.jobs.abbott/us/en/job/31170439) (Japan - Tokyo) : expérience non précisée
+
+
 ## 23/12/2026 05:07
 
 * 🚨 **Sanofi** : [Medical Science Liaison - Alliance Dermatology New England](https://jobs.sanofi.com/en/job/united-states/medical-science-liaison-alliance-dermatology-new-england/2649/48006897024) (Remote, USA) : 2 an(s) d'expérience demandé(s)
@@ -593,8 +598,3 @@
 ## 16/12/2026 11:17
 
 * **Merck KGaA (R&D junior)** : [Scientist](https://careers.merckgroup.com/global/en/job/306482) (Shizuoka, Shizuoka, Japan) : expérience non précisée
-
-
-## 16/12/2026 10:52
-
-* **Ascendis Pharma (R&D junior)** : [Scientist in Research Chemistry (f/m/d)](https://apply.workable.com/j/E45F083E96) (Heidelberg, Germany) : expérience non précisée
