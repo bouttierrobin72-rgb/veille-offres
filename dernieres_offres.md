@@ -1,5 +1,14 @@
 # Offres détectées
 
+## 23/12/2026 17:24
+
+* 🚨 **Johnson & Johnson** : [Medical Affairs Excellence Internship (Curricolare)](https://jj.wd5.myworkdayjobs.com/JJ/job/Milano-Italy/Medical-Affairs-Excellence-Internship--Curricolare-_R-116185) (Milano, Italy) : expérience non précisée
+* 🚨 **Johnson & Johnson** : [Health Economics and Market Access Internship](https://jj.wd5.myworkdayjobs.com/JJ/job/Milano-Italy/Health-Economics-and-Market-Access-Internship_R-117428) (Milano, Italy) : expérience non précisée
+* **Johnson & Johnson** : [Solution Engineer - Medical Affairs](https://jj.wd5.myworkdayjobs.com/JJ/job/Warsaw-Masovian-Poland/Solution-Engineer---Medical-Affairs_R-117557) (Warsaw, Masovian, Poland) : 4 an(s) d'expérience demandé(s)
+* **Johnson & Johnson** : [Solution Engineer - Medical Affairs](https://jj.wd5.myworkdayjobs.com/JJ/job/Madrid---Lafinca/Solution-Engineer---Medical-Affairs_R-117016) (3 Locations) : 4 an(s) d'expérience demandé(s)
+* **Johnson & Johnson** : [Solution Engineer - Medical Affairs](https://jj.wd5.myworkdayjobs.com/JJ/job/Lisbon-Portugal/Solution-Engineer---Medical-Affairs_R-117558) (Lisbon, Portugal) : 4 an(s) d'expérience demandé(s)
+
+
 ## 23/12/2026 15:27
 
 * **AbbVie** : [Business Development Manager](https://jobs.smartrecruiters.com/AbbVie/3743990017606276) (Beverly Hills, us) : 3 an(s) d'expérience demandé(s)
@@ -588,13 +597,4 @@
 
 
 ## 16/12/2026 22:12
-
-* 🚨 **Regeneron (R&D junior)** : [Process Development Associate, Co-op Conversion](https://careers.regeneron.com/en/jobs/r53804/process-development-associate-co-op-conversion/) : 0 an(s) d'expérience demandé(s)
-* 🚨 **Regeneron (R&D junior)** : [Process Development Associate, Co-op Conversion](https://careers.regeneron.com/en/jobs/r53805/process-development-associate-co-op-conversion/) : 0 an(s) d'expérience demandé(s)
-* 🚨 **Regeneron (R&D junior)** : [Process Development Associate, Co-op Conversion](https://careers.regeneron.com/en/jobs/r53803/process-development-associate-co-op-conversion/) : 0 an(s) d'expérience demandé(s)
-
-
-## 16/12/2026 20:12
-
-* **Regeneron (R&D junior)** : [Scientist, Protein Characterization - Analytical and Biological Mass Spectrometry (ABMS)](https://careers.regeneron.com/en/jobs/r52855/scientist-protein-characterization-analytical-and-biological-mass-spectrometry-abms/) : expérience non précisée
 
