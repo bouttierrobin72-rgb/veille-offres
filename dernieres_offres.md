@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 24/12/2026 00:03
+
+* **Service public (valorisation et partenariats)** : [Chargé de mission de proximité - MAIRIE DE CALAIS](https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-de-proximite---mairie-de-calais-reference-O062261221001058/) : expérience non précisée
+
+
 ## 23/12/2026 23:27
 
 * 🚨 **Grünenthal** : [Graduate Programme Global Operations | Operational Excellence Origgio Site](https://careers.grunenthal.com/job/Origgio-%28Varese%29-Graduate-Programme-Global-Operations-Operational-Excellence-Origgio-Site/1468748933/) : profil débutant mentionné
@@ -593,8 +598,3 @@
 
 
 ## 16/12/2026 23:07
-
-* **Sanofi** : [Global Regulatory Strategist I&I Alliance](https://jobs.sanofi.com/en/job/morristown/global-regulatory-strategist-i-and-i-alliance/2649/47829241728) (Multiple locations) : 4 an(s) d'expérience demandé(s)
-
-
-## 16/12/2026 22:54
