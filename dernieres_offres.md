@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 23/12/2026 12:33
+
+* 🚨 **Novo Nordisk** : [Medical Affairs Intern](https://careers.novonordisk.com/job/Lisbon-Medical-Affairs-Intern-Lisb/1469005033/) : expérience non précisée
+
+
 ## 23/12/2026 12:13
 
 * **UCB (R&D junior)** : [Non-Clinical DMPK Outsourcing & Digital Scientist](https://careers.ucb.com/global/en/job/95009) (Braine L'alleud, Walloon Brabant, Belgium) : expérience non précisée
@@ -593,8 +598,3 @@
 ## 16/12/2026 17:22
 
 * 🚨 **Inserm (R&D junior)** : [Ingénieur d'Etudes en bioinformatique_U1138-Equipe FunGeST - H/F Paris 6e](https://inserm.softy.pro/offers/232138) : profil débutant mentionné
-
-
-## 16/12/2026 12:22
-
-* **Abbott** : [Business Development Manager](https://www.jobs.abbott/us/en/job/31169775) (India - Hyderabad) : expérience non précisée
