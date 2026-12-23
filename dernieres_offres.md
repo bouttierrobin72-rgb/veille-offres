@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 23/12/2026 12:13
+
+* **UCB (R&D junior)** : [Non-Clinical DMPK Outsourcing & Digital Scientist](https://careers.ucb.com/global/en/job/95009) (Braine L'alleud, Walloon Brabant, Belgium) : expérience non précisée
+
+
 ## 23/12/2026 11:12
 
 * **Inserm (R&D junior)** : [Ingénieur d'études en techniques biologiques - H/F Toulouse](https://inserm.softy.pro/offers/232961) : expérience non précisée
@@ -593,8 +598,3 @@
 ## 16/12/2026 12:22
 
 * **Abbott** : [Business Development Manager](https://www.jobs.abbott/us/en/job/31169775) (India - Hyderabad) : expérience non précisée
-
-
-## 16/12/2026 12:02
-
-* 🚨 **Service public (valorisation et partenariats)** : [Gestionnaire de valorisation de la recherche H/F](https://choisirleservicepublic.gouv.fr/offre-emploi/gestionnaire-de-valorisation-de-la-recherche-hf-reference-2026-2502196/) : profil débutant mentionné
