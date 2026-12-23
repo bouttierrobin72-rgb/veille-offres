@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 23/12/2026 14:42
+
+* **Inserm (R&D junior)** : [Ingénieur d'études en biochimie - H/F Montpellier](https://inserm.softy.pro/offers/233024) : expérience non précisée
+
+
 ## 23/12/2026 12:33
 
 * 🚨 **Novo Nordisk** : [Medical Affairs Intern](https://careers.novonordisk.com/job/Lisbon-Medical-Affairs-Intern-Lisb/1469005033/) : expérience non précisée
@@ -593,8 +598,3 @@
 
 * 🚨 **Evotec** : [Trainee, AD&QC Verona, Italy](https://careers.evotec.com/en/job/verona/trainee-ad-and-qc/1296/47825818176) : expérience non précisée
 * **Evotec (R&D junior)** : [Associate Scientist, AD&QC Verona, Italy](https://careers.evotec.com/en/job/verona/associate-scientist-ad-and-qc/1296/47825818624) : expérience non précisée
-
-
-## 16/12/2026 17:22
-
-* 🚨 **Inserm (R&D junior)** : [Ingénieur d'Etudes en bioinformatique_U1138-Equipe FunGeST - H/F Paris 6e](https://inserm.softy.pro/offers/232138) : profil débutant mentionné
