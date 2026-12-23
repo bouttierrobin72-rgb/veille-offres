@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 23/12/2026 15:22
+
+* **AbbVie** : [Business Development Manager - Encino, CA](https://jobs.smartrecruiters.com/AbbVie/3743990017606096) (Los Angeles, us) : 3 an(s) d'expérience demandé(s)
+
+
 ## 23/12/2026 14:42
 
 * **Inserm (R&D junior)** : [Ingénieur d'études en biochimie - H/F Montpellier](https://inserm.softy.pro/offers/233024) : expérience non précisée
@@ -593,8 +598,3 @@
 
 * 🚨 **Chiesi** : [Medical Representative Trainee](https://careers.chiesi.com/job/Belo-Horizonte-Medical-Representative-Trainee/1380360657/) : profil débutant mentionné
 
-
-## 16/12/2026 19:37
-
-* 🚨 **Evotec** : [Trainee, AD&QC Verona, Italy](https://careers.evotec.com/en/job/verona/trainee-ad-and-qc/1296/47825818176) : expérience non précisée
-* **Evotec (R&D junior)** : [Associate Scientist, AD&QC Verona, Italy](https://careers.evotec.com/en/job/verona/associate-scientist-ad-and-qc/1296/47825818624) : expérience non précisée
