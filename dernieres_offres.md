@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 23/12/2026 23:27
+
+* 🚨 **Grünenthal** : [Graduate Programme Global Operations | Operational Excellence Origgio Site](https://careers.grunenthal.com/job/Origgio-%28Varese%29-Graduate-Programme-Global-Operations-Operational-Excellence-Origgio-Site/1468748933/) : profil débutant mentionné
+
+
 ## 23/12/2026 21:15
 
 * **Roche** : [Business Development Manager - NGS (Sequencing Solutions) | São Paulo](https://careers.roche.com/global/en/job/202612-133158) (Sao Paulo, São Paulo, Brazil) : expérience non précisée
@@ -593,8 +598,3 @@
 
 
 ## 16/12/2026 22:54
-
-* 🚨 **Abbott (R&D junior)** : [Junior Research Scientist](https://www.jobs.abbott/us/en/job/31169063) (India > Mumbai : Mumbai Development Center - EPD) : profil débutant mentionné
-* **Abbott** : [Regional Laboratory Equipment Business Development Specialist (Astana)](https://www.jobs.abbott/us/en/job/31164378) (Kazakhstan - Remote) : expérience non précisée
-* **Abbott** : [Regional Laboratory Equipment Business Development and Support Specialist](https://www.jobs.abbott/us/en/job/31160927) (Uzbekistan - Tashkent) : expérience non précisée
-* **Abbott** : [Regional Laboratory Equipment Business Development and Support Specialist](https://www.jobs.abbott/us/en/job/31148706) (Kazakhstan - Almaty) : expérience non précisée
