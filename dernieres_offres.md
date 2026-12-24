@@ -1,5 +1,11 @@
 # Offres détectées
 
+## 24/12/2026 03:03
+
+* 🚨 **Chiesi** : [Business Analyst](https://careers.chiesi.com/job/Prague-Business-Analyst/1375917057/) : expérience non précisée
+* **Service public (valorisation et partenariats)** : [IPFIP / AP- Chargé de mission expert montage d'opérations / valorisation de l'immobilier de l'État H/F](https://choisirleservicepublic.gouv.fr/offre-emploi/ipfip--ap--charge-de-mission-expert-montage-d-operations--valorisation-de-l-immobilier-de-l-tat-hf-reference-MEF_2026-33884/) : expérience non précisée
+
+
 ## 24/12/2026 00:03
 
 * **Service public (valorisation et partenariats)** : [Chargé de mission de proximité - MAIRIE DE CALAIS](https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-de-proximite---mairie-de-calais-reference-O062261221001058/) : expérience non précisée
@@ -592,9 +598,3 @@
 
 
 ## 16/12/2026 23:12
-
-* 🚨 **Regeneron (R&D junior)** : [Process Development Engineer I, Co-op Conversion](https://careers.regeneron.com/en/jobs/r53807/process-development-engineer-i-co-op-conversion/) : 0 an(s) d'expérience demandé(s)
-* 🚨 **Regeneron (R&D junior)** : [Process Development Engineer 1, Co-op Conversion](https://careers.regeneron.com/en/jobs/r53808/process-development-engineer-1-co-op-conversion/) : 0 an(s) d'expérience demandé(s)
-
-
-## 16/12/2026 23:07
