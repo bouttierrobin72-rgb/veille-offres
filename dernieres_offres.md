@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 24/12/2026 21:17
+
+* **Service public (valorisation et partenariats)** : [Chargé de mission établissements de santé H/F](https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-etablissements-de-sante-hf-reference-ARS_2026-6997/) : expérience non précisée
+
+
 ## 24/12/2026 18:37
 
 * **Merck KGaA (R&D junior)** : [R&D scientist](https://careers.merckgroup.com/global/en/job/306972) (Shizuoka, Shizuoka, Japan) : expérience non précisée
@@ -592,9 +597,4 @@
 
 
 ## 17/12/2026 00:07
-
-* **AbbVie** : [Business Development Manager](https://jobs.smartrecruiters.com/AbbVie/3743990017498176) (Beverly Hills, us) : 3 an(s) d'expérience demandé(s)
-
-
-## 17/12/2026 00:02
 
