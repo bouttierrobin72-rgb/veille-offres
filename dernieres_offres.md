@@ -1,5 +1,12 @@
 # Offres détectées
 
+## 25/12/2026 00:12
+
+* 🚨 **Novo Nordisk (R&D junior)** : [Process Engineer](https://careers.novonordisk.com/job/Kalundborg-Process-Engineer-Regi/1466861133/) : 1 an(s) d'expérience demandé(s)
+* 🚨 **Novo Nordisk (R&D junior)** : [Associate Process Engineer](https://careers.novonordisk.com/job/Kalundborg-Associate-Process-Engineer-Regi/1466233933/) : profil débutant mentionné
+* 🚨 **Novo Nordisk (R&D junior)** : [Associate Process Engineer](https://careers.novonordisk.com/job/Kalundborg-Associate-Process-Engineer-Regi/1466260233/) : 1 an(s) d'expérience demandé(s)
+
+
 ## 24/12/2026 21:17
 
 * **Service public (valorisation et partenariats)** : [Chargé de mission établissements de santé H/F](https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-etablissements-de-sante-hf-reference-ARS_2026-6997/) : expérience non précisée
@@ -590,11 +597,4 @@
 
 * 🚨 **AbbVie (R&D junior)** : [Associate Scientist I - Biology](https://jobs.smartrecruiters.com/AbbVie/3743990017498355) (San Francisco, us) : 0 an(s) d'expérience demandé(s)
 
-
-## 17/12/2026 00:12
-
-* **Regeneron (R&D junior)** : [Process Development Associate - Pilot Scale Purification](https://careers.regeneron.com/en/jobs/r52620/process-development-associate-pilot-scale-purification/) : expérience non précisée
-
-
-## 17/12/2026 00:07
 
