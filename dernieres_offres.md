@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 24/12/2026 18:37
+
+* **Merck KGaA (R&D junior)** : [R&D scientist](https://careers.merckgroup.com/global/en/job/306972) (Shizuoka, Shizuoka, Japan) : expérience non précisée
+
+
 ## 24/12/2026 03:03
 
 * 🚨 **Chiesi** : [Business Analyst](https://careers.chiesi.com/job/Prague-Business-Analyst/1375917057/) : expérience non précisée
@@ -593,8 +598,3 @@
 
 ## 17/12/2026 00:02
 
-* 🚨 **Service public (valorisation et partenariats)** : [AIDE-SOIGNANT(E) - S.I. DEVELOP. QUAL. VIE PERSONNES 3 ET 4EME AGE](https://choisirleservicepublic.gouv.fr/offre-emploi/aide-soignante---si-develop-qual-vie-personnes-3-et-4eme-age-reference-O059261210000036/) : profil débutant mentionné
-* **AbbVie** : [Business Development Manager](https://jobs.smartrecruiters.com/AbbVie/3743990017498056) (Jacksonville, us) : 3 an(s) d'expérience demandé(s)
-
-
-## 16/12/2026 23:12
