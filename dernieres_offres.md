@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 25/12/2026 10:07
+
+* **Amgen** : [Dec. 25, 2026 Business Development Manager China - Shanghai](https://careers.amgen.com/en/job/shanghai/business-development-manager/87/105039035152) : expérience non précisée
+
+
 ## 25/12/2026 00:12
 
 * 🚨 **Novo Nordisk (R&D junior)** : [Process Engineer](https://careers.novonordisk.com/job/Kalundborg-Process-Engineer-Regi/1466861133/) : 1 an(s) d'expérience demandé(s)
@@ -591,10 +596,5 @@
 * 🚨 **Regeneron (R&D junior)** : [Process Development Engineer - Protein Therapies Project Management](https://careers.regeneron.com/en/jobs/r53503/process-development-engineer-protein-therapies-project-management/) : profil débutant mentionné
 * 🚨 **Regeneron (R&D junior)** : [Process Development Associate, Analytics](https://careers.regeneron.com/en/jobs/r53095/process-development-associate-analytics/) : 0 an(s) d'expérience demandé(s)
 * **Regeneron (R&D junior)** : [Process Development Associate](https://careers.regeneron.com/en/jobs/r53175/process-development-associate/) : expérience non précisée
-
-
-## 17/12/2026 00:17
-
-* 🚨 **AbbVie (R&D junior)** : [Associate Scientist I - Biology](https://jobs.smartrecruiters.com/AbbVie/3743990017498355) (San Francisco, us) : 0 an(s) d'expérience demandé(s)
 
 
