@@ -1,5 +1,11 @@
 # Offres détectées
 
+## 25/12/2026 13:12
+
+* **Merck KGaA (R&D junior)** : [Clinical Research Associate](https://careers.merckgroup.com/global/en/job/307459) (Tokyo, Tokyo, Japan) : expérience non précisée
+* **Merck KGaA (R&D junior)** : [Clinical Research Associate](https://careers.merckgroup.com/global/en/job/307429) (Tokyo, Tokyo, Japan) : expérience non précisée
+
+
 ## 25/12/2026 10:07
 
 * **Amgen** : [Dec. 25, 2026 Business Development Manager China - Shanghai](https://careers.amgen.com/en/job/shanghai/business-development-manager/87/105039035152) : expérience non précisée
@@ -592,9 +598,3 @@
 
 
 ## 17/12/2026 01:12
-
-* 🚨 **Regeneron (R&D junior)** : [Process Development Engineer - Protein Therapies Project Management](https://careers.regeneron.com/en/jobs/r53503/process-development-engineer-protein-therapies-project-management/) : profil débutant mentionné
-* 🚨 **Regeneron (R&D junior)** : [Process Development Associate, Analytics](https://careers.regeneron.com/en/jobs/r53095/process-development-associate-analytics/) : 0 an(s) d'expérience demandé(s)
-* **Regeneron (R&D junior)** : [Process Development Associate](https://careers.regeneron.com/en/jobs/r53175/process-development-associate/) : expérience non précisée
-
-
