@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 25/12/2026 19:38
+
+* **Bristol Myers Squibb** : [Business Analyst, Product Management](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Hyderabad---TS---IN/Business-Analyst--Product-Management_R1609502) (Hyderabad - TS - IN) : 3 an(s) d'expérience demandé(s)
+
+
 ## 25/12/2026 13:12
 
 * **Merck KGaA (R&D junior)** : [Clinical Research Associate](https://careers.merckgroup.com/global/en/job/307459) (Tokyo, Tokyo, Japan) : expérience non précisée
@@ -593,8 +598,3 @@
 ## 17/12/2026 01:22
 
 * 🚨 **UCB (R&D junior)** : [Research Scientist](https://careers.ucb.com/global/en/job/94856) (Braine L'alleud, Walloon Brabant, Belgium) : profil débutant mentionné
-* **UCB (R&D junior)** : [Non Clinical Safety Outsourcing Scientist (United Kingdom)](https://careers.ucb.com/global/en/job/94983) (Slough, Berkshire, United Kingdom) : expérience non précisée
-* **UCB (R&D junior)** : [Non Clinical Safety Outsourcing Scientist](https://careers.ucb.com/global/en/job/94982) (Braine L'alleud, Walloon Brabant, Belgium) : expérience non précisée
-
-
-## 17/12/2026 01:12
