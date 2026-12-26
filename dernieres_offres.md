@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 27/12/2026 00:17
+
+* **Novo Nordisk (R&D junior)** : [Equipment Scientist](https://careers.novonordisk.com/job/M%C3%A5l%C3%B8v-Equipment-Scientist-Capi/1468253333/) : expérience non précisée
+
+
 ## 25/12/2026 19:38
 
 * **Bristol Myers Squibb** : [Business Analyst, Product Management](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Hyderabad---TS---IN/Business-Analyst--Product-Management_R1609502) (Hyderabad - TS - IN) : 3 an(s) d'expérience demandé(s)
@@ -593,8 +598,3 @@
 ## 17/12/2026 02:12
 
 * 🚨 **Regeneron (R&D junior)** : [Process Development Associate - Automation](https://careers.regeneron.com/en/jobs/r53718/process-development-associate-automation/) : 2 an(s) d'expérience demandé(s)
-
-
-## 17/12/2026 01:22
-
-* 🚨 **UCB (R&D junior)** : [Research Scientist](https://careers.ucb.com/global/en/job/94856) (Braine L'alleud, Walloon Brabant, Belgium) : profil débutant mentionné
