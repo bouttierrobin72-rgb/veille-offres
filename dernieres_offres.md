@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 27/12/2026 06:27
+
+* **Lilly** : [Manager Market Access (Oncology)](https://careers.lilly.com/us/en/job/R-117324) (Ontario, Ontario, Canada) : 3 an(s) d'expérience demandé(s)
+
+
 ## 27/12/2026 03:53
 
 * 🚨 **Pfizer** : [Partners & Alliances Coordinator - SOLA](https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Argentina---Buenos-Aires/Partners---Alliances-Coordinator---SOLA_4969864) (Argentina - Buenos Aires) : 2 an(s) d'expérience demandé(s)
@@ -593,8 +598,3 @@
 
 
 ## 17/12/2026 06:27
-
-* **Abbott (R&D junior)** : [Manufacturing Process Engineer, Vascular - Temecula, CA](https://www.jobs.abbott/us/en/job/31169741) (United States - California - Temecula) : expérience non précisée
-
-
-## 17/12/2026 06:07
