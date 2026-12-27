@@ -1,5 +1,11 @@
 # Offres détectées
 
+## 28/12/2026 00:12
+
+* **Novo Nordisk (R&D junior)** : [Fermentation Process Scientist](https://careers.novonordisk.com/job/Kalundborg-Fermentation-Process-Scientist-Regi/1469118233/) : expérience non précisée
+* **Novo Nordisk (R&D junior)** : [Process Scientist](https://careers.novonordisk.com/job/Kalundborg-Process-Scientist-Regi/1469114733/) : expérience non précisée
+
+
 ## 27/12/2026 06:27
 
 * **Lilly** : [Manager Market Access (Oncology)](https://careers.lilly.com/us/en/job/R-117324) (Ontario, Ontario, Canada) : 3 an(s) d'expérience demandé(s)
@@ -592,9 +598,3 @@
 * **AbbVie** : [Business Development Manager, Eyecare](https://jobs.smartrecruiters.com/AbbVie/3743990017501856) (Delhi, in) : expérience non précisée
 
 
-## 17/12/2026 08:12
-
-* **AbbVie** : [Business Development Manager, Eyecare](https://jobs.smartrecruiters.com/AbbVie/3743990017501816) (Delhi, in) : expérience non précisée
-
-
-## 17/12/2026 06:27
