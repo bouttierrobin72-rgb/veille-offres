@@ -1,5 +1,12 @@
 # Offres détectées
 
+## 27/12/2026 03:53
+
+* 🚨 **Pfizer** : [Partners & Alliances Coordinator - SOLA](https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Argentina---Buenos-Aires/Partners---Alliances-Coordinator---SOLA_4969864) (Argentina - Buenos Aires) : 2 an(s) d'expérience demandé(s)
+* 🚨 **Pfizer (R&D junior)** : [Associate Scientist, QC](https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-States---Missouri---St-Louis---Chesterfield/Associate-Scientist--QC_4969530-1) (United States - Missouri - St. Louis - Chesterfield) : 0 an(s) d'expérience demandé(s)
+* 🚨 **Pfizer (R&D junior)** : [Associate Scientist, Biofunctional Assays](https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-States---New-York---Pearl-River/Associate-Scientist--Biofunctional-Assays_4969253-2) (United States - New York - Pearl River) : 0 an(s) d'expérience demandé(s)
+
+
 ## 27/12/2026 00:17
 
 * **Novo Nordisk (R&D junior)** : [Equipment Scientist](https://careers.novonordisk.com/job/M%C3%A5l%C3%B8v-Equipment-Scientist-Capi/1468253333/) : expérience non précisée
@@ -591,10 +598,3 @@
 
 
 ## 17/12/2026 06:07
-
-* **Amgen (R&D junior)** : [Dec. 17, 2026 Associate Scientist, Inflammation Research US - California - South San Francisco](https://careers.amgen.com/en/job/south-san-francisco/associate-scientist-inflammation-research/87/104708829712) : expérience non précisée
-
-
-## 17/12/2026 02:12
-
-* 🚨 **Regeneron (R&D junior)** : [Process Development Associate - Automation](https://careers.regeneron.com/en/jobs/r53718/process-development-associate-automation/) : 2 an(s) d'expérience demandé(s)
