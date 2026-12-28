@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 28/12/2026 15:12
+
+* **Novo Nordisk** : [Strategic Partnerships Manager, Cardiometabolic](https://careers.novonordisk.com/job/Groot-Bijgaarden-Strategic-Partnerships-Manager%2C-Cardiometabolic-Vlaa/1469464133/) : expérience non précisée
+
+
 ## 28/12/2026 14:37
 
 * 🚨 **Roche** : [Early in Career Graduate Program - Diabetes Care/POCT (Pharmacists graduates)](https://careers.roche.com/global/en/job/202611-129260) (Riyadh, Riyadh, Saudi Arabia) : profil débutant mentionné
@@ -591,10 +596,5 @@
 ## 17/12/2026 10:27
 
 * **AbbVie** : [Business Development Manager, FA](https://jobs.smartrecruiters.com/AbbVie/3743990017502782) (Delhi, in) : expérience non précisée
-
-
-## 17/12/2026 10:07
-
-* **AbbVie** : [Business Insights & Performance Excellence Manager](https://jobs.smartrecruiters.com/AbbVie/3743990017502756) (Vienna, at) : expérience non précisée
 
 
