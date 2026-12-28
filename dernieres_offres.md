@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 28/12/2026 13:07
+
+* **Novo Nordisk** : [Market Access & Pricing Manager](https://careers.novonordisk.com/job/%C4%B0stanbul-Market-Access-&-Pricing-Manager-Marm/1469436933/) : 3 an(s) d'expérience demandé(s)
+
+
 ## 28/12/2026 08:42
 
 * **AbbVie** : [Business Development Manager - Neuroscience](https://jobs.smartrecruiters.com/AbbVie/3743990017626746) (Delhi, in) : expérience non précisée
@@ -591,10 +596,5 @@
 ## 17/12/2026 09:19
 
 * 🚨 **Chiesi** : [Trainee (all genders)](https://careers.chiesi.com/job/Hamburg-Trainee-%28all-genders%29/1380395957/) : profil débutant mentionné
-
-
-## 17/12/2026 09:12
-
-* 🚨 **CNRS (R&D junior)** : [Ingénieur d'études en biologie cellulaire - cancérologie (H/F)](https://emploi.cnrs.fr/Offres/CDD/UMR5286-NICRAM-005/Default.aspx) : 1 an(s) d'expérience demandé(s)
 
 
