@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 28/12/2026 08:42
+
+* **AbbVie** : [Business Development Manager - Neuroscience](https://jobs.smartrecruiters.com/AbbVie/3743990017626746) (Delhi, in) : expérience non précisée
+
+
 ## 28/12/2026 00:12
 
 * **Novo Nordisk (R&D junior)** : [Fermentation Process Scientist](https://careers.novonordisk.com/job/Kalundborg-Fermentation-Process-Scientist-Regi/1469118233/) : expérience non précisée
@@ -591,10 +596,5 @@
 ## 17/12/2026 09:12
 
 * 🚨 **CNRS (R&D junior)** : [Ingénieur d'études en biologie cellulaire - cancérologie (H/F)](https://emploi.cnrs.fr/Offres/CDD/UMR5286-NICRAM-005/Default.aspx) : 1 an(s) d'expérience demandé(s)
-
-
-## 17/12/2026 08:17
-
-* **AbbVie** : [Business Development Manager, Eyecare](https://jobs.smartrecruiters.com/AbbVie/3743990017501856) (Delhi, in) : expérience non précisée
 
 
