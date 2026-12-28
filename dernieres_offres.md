@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 28/12/2026 14:20
+
+* 🚨 **UCB (R&D junior)** : [ADME Scientist](https://careers.ucb.com/global/en/job/94942) (Braine L'alleud, Walloon Brabant, Belgium) : 1 an(s) d'expérience demandé(s)
+
+
 ## 28/12/2026 13:07
 
 * **Novo Nordisk** : [Market Access & Pricing Manager](https://careers.novonordisk.com/job/%C4%B0stanbul-Market-Access-&-Pricing-Manager-Marm/1469436933/) : 3 an(s) d'expérience demandé(s)
@@ -591,10 +596,5 @@
 ## 17/12/2026 09:37
 
 * **Novartis (R&D junior)** : [AI Scientist – AI-Driven Target Identification](https://www.novartis.com/careers/career-search/job/details/req-10084379-ai-scientist-ai-driven-target-identification) : expérience non précisée
-
-
-## 17/12/2026 09:19
-
-* 🚨 **Chiesi** : [Trainee (all genders)](https://careers.chiesi.com/job/Hamburg-Trainee-%28all-genders%29/1380395957/) : profil débutant mentionné
 
 
