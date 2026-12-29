@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 30/12/2026 00:12
+
+* **Novo Nordisk (R&D junior)** : [Adv PAT Scientist](https://careers.novonordisk.com/job/Lyngby-Adv-PAT-Scientist-Capi/1465914933/) : expérience non précisée
+
+
 ## 30/12/2026 00:02
 
 * **Service public (valorisation et partenariats)** : [Un chargé de mission urbanisme, planification et atelier des avant-projets (F/H) - MAIRIE DE TOURS](https://choisirleservicepublic.gouv.fr/offre-emploi/un-charge-de-mission-urbanisme-planification-et-atelier-des-avant-projets-fh---mairie-de-tours-reference-O037261229000361/) : expérience non précisée
@@ -592,9 +597,4 @@
 ## 17/12/2026 12:07
 
 * 🚨 **Sanofi** : [Lean and Performance Supervisor - VIE Contract](https://jobs.sanofi.com/en/job/hangzhou/lean-and-performance-supervisor-vie-contract/2649/47842133312) (Hangzhou, China) : 2 an(s) d'expérience demandé(s)
-
-
-## 17/12/2026 11:37
-
-* 🚨 **Guerbet** : [Spécialiste Global Market Access](https://careers.guerbet.com/job/Villepinte-Sp%C3%A9cialiste-Global-Market-Access/1467204933/) : 5 an(s) d'expérience demandé(s)
 
