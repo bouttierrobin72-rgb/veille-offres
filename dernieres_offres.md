@@ -1,5 +1,11 @@
 # Offres détectées
 
+## 30/12/2026 00:02
+
+* **Service public (valorisation et partenariats)** : [Un chargé de mission urbanisme, planification et atelier des avant-projets (F/H) - MAIRIE DE TOURS](https://choisirleservicepublic.gouv.fr/offre-emploi/un-charge-de-mission-urbanisme-planification-et-atelier-des-avant-projets-fh---mairie-de-tours-reference-O037261229000361/) : expérience non précisée
+* **Service public (valorisation et partenariats)** : [Chargé de mission Patrimoine et qualité du cadre de vie (F/H) - CLERMONT AUVERGNE METROPOLE](https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-patrimoine-et-qualite-du-cadre-de-vie-fh---clermont-auvergne-metropole-reference-O063261228000190/) : expérience non précisée
+
+
 ## 28/12/2026 15:12
 
 * **Novo Nordisk** : [Strategic Partnerships Manager, Cardiometabolic](https://careers.novonordisk.com/job/Groot-Bijgaarden-Strategic-Partnerships-Manager%2C-Cardiometabolic-Vlaa/1469464133/) : expérience non précisée
@@ -591,10 +597,4 @@
 ## 17/12/2026 11:37
 
 * 🚨 **Guerbet** : [Spécialiste Global Market Access](https://careers.guerbet.com/job/Villepinte-Sp%C3%A9cialiste-Global-Market-Access/1467204933/) : 5 an(s) d'expérience demandé(s)
-
-
-## 17/12/2026 10:27
-
-* **AbbVie** : [Business Development Manager, FA](https://jobs.smartrecruiters.com/AbbVie/3743990017502782) (Delhi, in) : expérience non précisée
-
 
