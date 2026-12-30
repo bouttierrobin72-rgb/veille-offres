@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 31/12/2026 00:12
+
+* 🚨 **Novo Nordisk (R&D junior)** : [Formulation Professional](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Formulation-Professional-Capi/1469051133/) : 2 an(s) d'expérience demandé(s)
+
+
 ## 31/12/2026 00:03
 
 * **Service public (valorisation et partenariats)** : [Chargé de mission développement économique et emploi](https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-developpement-economique-et-emploi--reference-MINT_BA002ATA-130447/) : expérience non précisée
@@ -592,9 +597,4 @@
 ## 17/12/2026 15:27
 
 * **AbbVie** : [Business Insights & Performance Excellence Manager](https://jobs.smartrecruiters.com/AbbVie/3743990017507836) (Vienna, at) : expérience non précisée
-
-
-## 17/12/2026 14:42
-
-* 🚨 **Novo Nordisk** : [Market Access & Pricing Intern](https://careers.novonordisk.com/job/%C4%B0stanbul-Market-Access-&-Pricing-Intern-Marm/1467309133/) : expérience non précisée
 
