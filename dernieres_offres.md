@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 30/12/2026 03:03
+
+* 🚨 **Service public (valorisation et partenariats)** : [IFIP / ATT – DP7 – Analyste MOA Ou business analyste confirmé(e) – API management H/F](https://choisirleservicepublic.gouv.fr/offre-emploi/ifip--att--dp7--analyste-moa--ou-business-analyste-confirmee--api-management-hf-reference-MEF_2026-34460/) : expérience non précisée
+
+
 ## 30/12/2026 00:12
 
 * **Novo Nordisk (R&D junior)** : [Adv PAT Scientist](https://careers.novonordisk.com/job/Lyngby-Adv-PAT-Scientist-Capi/1465914933/) : expérience non précisée
@@ -592,9 +597,4 @@
 ## 17/12/2026 13:47
 
 * **Ascendis Pharma (R&D junior)** : [Associate Scientist Data Integrity (w/m/d)](https://apply.workable.com/j/36620D83D8) (Heidelberg, Germany) : expérience non précisée
-
-
-## 17/12/2026 12:07
-
-* 🚨 **Sanofi** : [Lean and Performance Supervisor - VIE Contract](https://jobs.sanofi.com/en/job/hangzhou/lean-and-performance-supervisor-vie-contract/2649/47842133312) (Hangzhou, China) : 2 an(s) d'expérience demandé(s)
 
