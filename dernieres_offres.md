@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 30/12/2026 03:12
+
+* **Chiesi (R&D junior)** : [Sterile Process Engineer](https://careers.chiesi.com/job/Milano-Sterile-Process-Engineer/1378927057/) : expérience non précisée
+
+
 ## 30/12/2026 03:03
 
 * 🚨 **Service public (valorisation et partenariats)** : [IFIP / ATT – DP7 – Analyste MOA Ou business analyste confirmé(e) – API management H/F](https://choisirleservicepublic.gouv.fr/offre-emploi/ifip--att--dp7--analyste-moa--ou-business-analyste-confirmee--api-management-hf-reference-MEF_2026-34460/) : expérience non précisée
@@ -592,9 +597,4 @@
 
 * 🚨 **UCB** : [Trainee(m/w/d) People Services Germany&Austria](https://careers.ucb.com/global/en/job/94317) (Monheim, Mettmann, Germany) : expérience non précisée
 * **AbbVie** : [Business Insights & Performance Excellence Manager](https://jobs.smartrecruiters.com/AbbVie/3743990017506596) (Vienna, at) : expérience non précisée
-
-
-## 17/12/2026 13:47
-
-* **Ascendis Pharma (R&D junior)** : [Associate Scientist Data Integrity (w/m/d)](https://apply.workable.com/j/36620D83D8) (Heidelberg, Germany) : expérience non précisée
 
