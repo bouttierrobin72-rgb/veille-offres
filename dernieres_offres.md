@@ -1,5 +1,11 @@
 # Offres détectées
 
+## 31/12/2026 00:03
+
+* **Service public (valorisation et partenariats)** : [Chargé de mission développement économique et emploi](https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-developpement-economique-et-emploi--reference-MINT_BA002ATA-130447/) : expérience non précisée
+* **Service public (valorisation et partenariats)** : [CHARGE DE MISSION PLAN DE GESTION DE LA SECURITE SANITAIRE DES EAUX (F/H](https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-plan-de-gestion-de-la-securite-sanitaire-des-eaux-fh-reference-O001261230000126/) : expérience non précisée
+
+
 ## 30/12/2026 04:22
 
 * 🚨 **AbbVie (R&D junior)** : [Clinical Research Associate II](https://jobs.smartrecruiters.com/AbbVie/3743990017660616) (Guangzhou, cn) : 1 an(s) d'expérience demandé(s)
@@ -591,10 +597,4 @@
 ## 17/12/2026 14:42
 
 * 🚨 **Novo Nordisk** : [Market Access & Pricing Intern](https://careers.novonordisk.com/job/%C4%B0stanbul-Market-Access-&-Pricing-Intern-Marm/1467309133/) : expérience non précisée
-
-
-## 17/12/2026 14:27
-
-* **AbbVie** : [Business Insights & Performance Excellence Manager](https://jobs.smartrecruiters.com/AbbVie/3743990017506696) (Vienna, at) : expérience non précisée
-
 
