@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 30/12/2026 04:22
+
+* 🚨 **AbbVie (R&D junior)** : [Clinical Research Associate II](https://jobs.smartrecruiters.com/AbbVie/3743990017660616) (Guangzhou, cn) : 1 an(s) d'expérience demandé(s)
+
+
 ## 30/12/2026 03:12
 
 * **Chiesi (R&D junior)** : [Sterile Process Engineer](https://careers.chiesi.com/job/Milano-Sterile-Process-Engineer/1378927057/) : expérience non précisée
@@ -592,9 +597,4 @@
 
 * **AbbVie** : [Business Insights & Performance Excellence Manager](https://jobs.smartrecruiters.com/AbbVie/3743990017506696) (Vienna, at) : expérience non précisée
 
-
-## 17/12/2026 14:17
-
-* 🚨 **UCB** : [Trainee(m/w/d) People Services Germany&Austria](https://careers.ucb.com/global/en/job/94317) (Monheim, Mettmann, Germany) : expérience non précisée
-* **AbbVie** : [Business Insights & Performance Excellence Manager](https://jobs.smartrecruiters.com/AbbVie/3743990017506596) (Vienna, at) : expérience non précisée
 
