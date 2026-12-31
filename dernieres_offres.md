@@ -1,5 +1,11 @@
 # Offres détectées
 
+## 31/12/2026 23:08
+
+* 🚨 **Bristol Myers Squibb (R&D junior)** : [Specialist, Associate Operations Process Engineer in Devens, MA](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Devens---MA---US/Specialist--Associate-Operations-Process-Engineer-in-Devens--MA_R1609712) (Devens - MA - US) : 1 an(s) d'expérience demandé(s)
+* **Bristol Myers Squibb (R&D junior)** : [Associate Scientist, In Vivo Pharmacology, Neuroscience](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Cambridge-Crossing---MA---US/Associate-Scientist--In-Vivo-Pharmacology--Neuroscience_R1607341) (Cambridge Crossing - MA - US) : expérience non précisée
+
+
 ## 31/12/2026 00:12
 
 * 🚨 **Novo Nordisk (R&D junior)** : [Formulation Professional](https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Formulation-Professional-Capi/1469051133/) : 2 an(s) d'expérience demandé(s)
@@ -592,9 +598,3 @@
 ## 17/12/2026 16:12
 
 * **Regeneron (R&D junior)** : [Process Development Associate](https://careers.regeneron.com/en/jobs/r53174/process-development-associate/) : expérience non précisée
-
-
-## 17/12/2026 15:27
-
-* **AbbVie** : [Business Insights & Performance Excellence Manager](https://jobs.smartrecruiters.com/AbbVie/3743990017507836) (Vienna, at) : expérience non précisée
-
