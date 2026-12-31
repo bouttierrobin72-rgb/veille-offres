@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 01/01/2027 00:07
+
+* **Novo Nordisk (R&D junior)** : [CIP Process Scientist](https://careers.novonordisk.com/job/Kalundborg-CIP-Process-Scientist-Regi/1469470633/) : expérience non précisée
+
+
 ## 31/12/2026 23:08
 
 * 🚨 **Bristol Myers Squibb (R&D junior)** : [Specialist, Associate Operations Process Engineer in Devens, MA](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Devens---MA---US/Specialist--Associate-Operations-Process-Engineer-in-Devens--MA_R1609712) (Devens - MA - US) : 1 an(s) d'expérience demandé(s)
@@ -593,8 +598,3 @@
 ## 17/12/2026 16:27
 
 * **AbbVie** : [Business Insights & Performance Excellence Manager (m/w/d)](https://jobs.smartrecruiters.com/AbbVie/3743990017510261) (Vienna, at) : expérience non précisée
-
-
-## 17/12/2026 16:12
-
-* **Regeneron (R&D junior)** : [Process Development Associate](https://careers.regeneron.com/en/jobs/r53174/process-development-associate/) : expérience non précisée
