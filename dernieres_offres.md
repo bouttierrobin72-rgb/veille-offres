@@ -1,5 +1,10 @@
 # Offres détectées
 
+## 01/01/2027 04:07
+
+* **Roche (R&D junior)** : [MSAT Process Engineer Associate, Validation (m/w/d)](https://careers.roche.com/global/en/job/202612-130914) (Mannheim, Baden-Wurttemberg, Germany) : expérience non précisée
+
+
 ## 01/01/2027 00:07
 
 * **Novo Nordisk (R&D junior)** : [CIP Process Scientist](https://careers.novonordisk.com/job/Kalundborg-CIP-Process-Scientist-Regi/1469470633/) : expérience non précisée
@@ -593,8 +598,3 @@
 ## 17/12/2026 16:47
 
 * **AbbVie** : [Business Insights & Performance Excellence Manager (m/w/d)](https://jobs.smartrecruiters.com/AbbVie/3743990017510731) (Vienna, at) : expérience non précisée
-
-
-## 17/12/2026 16:27
-
-* **AbbVie** : [Business Insights & Performance Excellence Manager (m/w/d)](https://jobs.smartrecruiters.com/AbbVie/3743990017510261) (Vienna, at) : expérience non précisée
